@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-22",
+  "scope": "native csh launcher and frozen-input integrity; no RTL change",
+  "base_commit": "f9261e3d248d798891c092b782b319391ed4c50a",
+  "native_shell": {
+    "platform": "local WSL Ubuntu Linux, not ecelvd711",
+    "tcsh": "6.24.13 (Astron) 2024-06-12",
+    "python": "3.14.4",
+    "syntax_checks": [
+      "launch_vcs.csh: passed",
+      "vcs_worker.csh: passed"
+    ],
+    "integration_tests": {
+      "passed": 8,
+      "failed": 0,
+      "log": "tcsh-integration.log",
+      "runner": "explicit TEST_STUB; fake VCS availability executable; no compiler invoked"
+    }
+  },
+  "frozen_inputs": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.13.5",
+    "source_files_verified": 446,
+    "numeric_cases": 1191,
+    "fault_scenarios": 7,
+    "tests_passed": 4,
+    "log": "frozen-input-tests.log"
+  },
+  "dynamic_rtl": "not_run",
+  "remote_ecelvd711_execution": "not_run",
+  "source_sha256": {
+    "Arch_UPGRADE/rev5/scripts/launch_vcs.csh": "e71420af957f889131553f498f7f6d99df22e0bb877b5c7c578719313dfd32ab",
+    "Arch_UPGRADE/rev5/scripts/vcs_worker.csh": "b2fbe0cd807bf08917e215f83e264daba23054536a4f70f74dff90ee1e530bc2",
+    "Arch_UPGRADE/rev5/tests/test_csh_launcher.py": "82cb115f4c9de5ec2d0c56323d52832baa805ce7d574b3acee3f677c4b03b5c0"
+  },
+  "reproduction": [
+    "tcsh -n scripts/launch_vcs.csh",
+    "tcsh -n scripts/vcs_worker.csh",
+    "Linux: setenv REV5_TEST_CSH /absolute/path/to/tcsh",
+    "From Rev5: python3 tests/test_csh_launcher.py -v",
+    "From Rev5: python3 tools/frozen_inputs.py",
+    "From Rev5: python3 -m unittest discover -s tests -p test_frozen_inputs.py -v"
+  ]
+}

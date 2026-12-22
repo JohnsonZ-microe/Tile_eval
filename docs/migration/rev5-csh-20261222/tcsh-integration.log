@@ -1,0 +1,13 @@
+test_failed_frozen_check_has_completion_and_no_worker (__main__.CshLauncherTests.test_failed_frozen_check_has_completion_and_no_worker) ... ok
+test_incomplete_run_is_not_reported_as_success (__main__.CshLauncherTests.test_incomplete_run_is_not_reported_as_success) ... ok
+test_lock_rejects_duplicate_before_snapshot (__main__.CshLauncherTests.test_lock_rejects_duplicate_before_snapshot) ... ok
+test_missing_vcs_is_explicit_and_does_not_start (__main__.CshLauncherTests.test_missing_vcs_is_explicit_and_does_not_start) ... ok
+test_runner_failure_preserves_exit_code_and_logs (__main__.CshLauncherTests.test_runner_failure_preserves_exit_code_and_logs) ... ok
+test_running_status_and_live_lock (__main__.CshLauncherTests.test_running_status_and_live_lock) ... ok
+test_status_without_history_or_vcs (__main__.CshLauncherTests.test_status_without_history_or_vcs) ... ok
+test_success_snapshot_and_collected_logs_with_spaces (__main__.CshLauncherTests.test_success_snapshot_and_collected_logs_with_spaces) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.699s
+
+OK

@@ -10,6 +10,7 @@
 - 迁入材料受原始字节哈希约束；保留 `Arch_UPGRADE/.gitattributes` 的换行保护。新增来源使用新记录，不回写旧 manifest。
 - 模型检查、静态展开、单 Tile 动态 RTL、64 Tile 系统 RTL、综合/时序资格分别记录。没有 VCS PASS 不得称为动态验证通过。
 - VCS 仿真在已配置许可证的 Linux 环境运行，输入/中间产物放服务器本地 Products 下的独立目录；不能在 tsclient/Dropbox 共享目录运行大量仿真 I/O。参见 [完整仿真流程](docs/REV5_SIMULATION.md)。
+- 当前 CentOS 7 远端流程优先使用原生 csh 启动器 `csh -f scripts/launch_vcs.csh` 及其 `status` 子命令；不能要求用户手工拼接 Bash 环境变量。启动器资格与实际 VCS 动态资格分开记录。
 - 本仓库独立于上层 LNS_DSE Git 仓库。提交和推送限于当前任务，保留用户未提交修改；不使用强制推送。
 
-权威工作目录规格：[DEV-RTL-WORKSPACE-001 revision 1](docs/specs/rtl-workspace.md)。
+权威工作目录规格：[DEV-RTL-WORKSPACE-001 revision 2](docs/specs/rtl-workspace.md)。

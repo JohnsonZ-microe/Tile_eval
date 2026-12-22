@@ -48,13 +48,15 @@ VCS runner 复用冻结的 Rev4 向量发生器、ROM、bench 和 `-full64 -sver
 本阶段没有发布芯片吞吐、面积、频率或端到端加速比。后续仍须完成 VCS 验收，以及真实统计树、HUB 标量单元、HDMA/CDC/驱动的集成。
 
 
-## CentOS 7 冻结刺激入口
+## CentOS 7 / csh 冻结刺激入口
 
-远端只有 Python 3.6.8 / glibc 2.17 时，使用已提交的冻结刺激，保留本机模型和静态证据；完整 VCS 动态回归仍需实际运行：
+在服务器 Tile_eval checkout 更新到包含启动器的提交后，从本目录执行：
 
-```sh
-python3 tools/frozen_inputs.py
-python3 scripts/run_vcs.py --suite all --step-suite full --frozen-vectors
+```csh
+csh -f scripts/launch_vcs.csh
+csh -f scripts/launch_vcs.csh status
 ```
 
-该模式只需 Python 标准库，不需要 pip、NumPy 或 pyslang。它核验原迁移快照绑定的 RTL、模型、bench 和刺激后执行；源码变更会拒绝复用。旧 STEP 全量刺激使用冻结的标准库发生器。服务器本地工作目录、日志和资格边界见 [仿真指南](../../docs/REV5_SIMULATION.md)。
+两条命令分别启动、查询；不需要切换 Bash 或手工定义 REV5_RUN/REV5_LOG。启动器快照本地 Git HEAD 到服务器本地 Products，核验冻结刺激后后台运行完整 VCS，记录目录、PID、日志及退出码。status 的 STARTED/RUNNING 不是仿真 PASS。
+
+此模式支持 Python 3.6.8，只需标准库，不需要 pip、NumPy 或 pyslang。核验绑定的 RTL、模型、bench 和刺激，源码变更时拒绝复用；旧 STEP 全量刺激仍使用冻结的标准库发生器。完整步骤、环境变量、验收和回传见 [仿真指南](../../docs/REV5_SIMULATION.md)。
