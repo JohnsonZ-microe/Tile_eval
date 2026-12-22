@@ -46,3 +46,15 @@ VCS runner 复用冻结的 Rev4 向量发生器、ROM、bench 和 `-full64 -sver
 `tools/derive_sv.py`、`tools/derive_reference.py` 从冻结源可复现生成共享模块和参考模型。编辑这些生成器或 `tools/top_vector.sv.inc` 后重新生成；手写控制器和消息适配器位于 `rtl/pe5_norm.sv`、`rtl/pe5_vec_link.sv`。
 
 本阶段没有发布芯片吞吐、面积、频率或端到端加速比。后续仍须完成 VCS 验收，以及真实统计树、HUB 标量单元、HDMA/CDC/驱动的集成。
+
+
+## CentOS 7 冻结刺激入口
+
+远端只有 Python 3.6.8 / glibc 2.17 时，使用已提交的冻结刺激，保留本机模型和静态证据；完整 VCS 动态回归仍需实际运行：
+
+```sh
+python3 tools/frozen_inputs.py
+python3 scripts/run_vcs.py --suite all --step-suite full --frozen-vectors
+```
+
+该模式只需 Python 标准库，不需要 pip、NumPy 或 pyslang。它核验原迁移快照绑定的 RTL、模型、bench 和刺激后执行；源码变更会拒绝复用。旧 STEP 全量刺激使用冻结的标准库发生器。服务器本地工作目录、日志和资格边界见 [仿真指南](../../docs/REV5_SIMULATION.md)。

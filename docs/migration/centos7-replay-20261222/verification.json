@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-22",
+  "scope": "CentOS 7 stdlib-only frozen-input launcher compatibility",
+  "compatibility_test_platform": "Windows, official CPython 3.6.8 embeddable amd64; NOT a Linux or VCS execution",
+  "python36_archive_url": "https://www.python.org/ftp/python/3.6.8/python-3.6.8-embed-amd64.zip",
+  "python36_archive_sha256": "efadf25a090c8438b3cbe27574fb36bd40c80e20a03939188a1d5051685495dd",
+  "python36_frozen_tests": {
+    "status": "passed",
+    "tests": 4
+  },
+  "python313_model_and_frozen_tests": {
+    "status": "passed",
+    "tests": 23
+  },
+  "python36_launcher_missing_vcs": {
+    "status": "passed",
+    "exit_code": 2,
+    "dynamic_rtl": "not_run"
+  },
+  "bound_source_files": 446,
+  "numeric_cases": 1191,
+  "fault_scenarios": 7,
+  "bash_document_blocks": {
+    "status": "syntax_passed",
+    "blocks": 8
+  },
+  "step_full_generation_python36": "started; stopped before completion; no full-generation pass claimed",
+  "rtl_changed": false,
+  "golden_vectors_changed": false,
+  "remote_linux_execution": "pending",
+  "dynamic_rtl": "not_run",
+  "source_sha256": {
+    "Arch_UPGRADE/rev5/scripts/run_vcs.py": "df6261203586c03ade950d2f5cd8afeb53c3cdab975130382f18dd833392cb67",
+    "Arch_UPGRADE/rev5/tools/frozen_inputs.py": "e25ea469d3b0b62e794f8706ff016e7b321a86022821ce5d8395c2808dcfb4d6",
+    "Arch_UPGRADE/rev5/tests/test_frozen_inputs.py": "fd8736ccb0ec84b2904c2f5c250a82c38f460d85ec588978c61c7a60a81452c2"
+  }
+}

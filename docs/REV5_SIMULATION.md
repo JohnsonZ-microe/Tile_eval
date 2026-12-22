@@ -3,7 +3,57 @@
 本机工作仓库：`C:/Users/Administrator/Dropbox/LNS_DSE/Tile_eval`。
 Rev5 入口：`Arch_UPGRADE/rev5`。本次迁移只完成同步准备和本地复验，没有自动启动远端 VCS。
 
-## 1. 在已配置 VCS 的 Linux 终端准备独立目录
+## CentOS 7 / Python 3.6.8：使用冻结刺激运行 VCS
+
+适用于本次确认的 ecelvd711（CentOS 7、glibc 2.17）。先执行 Bash；csh/tcsh 不支持本文的变量语法。该服务器不需要运行 pip、ensurepip、venv 或 scripts/verify.py。
+
+当前 requirements.txt 固定的 NumPy 2.3.3 与 pyslang 12.2.0 的 PyPI Linux wheel 要求 glibc >=2.27；仅加载新版 Python 不能使这些 wheel 在 glibc 2.17 上运行。参考：[NumPy 发布文件](https://pypi.org/project/numpy/2.3.3/#files)、[pyslang 发布文件](https://pypi.org/project/pyslang/12.2.0/#files)。
+
+本机已有模型和静态检查证据；服务器使用 --frozen-vectors 核验并复制已提交的 1191 个数值 + 7 个故障刺激，旧 STEP 全矩阵刺激仍由原来的纯标准库发生器生成。完整 VCS 编译、运行和 PASS 检查均保留；不将本机静态证据改为远端复测通过。
+
+在已加载 VCS 许可证环境的 Bash 终端建立新的独立副本：
+
+```bash
+set -euo pipefail
+command -v "${VCS:-vcs}"
+python3 --version
+export REV5_TAG="vcs-rev5-$(date +%Y%m%d-%H%M%S)-$$"
+export REV5_RUN="/staff/ee/eezhyzhao/Desktop/Products/$REV5_TAG"
+export REV5_LOG="/staff/ee/eezhyzhao/Desktop/Products/logs/$REV5_TAG"
+mkdir -p "$REV5_RUN" "$REV5_LOG"
+git clone https://github.com/JohnsonZ-microe/Tile_eval.git "$REV5_RUN/source"
+cd "$REV5_RUN/source"
+git rev-parse HEAD | tee "$REV5_LOG/source-commit.txt"
+cd Arch_UPGRADE/rev5
+python3 tools/frozen_inputs.py | tee "$REV5_LOG/frozen-inputs.log"
+```
+
+冻结检查核验 446 个模型/RTL/testbench/依赖/生成器文件及四个刺激文件，输入或源码变更时拒绝继续。不得手工修改 manifest 哈希来绕过检查；后续 RTL 更新应在新版环境重新生成、验证并发布新快照。此入口直接使用哈希绑定的现有 STEP shadow bench，不运行 tools/gen_legacy_bench.py。
+
+检查成功后，在同一目录运行：
+
+```bash
+set +e
+python3 -u scripts/run_vcs.py --suite all --step-suite full --frozen-vectors > "$REV5_LOG/launcher.log" 2>&1
+REV5_EXIT=$?
+set -e
+for result in results/vcs-*; do
+    [ -f "$result/generate-vector.log" ] || continue
+    dest="$REV5_LOG/$(basename "$result")"
+    mkdir -p "$dest"
+    for file in "$result/manifest.json" "$result"/*.log; do
+        [ -f "$file" ] && cp "$file" "$dest/"
+    done
+done
+printf "%s\n" "$REV5_EXIT" > "$REV5_LOG/exit_code.txt"
+printf "VCS exit=%s; logs=%s\n" "$REV5_EXIT" "$REV5_LOG"
+```
+
+后台运行可沿用后文 nohup 包装，将调用改为 `python3 -u scripts/run_vcs.py --suite all --step-suite full --frozen-vectors`。脚本会逐阶段打印进度，每次运行创建独立 results/vcs-*，manifest 记录 Python 版本、输入哈希、输入模式和动态状态。
+
+Python 3.6.8 兼容核验在本机官方 Windows 免安装解释器执行，不冒充 ecelvd711 上的实测。服务器 VCS 编译/运行及 Linux 运行时仍以实际结果为准。完整模型/静态重算使用下述现代 Python 分支。
+
+## 1. 在已配置 VCS 的 Linux 终端准备独立目录（完整模型/静态重算分支）
 
 先沿用服务器已有的 VCS/许可证初始化方法；若原终端是 tcsh，完成初始化后进入 Bash。以下命令在 Bash 执行。Python 需 3.11 或更高；requirements.txt 固定 NumPy 2.3.3 和 pyslang 12.2.0。
 
