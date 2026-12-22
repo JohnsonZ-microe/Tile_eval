@@ -1,0 +1,20 @@
+{
+  "architecture": "Arch_UPGRADE",
+  "revision": "0.2",
+  "status": "working_draft_not_frozen_abi",
+  "legacy_step_packets_unchanged": true,
+  "down": [
+    {"type": 6, "name": "VEC_CTRL", "subtypes": {"0": "BEGIN", "1": "PARAM_REF", "2": "COEF", "3": "RELEASE"}},
+    {"type": 7, "name": "VEC_DATA", "subtypes": {"4": "MAIN", "5": "RESIDUAL"}}
+  ],
+  "up": [
+    {"type": 3, "name": "VEC", "subtypes": {"8": "STAT", "9": "RESULT", "10": "RESIDUAL", "11": "ACK", "12": "ERROR"}}
+  ],
+  "association_required": ["operation", "token", "group", "stage", "tile", "epoch", "offset", "valid_count"],
+  "vector_dtypes": ["BF16", "FP32"],
+  "statistics_dtype": "FP32",
+  "parameter_reference": "per-Tile RAW_FP32 RRAM region, base words, D and version",
+  "header_layout": null,
+  "message_wire_bytes": null,
+  "tree_node_support": "not_implemented"
+}

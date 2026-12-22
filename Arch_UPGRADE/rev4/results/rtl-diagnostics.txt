@@ -1,0 +1,620 @@
+baseline\rev3\rtl\pe3_pkg.sv:40:17: warning: 'case' missing 'default' label [-Wcase-default]
+                case (code[2:0])
+                ^~~~
+baseline\rev3\rtl\pe3_pkg.sv:54:26: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+                    if ((magnitude >> index) != 0) leading = index;
+                         ^~~~~~~~~
+baseline\rev3\rtl\pe3_pkg.sv:64:30: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+                        if ((magnitude >> index) != 0) leading = index;
+                             ^~~~~~~~~
+baseline\rev3\rtl\pe3_pkg.sv:92:49: warning: arithmetic between operands of different types ('logic[24:0]' and 'logic') [-Warith-op-mismatch]
+            rounded = {1'b0, significand[26:3]} +
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+  in 51 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.sum_adder
+baseline\rev3\rtl\pe3_cpa.sv:23:40: warning: generate block is unnamed [-Wunnamed-generate]
+            if (origin == block_index) assign terms[origin]=generate_reg[origin];
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 51 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.sum_adder
+baseline\rev3\rtl\pe3_cpa.sv:24:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign terms[origin]=generate_reg[origin] && (&propagate_reg[block_index:origin+1]);
+                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\pe3_dot32.sv:63:67: warning: arithmetic between operands of different types ('logic[7:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+                products[element] <= special ? 12'b0 : weight_sig * activation_sig;
+                                                       ~~~~~~~~~~ ^ ~~~~~~~~~~~~~~
+  in 2 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot
+baseline\rev3\rtl\pe3_dot32.sv:99:33: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .result(partial_value),.commit_value());
+                                ^~~~~~~~~~~~
+  in instance: tile_ffn_probe.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit
+baseline\rev3\rtl\pe3_float.sv:19:102: warning: arithmetic between operands of different types ('logic signed[11:0]' and 'logic signed[10:0]') [-Warith-op-mismatch]
+                exponent_reg<=(value[30:23] == 0 ? -12'sd149 : $signed({4'b0,value[30:23]})-12'sd150)+amount;
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^~~~~~~
+  in instance: tile_ffn_probe.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit
+baseline\rev3\rtl\pe3_float.sv:28:100: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(special_reg),.exceptional(exceptional_reg),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                                   ^~~~~~~~~~~~
+  in instance: tile_ffn_probe.dut.pe_u.columns[0].lanes[0].scale_unit.multiply_unit
+baseline\rev3\rtl\pe3_float.sv:87:108: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(special_pipe[3]),.exceptional(exceptional_pipe[3]),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                                           ^~~~~~~~~~~~
+baseline\rev3\rtl\pe3_probes.sv:9:88: warning: output port 'exact_sum' is explicitly connected to nothing [-Wempty-output-connection]
+        .activations(activations),.out_valid(out_valid),.partial_value(partial_value),.exact_sum(),.exact_valid());
+                                                                                       ^~~~~~~~~
+baseline\rev3\rtl\pe3_probes.sv:9:101: warning: output port 'exact_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .activations(activations),.out_valid(out_valid),.partial_value(partial_value),.exact_sum(),.exact_valid());
+                                                                                                    ^~~~~~~~~~~
+baseline\rev3\rtl\pe3_probes.sv:21:83: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(1'b0),.exceptional(32'b0),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                  ^~~~~~~~~~~~
+baseline\rev3\rtl\pe3_round.sv:8:27: warning: generate block is unnamed [-Wunnamed-generate]
+        if (leaf < WIDTH) assign present[PAD+leaf] = magnitude[leaf];
+                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\pe3_round.sv:9:14: warning: generate block is unnamed [-Wunnamed-generate]
+        else assign present[PAD+leaf] = 1'b0;
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\rev3\rtl\pe3_round.sv:51:44: warning: arithmetic between operands of different types ('logic signed[12:0]' and 'logic signed[11:0]') [-Warith-op-mismatch]
+        top_exp=$signed({4'b0,leading_reg})+quantum_reg;
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+  in instance: tile_ffn_probe.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit.rounding
+baseline\rev3\rtl\pe3_round.sv:53:38: warning: useless cast from 'logic[26:0]' to the same type [-Wuseless-cast]
+        if (!right_reg) normalized=27'(extended_reg << amount_reg);
+                                   ~~^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\rev3\rtl\pe3_round.sv:54:29: warning: comparison of differently signed types ('logic[12:0]' and 'int') [-Wsign-compare]
+        else if (amount_reg >= WORK_W) normalized={26'b0,|extended_reg};
+                 ~~~~~~~~~~ ^~ ~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\rev3\rtl\pe3_round.sv:82:29: warning: implicit conversion changes signedness from 'logic signed[12:0]' to 'logic[12:0]' [-Wsign-conversion]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                          ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\rev3\rtl\pe3_round.sv:82:46: warning: useless cast from 'logic signed[12:0]' to the same type [-Wuseless-cast]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                                           ~~^ ~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\rev3\rtl\pe3_round.sv:82:63: warning: useless cast from 'logic signed[12:0]' to the same type [-Wuseless-cast]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                                                            ~~^ ~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:73:29: warning: generate block is unnamed [-Wunnamed-generate]
+            if (column < 4) assign code8 = {8'b0, weight_capture[(column*32+element)*8 +: 8]};
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:74:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign code8 = 0;
+                 ^~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:75:29: warning: generate block is unnamed [-Wunnamed-generate]
+            if (column < 2) assign code16 = weight_capture[(column*32+element)*16 +: 16];
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:76:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign code16 = 0;
+                 ^~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:94:58: warning: output port 'exact_sum' is explicitly connected to nothing [-Wempty-output-connection]
+                .partial_value(partials[column][lane]), .exact_sum(), .exact_valid());
+                                                         ^~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:94:72: warning: output port 'exact_valid' is explicitly connected to nothing [-Wempty-output-connection]
+                .partial_value(partials[column][lane]), .exact_sum(), .exact_valid());
+                                                                       ^~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:112:44: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+                .right_value(scaled_reg), .out_valid(), .result(), .commit_value(committed[column][lane]));
+                                           ^~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:112:58: warning: output port 'result' is explicitly connected to nothing [-Wempty-output-connection]
+                .right_value(scaled_reg), .out_valid(), .result(), .commit_value(committed[column][lane]));
+                                                         ^~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:120:28: warning: comparison of differently signed types ('integer' and 'logic[3:0]') [-Wsign-compare]
+                if (column < metadata[0].ncols && (metadata[0].fmt == 0 || metadata[0].fmt == 1) &&
+                    ~~~~~~ ^ ~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:176:77: warning: implicit conversion changes signedness from 'logic signed[7:0]' to 'logic[7:0]' [-Wsign-conversion]
+                out_col_mask <= metadata[COMMIT_DELAY-1].errors[1] ? 8'b0 : 8'((1 << metadata[COMMIT_DELAY-1].ncols)-1);
+                                                                   ~        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev3\rtl\tile_pe_v3.sv:180:75: warning: comparison of differently signed types ('integer' and 'logic[3:0]') [-Wsign-compare]
+                        if (!metadata[COMMIT_DELAY-1].errors[1] && column < metadata[COMMIT_DELAY-1].ncols && metadata[COMMIT_DELAY-1].mask[lane]) begin
+                                                                   ~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_act.sv:59:57: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addg_v[t]), .result(addg_r[t]), .commit_value());
+                                                        ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_act.sv:62:57: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addu_v[t]), .result(addu_r[t]), .commit_value());
+                                                        ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_act.sv:77:39: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(g2_d2[t]), .b(sq[t]), .out_valid(), .result(m1[t]));
+                                      ^~~~~~~~~
+baseline\rev4\rtl\pe4_act.sv:79:40: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(m1[t]), .b(u2p[5][t]), .out_valid(), .result(m2[t]));
+                                       ^~~~~~~~~
+baseline\rev4\rtl\pe4_bus.sv:100:42: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+    wire fifo_we = xfifo_push && (fcount != XFIFO_DEPTH);
+                                  ~~~~~~ ^~ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_bus.sv:129:38: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+            if (xfifo_push && fcount == XFIFO_DEPTH) begin
+                              ~~~~~~ ^~ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_bus.sv:164:23: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+            credit <= 3'(int'(credit) - int'(beat_fire) +
+                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_bus.sv:213:65: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        hup_tag, hup_src[6:0], 2'(UP_H)};
+                                                               ~^ ~~~~
+baseline\rev4\rtl\pe4_bus.sv:225:42: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        2'(UP_Y)};
+                                        ~^ ~~~~
+baseline\rev4\rtl\pe4_bus.sv:235:63: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        st_tag, st_src[6:0], 2'(UP_STATUS)};
+                                                             ~^ ~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:57:43: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                prod <= (ra[30:23] == 0 ? {1'b0, ra[22:0]} : {1'b1, ra[22:0]}) *
+                     ~~                   ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:57:62: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                prod <= (ra[30:23] == 0 ? {1'b0, ra[22:0]} : {1'b1, ra[22:0]}) *
+                     ~~                                      ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:58:43: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                        (rb[30:23] == 0 ? {1'b0, rb[22:0]} : {1'b1, rb[22:0]});
+                                          ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:58:62: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                        (rb[30:23] == 0 ? {1'b0, rb[22:0]} : {1'b1, rb[22:0]});
+                                                             ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:93:18: warning: implicit conversion truncates from 32 to 13 bits [-Wwidth-trunc]
+            te = ev + msb;  // int + signed[12:0]; msb is 0..47, fits in 13b
+               ~ ^~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\rev4\rtl\pe4_fmul.sv:93:21: warning: arithmetic between operands of different types ('logic signed[12:0]' and 'int') [-Warith-op-mismatch]
+            te = ev + msb;  // int + signed[12:0]; msb is 0..47, fits in 13b
+                 ~~ ^ ~~~
+baseline\rev4\rtl\pe4_hbuf.sv:71:17: warning: arithmetic between operands of different types ('int' and 'logic[2:0]') [-Warith-op-mismatch]
+        wbe_c[32*wr_lane +: 32] = ~32'b0;
+              ~~^~~~~~~~
+baseline\rev4\rtl\pe4_hbuf.sv:73:20: warning: arithmetic between operands of different types ('int' and 'logic[2:0]') [-Warith-op-mismatch]
+        wdata_c[256*wr_lane +: 256] = wr_q;
+                ~~~^~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:21:36: warning: generate block is unnamed [-Wunnamed-generate]
+    for (genvar t = 0; t < 4; t++) begin
+                                   ^~~~~
+baseline\rev4\rtl\pe4_probes.sv:43:42: warning: output port 'out_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_q(out_q), .out_se(out_se), .out_tag(), .err_nonfinite(err_nonfinite));
+                                         ^~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:56:36: warning: generate block is unnamed [-Wunnamed-generate]
+    for (genvar l = 0; l < 4; l++) begin
+                                   ^~~~~
+baseline\rev4\rtl\pe4_probes.sv:66:37: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_busy(commit_busy), .commit_rd_active(), .commit_bank_id(),
+                                    ^~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:66:58: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_busy(commit_busy), .commit_rd_active(), .commit_bank_id(),
+                                                         ^~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:67:10: warning: output port 'drain_yield' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_yield(),
+         ^~~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:70:33: warning: output port 'drain_illegal' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_last_seg(1'b0), .drain_illegal(), .v0_drain(),
+                                ^~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:70:51: warning: output port 'v0_drain' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_last_seg(1'b0), .drain_illegal(), .v0_drain(),
+                                                  ^~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:71:10: warning: output port 'yb_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+         ^~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:71:40: warning: output port 'yb_payload' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+                                       ^~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:71:55: warning: output port 'yb_last' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+                                                      ^~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:72:10: warning: output port 'yb_segment' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_segment(), .yb_tag());
+         ^~~~~~~~~~
+baseline\rev4\rtl\pe4_probes.sv:72:25: warning: output port 'yb_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_segment(), .yb_tag());
+                        ^~~~~~
+  in instance: pe4_quant_probe.dut
+baseline\rev4\rtl\pe4_quant.sv:103:45: warning: implicit conversion changes signedness from 'logic signed[7:0]' to 'logic[7:0]' [-Wsign-conversion]
+                scale_s1 <= nf_q ? 8'd247 : 8'(e_sel_q + 12'sd127);
+                                 ~          ^~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:179:19: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.ncols = 4'(nc);
+                ~ ^~~~~~
+baseline\rev4\rtl\pe4_sched.sv:181:17: warning: implicit conversion changes signedness from 'logic signed[16:0]' to 'logic[16:0]' [-Wsign-conversion]
+        r.nkb = 17'(nkb);
+              ~ ^~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:182:21: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+        r.ngroups = 6'((COLS_GU + nc - 1) / nc);
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:184:20: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+        r.period = 3'(per);
+                 ~ ^~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:188:16: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.sw = 4'(swd);
+             ~ ^~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:191:22: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.gu_words = 16'(guw);
+                   ~ ^~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:192:21: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.d_words = 16'(dwv);
+                  ~ ^~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:201:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:201:61: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                                                ~~~~~~~~~~~ ^~ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:202:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:202:63: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                                                  ~~~~~~~~~~~ ^~ ~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:368:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[0] + iss[0].off)) :
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:370:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[1] + iss[1].off));
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:389:63: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~^~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:389:75: warning: arithmetic between operands of different types ('logic[5:0]' and 'int') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:389:77: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                                          ~ ^
+baseline\rev4\rtl\pe4_sched.sv:392:36: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+    assign pe_col_base = 7'(head.g * head.ncols);
+                            ~~~~~~ ^ ~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:395:21: warning: implicit conversion expands from 27 to 32 bits [-Wwidth-expand]
+    assign pe_tag = {slot[head.slot].pass_id, head.phase, head.kb, head.g, 4'b0};
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:445:59: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                               ~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:445:61: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                                          ~ ^
+baseline\rev4\rtl\pe4_sched.sv:469:27: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                ~~~~~~~~~ ^ ~~
+baseline\rev4\rtl\pe4_sched.sv:469:47: warning: arithmetic between operands of different types ('logic[3:0]' and 'bit signed[3:0]') [-Warith-op-mismatch]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                                        ~~~~~ ^ ~~~~~
+baseline\rev4\rtl\pe4_sched.sv:472:25: warning: comparison of differently signed types ('logic[31:0]' and 'bit signed[5:0]') [-Wsign-compare]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                ~~~~~~~ ^ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:472:50: warning: arithmetic between operands of different types ('logic[5:0]' and 'bit signed[5:0]') [-Warith-op-mismatch]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                                             ~~~ ^ ~~~~~
+baseline\rev4\rtl\pe4_sched.sv:475:29: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.kb = s.kb + 17'(1);
+                       ~~~~ ^ ~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:476:36: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                             ~~~~  ^ ~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:476:38: warning: implicit conversion changes signedness from 'bit signed[16:0]' to 'logic[31:0]' [-Wsign-conversion]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                                     ^~~~~~~~~~~  ~~
+baseline\rev4\rtl\pe4_sched.sv:480:23: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+        s.off = s.off + 17'(1);
+                ~~~~~ ^ ~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:562:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[0].phase;
+                                       ~~ ^~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:570:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups0);
+                                         ~~ ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:588:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[1].phase;
+                                       ~~ ^~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:596:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups1);
+                                         ~~ ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:654:45: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~^~~~~
+baseline\rev4\rtl\pe4_sched.sv:654:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                            ~^~~~
+baseline\rev4\rtl\pe4_sched.sv:654:51: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:654:53: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                                  ~ ^
+baseline\rev4\rtl\pe4_sched.sv:654:55: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~~~~~ ^ ~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:656:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+baseline\rev4\rtl\pe4_sched.sv:656:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+baseline\rev4\rtl\pe4_sched.sv:656:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:656:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+baseline\rev4\rtl\pe4_sched.sv:661:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+baseline\rev4\rtl\pe4_sched.sv:661:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+baseline\rev4\rtl\pe4_sched.sv:661:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:661:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+baseline\rev4\rtl\pe4_sched.sv:664:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+baseline\rev4\rtl\pe4_sched.sv:664:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+baseline\rev4\rtl\pe4_sched.sv:664:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:664:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+baseline\rev4\rtl\pe4_sched.sv:713:61: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                            ~~~~~~~~~~~~~~~ ^ ~
+baseline\rev4\rtl\pe4_sched.sv:713:63: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                                            ~ ^
+baseline\rev4\rtl\pe4_sched.sv:735:50: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                                last_hup_pass <= slot[0].pass_id;
+                                              ~~ ^~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:753:34: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                last_hup_pass <= slot[0].pass_id;
+                              ~~ ^~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:771:42: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ^    ~
+baseline\rev4\rtl\pe4_sched.sv:771:47: warning: arithmetic between operands of different types ('int' and 'logic[5:0]') [-Warith-op-mismatch]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ~~~~ ^ ~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:773:42: warning: implicit conversion truncates from 32 to 5 bits [-Wwidth-trunc]
+                            hup_beats <= (6'(slot[0].n_tok) * 36 + 7) / 8;
+                                      ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:919:55: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+                        (xfifo_out_idx == (exp_kind ? {7'b0, exp_grp}
+                                       ~~             ^~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:920:55: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+                                                    : exp_idx_full)) &&
+                                                      ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1003:42: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~             ^~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1003:60: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~                               ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1004:53: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+    wire xs_writable = (exp_grp <= 1) || (gu_iss_kb >= 17'(64*(int'(exp_grp)-1)));
+                                          ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1006:34: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+                      (gu_iss_kb >= 17'(2*int'(exp_out_idx) - 2));
+                       ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1011:31: warning: useless cast from 'logic[10:0]' to the same type [-Wuseless-cast]
+    wire [10:0] quant_tag = 11'({hsel, quant_lane, quant_idx});
+                            ~~^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1096:39: warning: implicit conversion changes signedness from 'logic signed[4:0]' to 'logic[4:0]' [-Wsign-conversion]
+                    err_first_bit_n = 5'(b);
+                                    ~ ^~~~~
+baseline\rev4\rtl\pe4_sched.sv:1169:31: warning: if statement has empty body (put the semicolon on a separate line to silence this warning) [-Wempty-body]
+        if (reg_wr_addr == 0) ;   // no-op guard
+                              ^
+baseline\rev4\rtl\pe4_sched.sv:1175:38: warning: implicit conversion truncates from 37 to 32 bits [-Wwidth-trunc]
+            12'h010: reg_rd_data_c = {24'b0, err_first_bit, err_first_pass};
+                                   ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1179:42: warning: implicit conversion changes signedness from 'bit signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+            if (reg_rd_addr == 12'h020 + 12'(4*i)) reg_rd_data_c = cnt[i];
+                            ~~           ^~~~~~~~
+baseline\rev4\rtl\pe4_sched.sv:1190:32: warning: implicit conversion truncates from 9 to 8 bits [-Wwidth-trunc]
+    assign tile_status_level = {run_active_any, xfifo_empty, pstate[2:0],
+                             ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sram.sv:107:36: warning: comparison of differently signed types ('logic[1:0]' and 'bit signed[1:0]') [-Wsign-compare]
+    assign rd_ready = (outstanding < 2'(RRAM_CREDITS));
+                       ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_sram.sv:121:35: warning: comparison of differently signed types ('logic[20:0]' and 'int') [-Wsign-compare]
+                else if (sim_addr < WORDS) mem[sim_addr] <= sim_data;
+                         ~~~~~~~~ ^ ~~~~~
+baseline\rev4\rtl\pe4_sram.sv:134:28: warning: implicit conversion changes signedness from 'logic signed[1:0]' to 'logic[1:0]' [-Wsign-conversion]
+            outstanding <= 2'(int'(outstanding) + delta);
+                        ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_staging.sv:29:42: warning: comparison of differently signed types ('logic signed[2:0]' and 'logic[2:0]') [-Wsign-compare]
+            .clk(clk), .we(wr_x && 3'(t) == wr_lane), .wbe('1),
+                                   ~~~~~ ^~ ~~~~~~~
+baseline\rev4\rtl\pe4_staging.sv:32:40: warning: output port 'rvalid' is explicitly connected to nothing [-Wempty-output-connection]
+            .rdata(xq[512*t +: 512]), .rvalid());
+                                       ^~~~~~
+baseline\rev4\rtl\pe4_staging.sv:36:43: warning: comparison of differently signed types ('logic signed[2:0]' and 'logic[2:0]') [-Wsign-compare]
+            .clk(clk), .we(wr_xs && 3'(t) == wr_lane), .wbe('1),
+                                    ~~~~~ ^~ ~~~~~~~
+baseline\rev4\rtl\pe4_staging.sv:39:41: warning: output port 'rvalid' is explicitly connected to nothing [-Wempty-output-connection]
+            .rdata(xsq[512*t +: 512]), .rvalid());
+                                        ^~~~~~
+baseline\rev4\rtl\pe4_staging.sv:56:52: warning: arithmetic between operands of different types ('integer' and 'logic[31:0]') [-Warith-op-mismatch]
+            assign xs_data[8*mt +: 8] = xsq[512*mt + 8*kb_qq[5:0] +: 8];
+                                            ~~~~~~ ^ ~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_yacc.sv:84:42: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(mul_a[c]), .b(mul_b[c]), .out_valid(), .result(mul_r[c]));
+                                         ^~~~~~~~~
+baseline\rev4\rtl\pe4_yacc.sv:88:58: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addb_vo[c]), .result(addb_r[c]), .commit_value());
+                                                         ^~~~~~~~~~~~
+baseline\rev4\rtl\pe4_yacc.sv:92:56: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(add_vo[c]), .result(add_r[c]), .commit_value());
+                                                       ^~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:125:57: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                              ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:125:59: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                                        ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:127:43: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:127:45: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                          ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:159:50: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                    if (load_cen[c] && load_base + c < 80)
+                                       ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:159:52: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (load_cen[c] && load_base + c < 80)
+                                                 ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:161:44: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                 ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:161:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                           ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:162:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (cstate)
+            ^~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:181:31: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                    craddr <= 10'(10 * int'(cur_slot) + int'(row_sel));
+                           ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:200:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr1 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:205:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr0 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\rev4\rtl\pe4_yacc.sv:248:12: warning: implicit net 'yield_stall' created [-Wimplicit-net]
+    assign yield_stall = drain_yield;
+           ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:264:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (dstate)
+            ^~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:278:38: warning: implicit conversion truncates from 32 to 7 bits [-Wwidth-trunc]
+                        drow_last <= (drain_col_start + drain_count - 1) >> 3;
+                                  ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:291:35: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                        draddr <= 10'(10 * int'(dslot) + int'(drow));
+                               ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\rev4\rtl\pe4_yacc.sv:300:35: warning: implicit conversion truncates from 10 to 8 bits [-Wwidth-trunc]
+                            col = {drow, 3'(c)};
+                                ~ ^~~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:192:10: warning: output port 'busy' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+         ^~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:192:45: warning: output port 'out_done' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                            ^~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:192:58: warning: output port 'out_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                                         ^~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:193:10: warning: output port 'out_token_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+         ^~~~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:193:29: warning: output port 'out_col_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+                            ^~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:194:40: warning: output port 'out_error' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_results(pe_out_results), .out_error(), .error_sticky(pe_err_sticky),
+                                       ^~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:195:41: warning: output port 'rd_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                        ^~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:195:54: warning: output port 'rd_data' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                                     ^~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:208:10: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+         ^~~~~~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:208:31: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+                              ^~~~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:220:10: warning: output port 'err_pulse' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+         ^~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:220:24: warning: output port 'err_idx' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+                       ^~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:274:25: warning: output port 'run_active_any' is explicitly connected to nothing [-Wempty-output-connection]
+        .sync1(sync1), .run_active_any(),
+                        ^~~~~~~~~~~~~~
+baseline\rev4\rtl\tile_ffn_v4.sv:275:37: warning: output port 'tile_status_level' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_status(err_status_q), .tile_status_level(),
+                                    ^~~~~~~~~~~~~~~~~
+rtl\pe4_vec_add.sv:51:57: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(sum_valid[i]), .result(sum[i]), .commit_value());
+                                                        ^~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:121:42: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(mul_a[c]), .b(mul_b[c]), .out_valid(), .result(mul_r[c]));
+                                         ^~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:125:58: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addb_vo[c]), .result(addb_r[c]), .commit_value());
+                                                         ^~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:129:56: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(add_vo[c]), .result(add_r[c]), .commit_value());
+                                                       ^~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:162:57: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                              ~~~~~~~~~ ^ ~
+rtl\pe4_yacc_upgrade.sv:162:59: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                                        ~ ^
+rtl\pe4_yacc_upgrade.sv:164:43: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                ~~~~~~~~~ ^ ~
+rtl\pe4_yacc_upgrade.sv:164:45: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                          ~ ^
+rtl\pe4_yacc_upgrade.sv:196:50: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                    if (load_cen[c] && load_base + c < 80)
+                                       ~~~~~~~~~ ^ ~
+rtl\pe4_yacc_upgrade.sv:196:52: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (load_cen[c] && load_base + c < 80)
+                                                 ~ ^
+rtl\pe4_yacc_upgrade.sv:198:44: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                 ~~~~~~~~~ ^ ~
+rtl\pe4_yacc_upgrade.sv:198:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                           ~ ^
+rtl\pe4_yacc_upgrade.sv:199:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (cstate)
+            ^~~~
+rtl\pe4_yacc_upgrade.sv:218:31: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                    craddr <= 10'(10 * int'(cur_slot) + int'(row_sel));
+                           ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:237:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr1 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:242:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr0 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:302:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (dstate)
+            ^~~~
+rtl\pe4_yacc_upgrade.sv:316:38: warning: implicit conversion truncates from 32 to 7 bits [-Wwidth-trunc]
+                        drow_last <= (drain_col_start + drain_count - 1) >> 3;
+                                  ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:329:35: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                        draddr <= 10'(10 * int'(dslot) + int'(drow));
+                               ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe4_yacc_upgrade.sv:338:35: warning: implicit conversion truncates from 10 to 8 bits [-Wwidth-trunc]
+                            col = {drow, 3'(c)};
+                                ~ ^~~~~~~~~~~~~

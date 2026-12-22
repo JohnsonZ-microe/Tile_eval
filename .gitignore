@@ -6,3 +6,6 @@ vcd/
 spyglass_results/
 *.vcd
 *.pyc
+
+# Isolated Rev5 migration / checkout verification
+.rev5-validation/

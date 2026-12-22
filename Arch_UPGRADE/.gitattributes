@@ -1,0 +1,3 @@
+# Frozen manifests hash original bytes, including line endings.
+# Override the repository text normalization for this imported source tree.
+* -text

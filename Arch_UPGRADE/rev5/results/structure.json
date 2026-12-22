@@ -1,0 +1,119 @@
+{
+  "scope": "elaborated tile_ffn_v5.yacc_u; excludes unchanged matrix PE",
+  "counts": {
+    "pe5_vec_bank_port": 1,
+    "pe4_sram": 2,
+    "pe4_fmul": 8,
+    "pe3_add": 16,
+    "pe3_round_pipe": 16,
+    "pe3_lod": 16
+  },
+  "vector_extra_math": [],
+  "paths": [
+    [
+      "tile_ffn_v5.yacc_u.ybank0",
+      "pe4_sram"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.ybank1",
+      "pe4_sram"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[0].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[0].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[0].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[1].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[1].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[1].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[2].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[2].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[2].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[3].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[3].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[3].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[4].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[4].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[4].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[5].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[5].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[5].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[6].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[6].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[6].ay",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[7].fm",
+      "pe4_fmul"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[7].ab",
+      "pe3_add"
+    ],
+    [
+      "tile_ffn_v5.yacc_u.rowmath[7].ay",
+      "pe3_add"
+    ]
+  ],
+  "status": "passed"
+}

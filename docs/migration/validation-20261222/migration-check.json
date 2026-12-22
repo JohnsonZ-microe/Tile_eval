@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "repository": "https://github.com/JohnsonZ-microe/Tile_eval.git",
+  "base_commit": "bde111f4fc9ea1f7194b4b9f487c6f1e1a972e0d",
+  "imported_files": 534,
+  "source_copy_sha256": "passed",
+  "git_checkout_sha256": "passed",
+  "isolated_checkout": ".rev5-validation/migration-20261222/checkout",
+  "verification": "verification.json",
+  "dependency_environment": "Python 3.13.5 / NumPy 2.3.3 / pyslang 12.2.0; pyslang from existing isolated local dependency cache",
+  "dynamic_rtl": "not_run",
+  "original_rev4_modified": false
+}

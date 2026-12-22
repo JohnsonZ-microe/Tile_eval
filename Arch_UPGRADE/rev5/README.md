@@ -1,0 +1,48 @@
+# Arch_UPGRADE · Rev5
+
+本目录是新的开发入口，顶层为 `tile_ffn_v5`，新增模块采用 `pe5_` 前缀。Rev4 源码、冻结依赖、上一版扩展及其历史结果不作修改。
+
+**交付状态：单 Tile RTL 实现、参考模型和接入规范已提供；模型与静态检查通过，尚未完成动态 RTL 验证。** 本机未安装 VCS；补充尝试的 Icarus 12 无法解析原 Rev4 的 package 数组常量。没有为通过工具检查改写冻结源码。不能据此宣称 STEP 周期一致、64 Tile 芯片 RTL 已验证或综合/时序已收敛。
+
+## 入口
+
+- [设计约束](docs/SPEC.md)
+- [Norm、HUB、统计网络与 HDMA 接口](docs/INTERFACES.md)
+- [bank 生命周期、资源复用与有限缓冲](docs/BANKS.md)
+- [验证结果与待完成项](docs/VALIDATION.md)
+- [机器可读验证记录](results/verification.json)
+- [Rev4 来源及冻结哈希](source_manifest.json)
+
+## 已落地内容
+
+| 范围 | 实现 | 当前证据 |
+|---|---|---|
+| 算术共享 | `pe5_yacc` 将原 YACC 加乘输入复用给向量请求，跟踪在途结果 | 展开得到 8 个 FP32 乘法器、16 个 FP32 加法器、2 个 y-bank；额外向量阵列为 0 |
+| 向量控制器 | `pe5_norm`：ADD、两扫描 RMSNorm、三扫描 LayerNorm、参数读取、结果/残差导出 | RTL 与 testbench 静态展开通过；动态待测 |
+| Tile 接入 | `pe5_vec_link`、`pe5_bus`、`tile_ffn_v5`；原树物理宽度不变 | 单 Tile 接口和编解码已实现，树节点 RTL 未改造 |
+| 数值基准 | `model/reference.py`、独立标量参考测试 | 逐步 FP32 舍入；保留 subnormal；有限输入契约 |
+| HUB / 统计 | `model/hub.py`、`model/integration.py` | 64 槽、位图、身份与阶段检查、固定归约、协议重放模型测试 |
+| HDMA | `model/hdma.py` | 64 B ING、版本化 128 B 向量头、32 B EGR、完成顺序与写回检查模型 |
+| STEP 回归 | `tb/tb_step_v5.sv` | 复用原 Rev4 bench，加入 Rev4 shadow 逐周期对照；**未运行 VCS** |
+
+两块 bank 均由向量操作独占。首版每 Tile 一次一个 token/group、一行一个算术请求，不做 STEP/Norm 重叠，也不将旧 STEP 的矩阵形状扩展为通用 Linear。
+
+## 复现
+
+在此目录运行，Python 需要 NumPy；静态检查需要 pyslang（本机使用前一原型隔离安装的版本 12.2.0）。
+
+```powershell
+C:/ProgramData/miniconda3/python.exe scripts/verify.py
+```
+
+在已配置 VCS 的环境运行：
+
+```sh
+python scripts/run_vcs.py --suite all --step-suite full
+```
+
+VCS runner 复用冻结的 Rev4 向量发生器、ROM、bench 和 `-full64 -sverilog` 方式，结果写到新建的 `results/vcs-<timestamp>`。STEP replay 同时驱动原 Rev4 与 Rev5，并比较每周期控制信号和有效上行 phit。向量 bench 实例化一个真实 Tile，其余 63 Tile 的统计由模型计算，不能称为 64 Tile RTL 仿真。
+
+`tools/derive_sv.py`、`tools/derive_reference.py` 从冻结源可复现生成共享模块和参考模型。编辑这些生成器或 `tools/top_vector.sv.inc` 后重新生成；手写控制器和消息适配器位于 `rtl/pe5_norm.sv`、`rtl/pe5_vec_link.sv`。
+
+本阶段没有发布芯片吞吐、面积、频率或端到端加速比。后续仍须完成 VCS 验收，以及真实统计树、HUB 标量单元、HDMA/CDC/驱动的集成。

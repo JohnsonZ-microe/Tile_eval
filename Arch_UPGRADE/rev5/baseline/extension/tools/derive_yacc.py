@@ -1,0 +1,110 @@
+"""Reproduce the isolated Rev4 y-bank extension from the immutable baseline."""
+from pathlib import Path
+import argparse
+
+ROOT = Path(__file__).resolve().parents[1]
+
+PORTS = '''    // The caller must fence PE/STEP and release all legacy live tensors.
+    input logic vec_lock_req, vec_resources_free,
+    output logic vec_lock_grant, vec_conflict,
+    input logic vec_req_valid,
+    output logic vec_req_ready,
+    input logic vec_req_write, vec_req_bank,
+    input logic [9:0] vec_req_row,
+    input logic [255:0] vec_req_data,
+    input logic [31:0] vec_req_be,
+    output logic vec_rsp_valid,
+    input logic vec_rsp_ready,
+    output logic [255:0] vec_rsp_data,
+    output logic vec_rsp_error,
+'''
+
+MEMORY = '''    logic vm_we, vm_re, vm_bank, vm_idle;
+    logic [9:0] vm_row;
+    logic [255:0] vm_data;
+    logic [31:0] vm_be;
+    pe4_vec_bank_port vector_port (
+        .clk, .rst_n, .leased(vec_lock_grant && vec_lock_req),
+        .req_valid(vec_req_valid), .req_ready(vec_req_ready),
+        .req_write(vec_req_write), .req_bank(vec_req_bank),
+        .req_row(vec_req_row), .req_data(vec_req_data), .req_be(vec_req_be),
+        .rsp_valid(vec_rsp_valid), .rsp_ready(vec_rsp_ready),
+        .rsp_data(vec_rsp_data), .rsp_error(vec_rsp_error), .idle(vm_idle),
+        .mem_we(vm_we), .mem_re(vm_re), .mem_bank(vm_bank),
+        .mem_row(vm_row), .mem_data(vm_data), .mem_be(vm_be),
+        .bank0_data(yq0), .bank1_data(yq1), .bank0_valid(rv0), .bank1_valid(rv1));
+    // Exactly the two original SRAM instances, with exclusive port muxes.
+    pe4_sram #(.WIDTH(256), .DEPTH(640), .LAT(2)) ybank0 (
+        .clk, .we(vec_lock_grant ? (vm_we && !vm_bank) : we0),
+        .wbe(vec_lock_grant ? vm_be : 32'hffffffff),
+        .waddr(vec_lock_grant ? vm_row : waddr0),
+        .wdata(vec_lock_grant ? vm_data : wdata0),
+        .re(vec_lock_grant ? (vm_re && !vm_bank) : re0),
+        .raddr(vec_lock_grant ? vm_row : raddr0), .rdata(yq0), .rvalid(rv0));
+    pe4_sram #(.WIDTH(256), .DEPTH(640), .LAT(2)) ybank1 (
+        .clk, .we(vec_lock_grant ? (vm_we && vm_bank) : we1),
+        .wbe(vec_lock_grant ? vm_be : 32'hffffffff),
+        .waddr(vec_lock_grant ? vm_row : waddr1),
+        .wdata(vec_lock_grant ? vm_data : wdata1),
+        .re(vec_lock_grant ? (vm_re && vm_bank) : re1),
+        .raddr(vec_lock_grant ? vm_row : raddr1), .rdata(yq1), .rvalid(rv1));
+'''
+
+LEASE = '''    // Whole-bank lease prototype. A grant is NOT inferred just from
+    // CIDLE: legacy V bits, drain/commit pipelines and external PE ownership
+    // must all be empty. Three quiet edges flush the registered SRAM path.
+    logic legacy_live, lease_quiet;
+    logic [1:0] quiet_count;
+    always_comb begin
+        legacy_live = 0;
+        for (int b = 0; b < 2; b++)
+            for (int s = 0; s < 64; s++) legacy_live |= vbit[b][s];
+    end
+    assign lease_quiet = vec_resources_free && !legacy_live &&
+        cstate == CIDLE && dstate == DIDLE && !load_valid &&
+        !commit_trigger && !drain_valid && !yb_valid &&
+        !we0 && !we1 && !re0 && !re1 && !cre && !dre &&
+        !rv0 && !rv1 && !v_set_req && !v_clr_req;
+    always_ff @(posedge clk) begin
+        if (!rst_n) begin
+            vec_lock_grant <= 0; quiet_count <= 0; vec_conflict <= 0;
+        end else begin
+            if (!vec_lock_grant) begin
+                if (vec_lock_req && lease_quiet) begin
+                    if (quiet_count == 2) begin
+                        vec_lock_grant <= 1; quiet_count <= 0;
+                    end else quiet_count <= quiet_count + 1'b1;
+                end else quiet_count <= 0;
+            end else begin
+                if (load_valid || commit_trigger || drain_valid || !vec_resources_free)
+                    vec_conflict <= 1; // sticky integration contract violation
+                if (!vec_lock_req && vm_idle) vec_lock_grant <= 0;
+            end
+        end
+    end
+'''
+
+def derive():
+    text = (ROOT/'baseline/rev4/rtl/pe4_yacc.sv').read_text(encoding='utf-8')
+    text = text.replace('module pe4_yacc #(', 'module pe4_yacc_upgrade #(', 1)
+    text = text.replace('    input  logic clk, rst_n,', PORTS+'    input  logic clk, rst_n,', 1)
+    start = text.index('    pe4_sram #(')
+    end = text.index('    logic [31:0] dbuf', start)
+    text = text[:start]+MEMORY+text[end:]
+    text = text.replace('assign commit_busy = (cstate != CIDLE);',
+                        'assign commit_busy = (cstate != CIDLE) || vec_lock_req || vec_lock_grant;')
+    text = text.replace('if (load_valid)\n', 'if (load_valid && !vec_lock_grant)\n')
+    text = text.replace('CIDLE: if (commit_trigger)', 'CIDLE: if (commit_trigger && !vec_lock_grant)')
+    text = text.replace('DIDLE: if (drain_valid)', 'DIDLE: if (drain_valid && !vec_lock_grant)')
+    text = text.replace('    assign yield_stall =', '    logic yield_stall;\n    assign yield_stall =')
+    text = text.replace('    // vbit has exactly ONE', LEASE+'    // vbit has exactly ONE')
+    return '// Generated by tools/derive_yacc.py; do not hand edit.\n'+text
+
+if __name__ == '__main__':
+    parser=argparse.ArgumentParser(); parser.add_argument('--check',action='store_true')
+    args=parser.parse_args(); dst=ROOT/'rtl/pe4_yacc_upgrade.sv'
+    if args.check:
+        assert dst.read_text(encoding='utf-8') == derive(), 'derived RTL is stale'
+        print('derived YACC matches frozen baseline plus extension')
+    else:
+        dst.write_text(derive(),encoding='utf-8')

@@ -1,0 +1,7 @@
+{
+  "dynamic_rtl": "not_run",
+  "tool": "VCS",
+  "scope": "single Tile; STEP V4/V5 shadow; HUB is model",
+  "commands": [],
+  "reason": "VCS executable unavailable"
+}

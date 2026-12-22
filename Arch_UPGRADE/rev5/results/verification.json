@@ -1,0 +1,93 @@
+{
+  "revision": "Rev5",
+  "architecture": "Arch_UPGRADE",
+  "timestamp": "2026-12-22T18:47:31.572222",
+  "checks": {
+    "generated_rtl": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/derive_sv.py",
+        "--check"
+      ]
+    },
+    "generated_reference": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/derive_reference.py",
+        "--check"
+      ]
+    },
+    "python_models": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    },
+    "static_rtl_and_benches": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/check_rtl.py"
+      ]
+    },
+    "arithmetic_structure": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/check_structure.py"
+      ]
+    },
+    "vector_generation": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/gen_vectors.py"
+      ]
+    }
+  },
+  "dynamic_rtl": "not_run",
+  "VCS": "unavailable locally",
+  "chip_rtl": "not_in_scope",
+  "synthesis_timing_area": "not_run",
+  "throughput": "not_reported",
+  "preserved_dependencies": 424,
+  "preserved_prototype_files": 42,
+  "source_hashes": {
+    "rtl/pe5_bus.sv": "f2dddf46c826438482ee46936bca91afc2f2120978d6e4d977a1db5e7c334919",
+    "rtl/pe5_norm.sv": "24331d73cfc8c9933d48abed2d13461784d74d5378789aa14ebf92a951d3a47d",
+    "rtl/pe5_param_reader.sv": "95a21ec335adf632e600b25c4e8f26f4936d920a8ff3c8c49e578182ce20955c",
+    "rtl/pe5_pkg.sv": "991dec8d1ed8586e74d7b26e09933c2349b786e482baf02867c0f44fc7b83c08",
+    "rtl/pe5_vec_bank_port.sv": "d22db26afdd3070f706f03df6ecb1573d61eb196c7afc96c251480e77cc8eff6",
+    "rtl/pe5_vec_codec.sv": "b0b66a65fb959deb2ce127bab43f486b488e28be2672fe63989d1379c3a9343d",
+    "rtl/pe5_vec_link.sv": "cd3f1b2c1cf151823f7490c4efde141e60e48c538e0491354bef1b3b7e1353e5",
+    "rtl/pe5_yacc.sv": "cea8ff4b2782ece98dbbdd58e0fb778fed7767530e7316727effbc4952997a80",
+    "rtl/tile_ffn_v5.sv": "c16f2f432e91c68fc1dae6bc72896345adaf88e95d0e46dc81b9cd2be470b5da",
+    "model/hdma.py": "cff6cbbd49cb2269f826379ec7cf4f7ebab53de909f90ecb4305ad91a9bdafe3",
+    "model/hub.py": "7a95268c43a4f0dc4c67b284607b710a5b69a75627bd83f7b8c3df3132fe3a17",
+    "model/integration.py": "2dc27d6bdfbe649bba926f58475b796ff9628ce48bd63c823480e2599547a6b6",
+    "model/protocol.py": "1dbddb7a18cbe7f5c67dd2d71151462c0c25f14692b867bdf4ac1d551597c2cb",
+    "model/reference.py": "a0c13c03e11695354062e159cd684b4a43049ba28760c8aa5417ee0e1cba359b",
+    "tools/bootstrap.py": "56ef4acdc99c9388c06847750e17a019f1d3b8c8c1b07db595f155c0ee70fcf0",
+    "tools/check_rtl.py": "89ba37ace0b5dc2675194b0cc335ff395c4d8c1300b56a1898ed304bc611c5bc",
+    "tools/check_structure.py": "ab394b6f884442f439dea8cf5aebcb0018314f9074e3e434a67543d5cf6cd835",
+    "tools/derive_reference.py": "2a36bc3012e5f41e5831b044963f91f5bdbfcb228cad1b7ed71348ff1eb3d34b",
+    "tools/derive_sv.py": "53e9af4ee3065901eeddff656024d5eeb78c671ed81d1d5dc5162ee30010e50b",
+    "tools/gen_legacy_bench.py": "a307b3c2f7450d53ea897e01c4b3ea78e318c4e72c08255e09c0dd5ac824fedf",
+    "tools/gen_vectors.py": "a4ed5edc9191259caa1140c7d54b7dacf49ca6a8e66aaf9af0d386f8ea9393e6",
+    "tools/top_vector.sv.inc": "c629cfae4f741a819b78c45738114d136e1ca76c82d5bf51fac89c8d87335f2a",
+    "tests/test_rev5.py": "14354e945268de0383955e9033b153e9f5f43e23d6fa9276efd165d5bee8a35c",
+    "tb/tb_step_v5.sv": "dcef55e2d735ddf535208b70e4c00170d3a9118f2ff4ee6bb93741109947a6cb",
+    "tb/tb_vec_v5.sv": "1fba144126fffd885fc9e0ce2c342aeecffc567c33c168a978fcc535329945b4",
+    "scripts/run_vcs.py": "eb48f96547f2fc74b9a03076fe65d524af59b36f4ebbdc496551a317d6398ada",
+    "scripts/verify.py": "da5c8ca561a4f6163c494b2b35249620b64aab269517e5114505f1867dffbaaf"
+  },
+  "qualification": "model_and_static_only; dynamic RTL acceptance pending"
+}

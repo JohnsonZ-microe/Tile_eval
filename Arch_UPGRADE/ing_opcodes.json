@@ -1,0 +1,109 @@
+{
+  "architecture": "Arch_UPGRADE",
+  "version": "rev5-v1",
+  "date": "2026-12-22",
+  "artifact_kind": "architecture_specification",
+  "implementation_status": "single_tile_rtl_and_external_models_static_only",
+  "ing_descriptor_bytes": 64,
+  "opcode_byte_offset": 37,
+  "capability_negotiation_required": true,
+  "opcodes": [
+    {
+      "code": 1,
+      "hex": "0x01",
+      "name": "STEP",
+      "status": "existing",
+      "payload": "legacy_step_header_and_records",
+      "semantics": "existing FFN/MoE execution"
+    },
+    {
+      "code": 2,
+      "hex": "0x02",
+      "name": "RMSNORM",
+      "status": "user_defined_extension",
+      "payload": "versioned_vector_operation_header",
+      "input_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "output_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "compute_dtype": "FP32",
+      "gamma_dtype": "FP32",
+      "modes_proposed": [
+        "NORMAL",
+        "FUSE_ADD",
+        "FUSE_ADD_RETURN_RESIDUAL"
+      ]
+    },
+    {
+      "code": 3,
+      "hex": "0x03",
+      "name": "LayerNorm",
+      "status": "user_defined_extension",
+      "payload": "versioned_vector_operation_header",
+      "input_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "output_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "compute_dtype": "FP32",
+      "gamma_dtype": "FP32",
+      "beta_dtype": "FP32",
+      "modes_proposed": [
+        "NORMAL",
+        "FUSE_ADD",
+        "FUSE_ADD_RETURN_RESIDUAL"
+      ]
+    },
+    {
+      "code": 4,
+      "hex": "0x04",
+      "name": "ADD",
+      "status": "user_defined_extension",
+      "payload": "versioned_vector_operation_header",
+      "input_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "output_dtypes": [
+        "BF16",
+        "FP32"
+      ],
+      "compute_dtype": "FP32",
+      "modes_proposed": [
+        "ELEMENTWISE_ADD",
+        "SHORTCUT"
+      ]
+    }
+  ],
+  "unsupported_opcode_policy": "reject before execution",
+  "vector_header_wire_layout_status": "rev5_model_v1_128B_defined",
+  "new_modes_location": "versioned operation header; legacy ING flags remain unchanged",
+  "proposed_scalar_placement": "HUB model FP32 divide, rounded sqrt, divide; RTL pending",
+  "proposed_local_placement": "Tile y-bank access, FP32 add/mul, local reduction, RRAM affine parameter reader",
+  "confirmed_dataflow": "main to A; GPU residual streams through bounded FIFO; FP32 sum to B; fused Norm output to A; residual retained in B",
+  "parameter_storage": {
+    "location": "RRAM",
+    "format": "RAW_FP32",
+    "word_bytes": 128,
+    "elements_per_word": 32,
+    "scale": false
+  },
+  "layernorm_scans": [
+    "mean",
+    "centered_sum_of_squares",
+    "output"
+  ],
+  "expert_aggregation_before_branch_rounding_and_add": true,
+  "rtl_dynamic_simulation_status": "not_run",
+  "performance_qualification": "pending",
+  "active_revision": "rev5",
+  "interface_spec": "rev5/docs/INTERFACES.md",
+  "vector_header_bytes": 128
+}

@@ -1,0 +1,17 @@
+test_add_streaming_and_dtypes (test_upgrade.UpgradeTests.test_add_streaming_and_dtypes) ... ok
+test_all_shapes_and_modes (test_upgrade.UpgradeTests.test_all_shapes_and_modes) ... ok
+test_bf16_input_norm (test_upgrade.UpgradeTests.test_bf16_input_norm) ... ok
+test_bf16_round_to_nearest_even (test_upgrade.UpgradeTests.test_bf16_round_to_nearest_even) ... ok
+test_branch_rounding_before_shortcut (test_upgrade.UpgradeTests.test_branch_rounding_before_shortcut) ... ok
+test_capacity_and_invalid_arguments (test_upgrade.UpgradeTests.test_capacity_and_invalid_arguments) ... ok
+test_constant_and_near_constant_layernorm (test_upgrade.UpgradeTests.test_constant_and_near_constant_layernorm) ... ok
+test_lease_epoch_identity_and_aggregation (test_upgrade.UpgradeTests.test_lease_epoch_identity_and_aggregation) ... ok
+test_padding_and_group_isolation (test_upgrade.UpgradeTests.test_padding_and_group_isolation) ... ok
+test_parameter_capacity_atomic (test_upgrade.UpgradeTests.test_parameter_capacity_atomic) ... ok
+test_parameter_words_and_fp32_bits (test_upgrade.UpgradeTests.test_parameter_words_and_fp32_bits) ... ok
+test_preserve_unrounded_fused_sum (test_upgrade.UpgradeTests.test_preserve_unrounded_fused_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.437s
+
+OK

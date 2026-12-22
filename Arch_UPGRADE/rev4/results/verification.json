@@ -1,0 +1,159 @@
+{
+  "revision": "0.2",
+  "time_utc": "2026-12-22T09:35:52.534061+00:00",
+  "python": "3.13.5",
+  "numpy": "2.3.3",
+  "functional_tests": {
+    "run": 12,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "derived_yacc_matches": true,
+  "provenance": [
+    {
+      "copy": "baseline/rev3/rtl/pe3_cpa.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/pe3_dot32.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/pe3_float.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/pe3_pkg.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/pe3_probes.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/pe3_round.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev3/rtl/tile_pe_v3.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_act.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_blackbox.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_bus.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_fmul.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_hbuf.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_pkg.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_probes.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_quant.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_sched.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_sigmoid_rom.hex",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_sram.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_staging.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_yacc.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/pe4_yacc_variants.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    },
+    {
+      "copy": "baseline/rev4/rtl/tile_ffn_v4.sv",
+      "baseline_matches": true,
+      "source_matches": true
+    }
+  ],
+  "numerical_diagnostics": {
+    "example_max_abs_error_vs_fp64": 5.597209780106027e-07,
+    "near_constant_layernorm": [
+      {
+        "mean_level": 100,
+        "alternating_amplitude": 0.0,
+        "max_abs_error_vs_fp64": 0.0
+      },
+      {
+        "mean_level": 100,
+        "alternating_amplitude": 0.001,
+        "max_abs_error_vs_fp64": 0.0034149187849774054
+      }
+    ],
+    "scalar_division_reference": "FP32(sum / FP32(D)); not reciprocal multiply",
+    "reciprocal_multiply_counterexample": {
+      "D": 7168,
+      "constant_input": 100,
+      "mean_via_reciprocal": 100.00000762939453,
+      "mean_via_division": 100.0,
+      "measured_prior_max_abs_output_error": 0.007629172410815954
+    },
+    "qualification": "synthetic stimuli only; not GPU bit parity or task accuracy"
+  },
+  "missing_evidence": [
+    "dynamic RTL simulation",
+    "STEP regression simulation",
+    "Norm hardware integration",
+    "tree/backpressure simulation",
+    "full model numerical validation",
+    "cycle model",
+    "synthesis/PPA"
+  ],
+  "functional_and_provenance_checks_passed": true
+}

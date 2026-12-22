@@ -1,0 +1,24 @@
+test_bad_descriptor_waits_behind_prior_work (test_rev5.Dma.test_bad_descriptor_waits_behind_prior_work) ... ok
+test_completion_order_capacity_and_write_fence (test_rev5.Dma.test_completion_order_capacity_and_write_fence) ... ok
+test_header_alias_overflow_and_epoch_reset (test_rev5.Dma.test_header_alias_overflow_and_epoch_reset) ... ok
+test_ring_blocked_until_completion_consumed (test_rev5.Dma.test_ring_blocked_until_completion_consumed) ... ok
+test_ring_wrap_and_legacy_dispatch (test_rev5.Dma.test_ring_wrap_and_legacy_dispatch) ... ok
+test_64_tile_statistics_reordering_and_rounded_scalar (test_rev5.Network.test_64_tile_statistics_reordering_and_rounded_scalar) ... ok
+test_credits_and_barrier (test_rev5.Network.test_credits_and_barrier) ... ok
+test_full_protocol_model_replay (test_rev5.Network.test_full_protocol_model_replay) ... ok
+test_identity_stage_empty_overflow (test_rev5.Network.test_identity_stage_empty_overflow) ... ok
+test_parameter_identity_and_rram_manifest (test_rev5.Network.test_parameter_identity_and_rram_manifest) ... ok
+test_wire_offsets_and_up (test_rev5.Network.test_wire_offsets_and_up) ... ok
+test_aggregation_and_quiescence (test_rev5.Numerics.test_aggregation_and_quiescence) ... ok
+test_banks_lifetime_identity_reset (test_rev5.Numerics.test_banks_lifetime_identity_reset) ... ok
+test_dimension_dtype_opcode_matrix (test_rev5.Numerics.test_dimension_dtype_opcode_matrix) ... ok
+test_independent_norm_constants_and_near_constants (test_rev5.Numerics.test_independent_norm_constants_and_near_constants) ... ok
+test_numerical_errors_invalidate (test_rev5.Numerics.test_numerical_errors_invalidate) ... ok
+test_parameters_padding_and_boundaries (test_rev5.Numerics.test_parameters_padding_and_boundaries) ... ok
+test_subnormal_retained (test_rev5.Numerics.test_subnormal_retained) ... ok
+test_preserved_sources (test_rev5.Provenance.test_preserved_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.978s
+
+OK

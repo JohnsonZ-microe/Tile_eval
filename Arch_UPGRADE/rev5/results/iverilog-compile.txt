@@ -1,0 +1,3 @@
+baseline/Tile_eval/rev4/rtl/pe4_pkg.sv:34: error: localparam must have a value.
+baseline/Tile_eval/rev4/rtl/pe4_pkg.sv:34: syntax error
+I give up.

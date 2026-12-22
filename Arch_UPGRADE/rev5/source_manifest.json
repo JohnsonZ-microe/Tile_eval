@@ -1,0 +1,2170 @@
+{
+  "revision": "rev5",
+  "scope": "immutable original dependencies and preserved prior prototype",
+  "files": [
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_act.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_act.sv",
+      "sha256": "2e203ec73b0a3237f27b23dc8d3c773428db25bd2185e402fc4b18be74ac9d61"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_blackbox.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_blackbox.sv",
+      "sha256": "5cf795b76ab46f5a444d40769ca62a900745077dc1978729aba811232c362bc6"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_bus.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_bus.sv",
+      "sha256": "4bb1f2cf489ecbe3e4289cc242b50197643166f441e0adf140784f9ac6546b8e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_fmul.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_fmul.sv",
+      "sha256": "b4c4758a90373c87a3ade463827cf3d21244e0906bc9264dac753f4b54095ee2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_hbuf.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_hbuf.sv",
+      "sha256": "e00d0788be10c2092f7bf1a2ee97e59b27c36ca517ffc374e14d1d4b1d9f3b99"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_pkg.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_pkg.sv",
+      "sha256": "3b140987785364a96a92642d8d9f7369c4836a6375846a82d798ce9c12c720bb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_probes.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_probes.sv",
+      "sha256": "7c0006ced83573df62fb137e1457795c4a0145e8697aa8be9e3a483aa97e3d36"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_quant.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_quant.sv",
+      "sha256": "19739881155a0775b82442a808b3de93cead5118852e72c3d7f8eed2c9bd8be4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_sched.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_sched.sv",
+      "sha256": "6323b08248e66acb4d679f533eac1e8b6bd768caabcfdd69c0b563b23e026cf6"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_sigmoid_rom.hex",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex",
+      "sha256": "b041becb8f31067459f0f9d9935d10af7cbe036817dc010a6624b41b89c6692c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_sram.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_sram.sv",
+      "sha256": "5f3fa94b574cdd06c635ca0c51b41f375ee4dde2f1c4ab5e16bc635729d48b53"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_staging.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_staging.sv",
+      "sha256": "64b0738bfbb3a10cd884a409887bb4da627821ddc942d14351a115a2d43204cd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_yacc.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_yacc.sv",
+      "sha256": "e8d38acabed2b7d654c0c7ffb66f9e350c8e6e41c882868b530ad861a03ada61"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\pe4_yacc_variants.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/pe4_yacc_variants.sv",
+      "sha256": "0835f01cd7c91738181d723945eb77a94d46b8999d029dc80c1a6df1b338b3b5"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\rtl\\tile_ffn_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/rtl/tile_ffn_v4.sv",
+      "sha256": "1f4951da9a774770980082df1c2ee4857c0b86ab8479229fd80c3bf69de96b16"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\calibration_compare.py",
+      "copy": "baseline/Tile_eval/rev4/model/calibration_compare.py",
+      "sha256": "ab9c502b286d92fcd4daa9188cdf5bbe51d421e070bb61917ce46672d38b2209"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\calibration_stimulus.py",
+      "copy": "baseline/Tile_eval/rev4/model/calibration_stimulus.py",
+      "sha256": "816c24d6fd0f49eff166867caa06a635f1411dd32422c3a1e9084e8a7fb1d92f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\compute_trace.py",
+      "copy": "baseline/Tile_eval/rev4/model/compute_trace.py",
+      "sha256": "3cad6563c1925440216a328fc696c45e1c0cf4b20ff92bb5b3cbb126eb29c5b6"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\probe_reference.py",
+      "copy": "baseline/Tile_eval/rev4/model/probe_reference.py",
+      "sha256": "4d47129f3f1390eb17c041c55a4ecf8f29f20f25ad9912e49bbfcbe0e49bb4bd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_act_launch_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_act_launch_source.py",
+      "sha256": "136d0690b8aa6764aa09cd103bfad5a80fa56f9df575aaf15a621319ab6c113d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_alarm_vectors.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_alarm_vectors.py",
+      "sha256": "eea75f1c703e490602a8f8e70ba2d3338e08092cd6a3e1087ead1c8fb8014763"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_calibration_compare.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_calibration_compare.py",
+      "sha256": "ea04d69fdf49ccd00f215ee58ab59b41c482d46a58f62852b30ae5477f45ef4a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_calibration_stimulus.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_calibration_stimulus.py",
+      "sha256": "c7653ba0ee1cf339ab8114ee78cd2f55e2a977de910f5335f5b212dff0227588"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_calibration_trace_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_calibration_trace_source.py",
+      "sha256": "987cdfd6148ced5fbb8e66184ccd9684d17d4f231f5ad0dc387a77a0eea550ea"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_check_sv.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_check_sv.py",
+      "sha256": "f20b8fb6821af475c8c994ff30aa7552374ed019145fdc31d81c3d75d74494f6"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_context_format_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_context_format_source.py",
+      "sha256": "f0a98c907f75b5aa171fef621939faf2a26c82c2695ab3275284830d137c528e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_control_id_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_control_id_source.py",
+      "sha256": "98b7548ab470c1240855944a295db345b1ede6402de0ff9748dfec958dd006e7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_drain_alarm_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_drain_alarm_source.py",
+      "sha256": "68975b0b8895d47c0e5cb91e6fd397f3709767aaef638d6ab3109455b7b73c88"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_drain_interval_evidence.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_drain_interval_evidence.py",
+      "sha256": "42c332e52e06558b57bb10b40e42c69ab7ce8d589c794119fd32ee07e454d9cb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_final_drain_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_final_drain_source.py",
+      "sha256": "d0cae784a2bd53eb844fd17c3fb987cf39d1ffd80154be21591feaa1ef502521"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_memory_reset_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_memory_reset_source.py",
+      "sha256": "9e669b0cdaf1e1dc85517d4eb964199ca2828c97b2e973339639c6e27184c3b3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_multitoken_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_multitoken_source.py",
+      "sha256": "111c0d802b8c94ef0a3a471e3c268f7009db24153ad27488415668643fc51485"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_numeric_event.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_numeric_event.py",
+      "sha256": "de432963abd4d104275469c83c9db23c4164443f62ded0a4a11246ba9eac6bdd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_probe_infrastructure.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_probe_infrastructure.py",
+      "sha256": "f255593c561522d91153277c9da31c4a7c84e4ca0a3eb97531fa933e3e3e4bfa"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_probes.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_probes.py",
+      "sha256": "c0e219ac1261b11763c05eb8eba717453db7ca2d5da577da264129deb63fba09"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_protocol_waves.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_protocol_waves.py",
+      "sha256": "11874086ee4aed8021cc5ca0425454279989595a879d5ea96334534e6925750a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_return_alignment_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_return_alignment_source.py",
+      "sha256": "a528d02e801a46edf6af14ae5bb299d4b2d0c727e0dd423b23068ae8aee2e9bb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_rq_identity_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_rq_identity_source.py",
+      "sha256": "8063190ec5a55822b6c34bfa52fa4c5e37d0c97e072a5fbe5695a646da596c1d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_run_diagnostics.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_run_diagnostics.py",
+      "sha256": "809da3e054ffea0864df60617f771fa94fe63bf02efb33fb0a27541093d331a8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_scheduler_events_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_scheduler_events_source.py",
+      "sha256": "934ac71225d235fc4ef1a2e6008bc245bff955c641611ee543d495128e768558"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_tile_cycles.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_tile_cycles.py",
+      "sha256": "ac837eb61b2b3bd30dfb2899f7e711a2dcc61eb209710755585bb2413b793383"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_tile_reference.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_tile_reference.py",
+      "sha256": "a2b946a8e25851652c677ee9ff318422bc8c1851a9e14522af46196bdea7d0ce"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_tile_trace_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_tile_trace_source.py",
+      "sha256": "e17913a623302ed48b8a15a6e89887ff2538c1746ab7cad7bc2d84ea25aba326"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_up_protocol_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_up_protocol_source.py",
+      "sha256": "fb99a06f36392465c0f63be5a58b12927e86ba2971b9788245b2c20bab2051a9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_vcs_90222_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_vcs_90222_source.py",
+      "sha256": "a43ef61a3ee74e09cd75119f8b9724de5a87330b73d194febc767715439ae668"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_yacc_timing.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_yacc_timing.py",
+      "sha256": "5aff4d160f340c01707a574c3e2bdd238b2299b8b5572d65cb174c55fd5bf3d0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\test_yacc_watchdog_source.py",
+      "copy": "baseline/Tile_eval/rev4/model/test_yacc_watchdog_source.py",
+      "sha256": "5bc84ba16f286a0acefeba8aeb525494187ebc411d5ef06e1aac910c3cd93b14"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\tile_cycles.py",
+      "copy": "baseline/Tile_eval/rev4/model/tile_cycles.py",
+      "sha256": "617d6acf449683bf90547ebcd0d4bf3973b3e03097d5b33fa9efdc4485fe30e1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\tile_reference.py",
+      "copy": "baseline/Tile_eval/rev4/model/tile_reference.py",
+      "sha256": "22690dbb9983049088c534f0bee0fbcd14a1840c8a652487d4b3b9869b40d7c0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\trace_compare.py",
+      "copy": "baseline/Tile_eval/rev4/model/trace_compare.py",
+      "sha256": "ef31ff2fab1fb7b1ebbabe0b6679066b75d4bc3bf9aa081b238726a55adb1aff"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\vector_check.py",
+      "copy": "baseline/Tile_eval/rev4/model/vector_check.py",
+      "sha256": "f4adb704291c4d7eb37ecd318b4bb6cdbafeddd86b1a799584617b139e8b2a4b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\vectors.py",
+      "copy": "baseline/Tile_eval/rev4/model/vectors.py",
+      "sha256": "a49f10661f04706f116d7eecc2b73c5c38765b72ea779e32c8a241c039d1c4dd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\model\\yacc_wave_timing.py",
+      "copy": "baseline/Tile_eval/rev4/model/yacc_wave_timing.py",
+      "sha256": "b0fa19a43274140fdb4dcec5e7d22a042821f780f6091175d65cea18dae44eb4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_cells_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_cells_v4.sv",
+      "sha256": "ae31820d0ad5b77e06bd6e313e7283b72ba74db9bd3dadaa4a4cdf2ab16494f9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_compute_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_compute_v4.sv",
+      "sha256": "3024bcc50042828b639965cc135efb82014fca03d4089668f6182035e6008f7c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_control_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_control_v4.sv",
+      "sha256": "c046719e1bf398f7c6f011cb2432b10c9e179184e732e37d9c5892bd58bd900c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_math_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_math_v4.sv",
+      "sha256": "0e2f9d15c519a1e3508adfa3c92020cd351c124971be3cb42e146d7dc4c4f8ee"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_memory_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_memory_v4.sv",
+      "sha256": "79db62c4a4d644ca166074d84d3a9f47c56bd117e93d0c8e5fe3ec5a241799e2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_promotion_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_promotion_v4.sv",
+      "sha256": "4b301a1754fbd3ec7bdaa20c5a304ba3f4bdd99f6cdab662dc94062c838e725a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_protocol_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_protocol_v4.sv",
+      "sha256": "7e83a6e516701e176a5633cec7cbf021ca71882d57af95b2d68ed7112e769d91"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_rf8_candidate.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_rf8_candidate.sv",
+      "sha256": "5a49f8c810acd27cd0642237253254438c49323a3a8e662f2c4004f610f23253"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_tile_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_tile_v4.sv",
+      "sha256": "3eec1428ddbfe2a2ed682f3b49402cd37ec735b2e779b740fc764b5181c1c1ce"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_yacc_direct_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_yacc_direct_v4.sv",
+      "sha256": "71e2ae3666957227834e589d6000f6ff2c6cfcf05f2f68a93394ebc152077603"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\tb\\tb_yacc_v4.sv",
+      "copy": "baseline/Tile_eval/rev4/tb/tb_yacc_v4.sv",
+      "sha256": "188b4c8c5e0449d1b95976d106d426d6afdeb41e73597a8896d3e23d9e4f0f64"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\check_sv.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/check_sv.py",
+      "sha256": "efe44d3994b5879bc6a7d76db560f12d4e97c7373cf243b0dad2300517cdab20"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\compare_y_dc.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/compare_y_dc.py",
+      "sha256": "2c4f52a6294b46ccc1198e2ce524175b8266a28ec464bdcd9c9af1806d2a2456"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\gen_sigmoid_rom.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/gen_sigmoid_rom.py",
+      "sha256": "eed96638d9451a62f75202f112f52d4f1511298e5f96b7f3ee3c72ae64af98c0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\rtl.f",
+      "copy": "baseline/Tile_eval/rev4/scripts/rtl.f",
+      "sha256": "0eaa9d0da502d3d79acfbce91a826e28ec037c4400d209260a5e88bd6e0d607c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\run.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/run.py",
+      "sha256": "51d145ff7442ec65aa6e4b908e476946245d925cb37de292b1aa352d83239548"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\run_probe_matrix.sh",
+      "copy": "baseline/Tile_eval/rev4/scripts/run_probe_matrix.sh",
+      "sha256": "e815e1e6f845c9a646504bd30234cf7fb3d9cdb62458c5a50531951c86047b91"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\run_remaining_full.sh",
+      "copy": "baseline/Tile_eval/rev4/scripts/run_remaining_full.sh",
+      "sha256": "aed74b9dab02589e403fe356effce5e066f3578be82786baafaa39f753e19a65"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\run_vcs.sh",
+      "copy": "baseline/Tile_eval/rev4/scripts/run_vcs.sh",
+      "sha256": "24b2bae4e6c9087825f3926d751c5268453943c6c987f6d2bacecc072a8f0021"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\scan_decls.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/scan_decls.py",
+      "sha256": "926f7e6d982b3b588f6949d3ec908529a87e980fbcc4fd659e2c60fa0c83090e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\scripts\\summarize_dc.py",
+      "copy": "baseline/Tile_eval/rev4/scripts/summarize_dc.py",
+      "sha256": "8ab67afc3cd25dd3003d69b805f6e98a8baa5f8ad24f5e72d4cf72fa98c5984b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\audit-data.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/audit-data.json",
+      "sha256": "58eb999df4a34c0c725e8221e237ef1ed4ace3268d2bced4693f98c56c8dc4da"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/checks.json",
+      "sha256": "528fe1fe81fd5a999149a1d5220a709e3976bb9d181b907abcd4296dd27624f5"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/REPORT.md",
+      "sha256": "b0afb8cc4a2856023730c950cd9d706590e683f9120a59eafa006a2bc2181a91"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\source_hashes.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/source_hashes.json",
+      "sha256": "75c4878055ed3fdccc48da298e00309a5d5c61447b22a63bf86c9abfbbfdb0f0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\verify.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/verify.py",
+      "sha256": "2cf0c2bf7646e267078bf870ac8da497fa5362b9e623ebc9717b47e25b492f94"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261031T104748Z\\web-checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/web-checks.json",
+      "sha256": "42a8a564ca76b84ccea5d4900a1d55735de5bdc8bcd08745e638d1ee3033dffe"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-integration\\drain-after.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/drain-after.json",
+      "sha256": "3f78504569aa4451e422dd2e5c204b9aa8b7981845a6ae237d8de8bd73178812"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-integration\\drain-before.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/drain-before.json",
+      "sha256": "4ba42c63d73db799b07f5440dd354aabe5353af910a9c3643f90ee59fb7eeb78"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-integration\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/REPORT.md",
+      "sha256": "4fa215db8b8595cbcd1d408b5515006ce441f3e6ee3c5b019d4444bed0039dc4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-integration\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/sources.json",
+      "sha256": "ff20386f29dc75643cfc47b76c92958194da956eb4041ed324bf3e0e398ac7ad"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-interruption\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-interruption/REPORT.md",
+      "sha256": "7ed878d15bc56242237097195194876ac4da7a244332c756d50d18fbfe3c6117"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-drain-interruption\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-drain-interruption/sources.json",
+      "sha256": "4ebfa5c71de1b519d9da795670eb42c86ed1801893b8e2e21dd8c19b9a517048"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-tile-trace-103159\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/check.py",
+      "sha256": "2923ca6d811cf82c955f099131bcf12692e2d94850b411d44d58839ac623ffa1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-tile-trace-103159\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/checks.json",
+      "sha256": "6c254762b337159a0d28b43cf7d1535a12884447ba752ab53540906ce67411e4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-tile-trace-103159\\stimulus.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/stimulus.json",
+      "sha256": "194edd7d5ba62f7a4643065074efeb1e96d516119f4b0bc21a87ff9d5a6d280f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-timing\\drain-check.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/drain-check.json",
+      "sha256": "26a3b0f69c38541081b2ad5be935edeedcfa771980033cf012992c26d714020f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-timing\\DRAIN.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/DRAIN.md",
+      "sha256": "55ac07968367255d1d08c5160c975dedb6ddc898e0882e691e1b7a432a78e58e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/REPORT.md",
+      "sha256": "fd8366189e176f31b3b17e4ee531d616c002c5423d69f8af357c4c1154de7757"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-timing\\yacc-model-impact.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/yacc-model-impact.json",
+      "sha256": "56ca5e1a36c958e3985959211922133ee947583a7762c263b95483b16e4ce7c2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-timing\\yacc-timing-checked.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/yacc-timing-checked.json",
+      "sha256": "b56b705522b10da1b56adc2bfefa18e571fd4fe27ab97285ff8bb6fd3c544eb2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-vcs-042332\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/check.py",
+      "sha256": "b7f3528975cdabeaf8e3a5265186f2fbe930ac175470438ae2e3411d28f6097e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-vcs-042332\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/checks.json",
+      "sha256": "3b39b9de18339a9ed979657ea50f8e18b510f1af1d235c59edd053a279756f98"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-vcs-042332\\commit-timing.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/commit-timing.json",
+      "sha256": "b69e62721c2996b017ac9a5fecdbe6177250a7a6b3f27e942f672c26337281cd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-vcs-042332\\drain-replay.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/drain-replay.json",
+      "sha256": "d015fcaa1960688dadd0f94d37e206007fc0fcc29da68cb4360ecce2cc60065b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261114-yacc-vcs-042332\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/REPORT.md",
+      "sha256": "1c0d657f4a53ef5633ea48be1162e012dbcf9a91beb3928161d73a66c297985d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-cmd-retire-repair\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair/checks.json",
+      "sha256": "f346b7a04f654a6f4ddf65881b9a1036e5826f8339e8dfb264b3cf5deacda4fa"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-cmd-retire-repair-final\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/checks.json",
+      "sha256": "8f7616c301a30d393aeed4b5d2325b0bf07dc442f7aa5bbdd35e3df019c2ac8f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-cmd-retire-repair-final\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/REPORT.md",
+      "sha256": "00098bc3bf5c501f8796c1e77fb776a37357855e606dae9ca918f15586be5cb7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-cmd-retire-repair-final\\verification-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/verification-sources.json",
+      "sha256": "f4563ba4748f1907789794c4ae2a6333c9f6b19996b1f5949c96d84653372cf5"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-cmd-retire-repair-v2\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-v2/checks.json",
+      "sha256": "e2cdfa7a4c4d143226b6dd78b0e11ca52ba53a0d077e2c7476334f96e85c350b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-counter-boundaries\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/checks.json",
+      "sha256": "b55bbcac526e47d1fe20b9ed904b370a5b4688a24bcc5bd05cf0ec40ab6c7149"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-counter-boundaries\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/REPORT.md",
+      "sha256": "abd34f666771c6fb08e723c6c041cf15bc9fa97728617fe755d130ddd6bc5f4e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-counter-boundaries\\runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/runner-sources.json",
+      "sha256": "24049b259f144dddc67f4687c33d9cde4f4979b84052380a0b4dd5db1a1d06b8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-d-input-timing\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/check.py",
+      "sha256": "d4bf68b2259323db5c2523bcaab812e9aef55360b539b298db4354aad193ce54"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-d-input-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/checks.json",
+      "sha256": "64f3d4d9d8017e66a938ba00a0580721877576367afdfec1396c14c6abc7cca3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-d-input-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/REPORT.md",
+      "sha256": "c4221a4272bae97b47dd25498792f5539ba285f78f944658397426db79ca8ed4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-d-input-timing\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/sources.json",
+      "sha256": "6bfca535e93f845bc26ef6a7578b67d48d1cfa487c9f4866d1752838e9171957"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-gu-input-timing\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/check.py",
+      "sha256": "0b7a04660cc19e891ad0145f741b8c26977db0a26acb281be5cb391be2fd9a31"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-gu-input-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/checks.json",
+      "sha256": "ec0be75e61e369a92fd449f0c1b66e155925611d19d7d74606617f60415f5924"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-gu-input-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/REPORT.md",
+      "sha256": "c4238420d9e570bfe1cce8db3344cbc39a5427032787bdd4b1f7d729b382ecdb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-gu-input-timing\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/sources.json",
+      "sha256": "60e07acc3b69b258ab1224037e47aecd3883f895b1a142f9d3ca68621d14cede"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-release-fence\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/checks.json",
+      "sha256": "68c2dfded6deb86062c8271f1d6f3de50400904a4bbc7a0f90f799e339a668e0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-release-fence\\model-runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/model-runner-sources.json",
+      "sha256": "2e2307309dcea7d196b602cf8e501d772041a3cdde1eb0c0cd7418f1f56eba74"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-release-fence\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/REPORT.md",
+      "sha256": "8c7989f9113f543be5ae4e41bbbb8e9719cd753986eeca9c803fd2464731be5f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-trace-replay\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/checks.json",
+      "sha256": "09360c088a615feb227dd2f1d35c9e9ff769645090d1bb9d86d3403d6fdb8119"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-trace-replay\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/model-sources.json",
+      "sha256": "fd6d322e1e1798bd7d30fd4387f2c8642dcb8279c90f709047b25d3a83af8b18"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hbank-trace-replay\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/REPORT.md",
+      "sha256": "ad23cde15e775ffe46de8362beff8bcbdd1de90ced0915be932ddbb64af87b7a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hup-input-timing\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/check.py",
+      "sha256": "5c4f5bc93f2c088f613abf78fb7ff3e23b6a03d3ec414ceafdaca3b268665bcd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hup-input-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/checks.json",
+      "sha256": "09c17bec62633f990370a732a27baee2044eea91722854696cd960ca4ccfa23a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hup-input-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/REPORT.md",
+      "sha256": "b840fe4b909e375c50be3d84ad8911d2c4286c14b14a2be91c9ff7ddc83c7172"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-hup-input-timing\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/sources.json",
+      "sha256": "4bb10a72319f81d0abfc457804be1f0181235ab41c546e35de0da1457529a898"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-local-sv-compile-v2\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-local-sv-compile-v2/checks.json",
+      "sha256": "dd70cf6e215c50402012994fa9a6f3edfe2d6bb1c5cf24de64e3e86b711c6e4d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-local-sv-compile-v2\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-local-sv-compile-v2/REPORT.md",
+      "sha256": "ef802b7b8b5e257ddf8787be72c58ae06478a375946a45cd524bf9e951fad0da"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649\\artifacts-received.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/artifacts-received.json",
+      "sha256": "62944b381c9ec48790e5d1bd814d30c0079170cfc6647d99397377e4f9f64ea1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/checks.json",
+      "sha256": "6f4b4d24c6bbcd05ffea94bf14a54d4c22e72b64f5bfc9631c2b7b25cac373b4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649\\replay-results.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/replay-results.json",
+      "sha256": "171be76e5c4b338aa6d005b87f1a21964a979cd5146040fd097462f53de5b450"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/REPORT.md",
+      "sha256": "4df90a73e2163acc8ed5826a7d8ab196efb5477cf33daa249105e01bee8b55c3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-components\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/check.py",
+      "sha256": "bd3a0a09e28007174a89e8f68fc68cc9c343d6700bfa5236b9067747608f3958"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-components\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/checks.json",
+      "sha256": "3609c7ca3c0b22595292649629c5dc58030937a9829b559292ff00309d5a7cbd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-components\\stimulus.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/stimulus.json",
+      "sha256": "9daeedf31e099f28066edc2bd3bba11b8d27f26556b0c3dbddeec97b22cd5370"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-hup\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-hup/check.py",
+      "sha256": "586418a859a6a72f76802325ba26cc967bb7459f8e2e139d538fa4e0d3fadfc8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-hup\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-hup/checks.json",
+      "sha256": "33a725c0086fc22c705f1fa0c73cbbcc2932ed58d535b08521751cef17c73787"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-y\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-y/check.py",
+      "sha256": "2ff460589c7d0ae147b5105895825b6695b97924dc7492cbad0ed2f2fe4450d1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-overlap-095649-y\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-y/checks.json",
+      "sha256": "5d4ef2553ac2c4e55887aebf0165dcb7964a3783cc543aab959bdb4debc4be0d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-directed\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed/checks.json",
+      "sha256": "83831bbc75943fba6b039100cee29404f1e933d460e5d8ce1abee231301dcf6b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-directed-final\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/checks.json",
+      "sha256": "691bb1c101a205df85d721b73db1a514e6f1d6c5e43d6dfbe81d7abc042c36fb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-directed-final\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/REPORT.md",
+      "sha256": "38ae4f23e6833699d47ecee37b3983e122a285a79c8918b9a099f8090343fd08"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-directed-final\\verification-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/verification-sources.json",
+      "sha256": "4d6de7867e48a23bb54e8e2a75a5d6e9184f44497c0dac2b252877157a6f1d1b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-directed-v2\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-v2/checks.json",
+      "sha256": "a679163fb3759ba05a436ccf7c0c7458782b8268c3c72b98bd1a59240beeb7ad"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-issue\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-issue/checks.json",
+      "sha256": "5cee09854bc95def2081c0268ef936deec421a8cc9b23f7c0f0d6e6ba86d2e2e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-promotion-issue-v2\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-issue-v2/checks.json",
+      "sha256": "8fe5584f2748db02123af23624dde9412b2661328e3a556317bc62baa31e9098"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-guard-replay\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/checks.json",
+      "sha256": "1832cadc0d08f559cb814a17e1af14e5002d33fab2f66e5eeb2f780be8e84990"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-guard-replay\\model-runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/model-runner-sources.json",
+      "sha256": "7b35e5abdfda9325b29a9038356315fded80282d5b77ea08cf25beef9ca55784"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-guard-replay\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/REPORT.md",
+      "sha256": "62df200dcac58f863908a99986b225a9833a0643a98e48b5ac449e8e941b1f72"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-release-guard\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/checks.json",
+      "sha256": "bf85d7097acd214480fdd40d59f8d92211274e211219c980c3934330b6330590"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-release-guard\\model-runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/model-runner-sources.json",
+      "sha256": "8672721012310d5cd301e8591d4daa75fc14dd52a6534de5dab9076f022f9a45"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-quant-release-guard\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/REPORT.md",
+      "sha256": "e029e964dc09b0dd378ed5d8b414fdbb482b0b581b0e7df431eaf0640f9e7c89"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-retirement-counters\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/checks.json",
+      "sha256": "0918aa2e4d1136fd8e906e1708f6196a8a52a64d22747ed9e39927afde536eab"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-retirement-counters\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/REPORT.md",
+      "sha256": "d8222fccafa115fe4aab79da597c1a3baefdcacd0d52b3c4cd037628398f1d02"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-retirement-counters\\wave-evidence.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/wave-evidence.json",
+      "sha256": "478f8379c7bea408dc86fc8daece9540d14f7c1ef7e52b90eac44f5c5844127d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-slot-boundary\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-slot-boundary/REPORT.md",
+      "sha256": "b9e36bcee0a59d0f51cdf2dc715bda710d3cf4d93014f72a6c536f84319fca04"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-slot-boundary\\trace-boundaries.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-slot-boundary/trace-boundaries.json",
+      "sha256": "e8d47c5121b26aef873bc49bae4a177603e9a5350fbd21e0ecbd857a820366aa"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tail-base-promotion\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tail-base-promotion/checks.json",
+      "sha256": "890a84e9b696fd12994a9fe9590a744510c3ca113232611d9bac5844cb3c1def"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tail-base-promotion\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tail-base-promotion/REPORT.md",
+      "sha256": "fc74cb432515553387a553c505dbf13c8e6baed0a6f34842157b444212f7a0f0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/check.py",
+      "sha256": "a4a7f2c24c7d6fcc95e4b8fdd333d6a0a802ea05aabd935d1e032c2055003e34"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/checks.json",
+      "sha256": "47b39bfeee338599e39bbc1e0d20bbcc44d6f0a5677adc1929c5a9c5aebb0493"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\external-config-issue-check.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/external-config-issue-check.json",
+      "sha256": "45719bf636852b64b0095cc74813f7ea670d76f4a07273ab1132c254dfd7c745"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\external-config-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/external-config-sources.json",
+      "sha256": "2f3866a8bb0fc562cb97736568b9f7a4491eb939f0c1f969ee0e210a15a0819f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\EXTERNAL_INPUT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/EXTERNAL_INPUT.md",
+      "sha256": "3c69cf6a21de6b908aefbf3812f243ec559d0b45e9edc459440acdae91df3a3a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\overlap-comparison.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/overlap-comparison.json",
+      "sha256": "eea1d8ac8490a3156170c38eeb08a47ab718e47df610bbc460db8763d29c205d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/REPORT.md",
+      "sha256": "b30109a49575b43462a23d53d313d5ebb6a130ecd747254a9e8410e483631c07"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-tile-overlap-023443\\stimulus.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/stimulus.json",
+      "sha256": "9daeedf31e099f28066edc2bd3bba11b8d27f26556b0c3dbddeec97b22cd5370"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-y-input-timing\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/check.py",
+      "sha256": "fa60e3d0e0808854f092242d9dc16afa15f028af5cc824aede40357e82e75772"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-y-input-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/checks.json",
+      "sha256": "06f9071515319e2045713b15f3a6d5c86d16b9ba6c1c04aa356f857a36cc542f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-y-input-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/REPORT.md",
+      "sha256": "f7e2e834b3486efe59fff3235057047697e59613660fb8ccebe4ef0c690f9e53"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261115-y-input-timing\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/sources.json",
+      "sha256": "7412fe08c1cf84f2c818eb375009ab8dab22305f9749b11ac281031f074c9825"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-admission-h\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/check.py",
+      "sha256": "fdbc66cca454691cbd6e5c57d390fc97414bd7c611edc77d0a9fb4289a10f59b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-admission-h\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/checks.json",
+      "sha256": "7549d8493f7f2f205f947848d0bf9c477eee936ab886797ada38987d211000c7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-admission-h\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/model-sources.json",
+      "sha256": "d111b0bddc135f3312dab809cd4424147f72c5043479b92722a09f0eb9a525d4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-admission-h\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/REPORT.md",
+      "sha256": "9eae743da4bd26655c7653f5b0f552f58c8e5c2a119faa05284a1424037d10c8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-alarm-control\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-alarm-control/REPORT.md",
+      "sha256": "3c197d510af8d837d04c2c952a58252ac5831d9cb65a49148dcbd88a4e2afe1e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-alarm-control\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-alarm-control/sources.json",
+      "sha256": "7031db07527b70e65e5e2e7fc65aceb23e4cc31c37340f8eba3b629cc7f8be46"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-continuous-hup\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-hup/REPORT.md",
+      "sha256": "63269a11a1ed30f7f238b47884b0071ec10a90d0500b436bfeafc415284df486"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-continuous-hup\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-hup/sources.json",
+      "sha256": "42ace11e7f5673f9652304b662c69b75623edaf02bc22e3b969da1980cce62a3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-continuous-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-output/REPORT.md",
+      "sha256": "c42848685bca213a123baf9d487b69ea421f2c16151931cb05de5fc149582308"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-continuous-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-output/sources.json",
+      "sha256": "005727710241563bf49aa150401b00e7f2f498fe15f2671ef4dca084a47f899a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-control-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-control-output/REPORT.md",
+      "sha256": "6f21ec22be96c758c55589f093ca4ef8d3731881e788a74949a5a36a2ee87826"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-control-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-control-output/sources.json",
+      "sha256": "6382e2da829ee2c189abf9075f4be0345ae3e7c1564e39c953307b08a373a560"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-d-commit-inputs\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/check.py",
+      "sha256": "a79b895d3bc698066f5eca3afcff61ca34688213877e136ed0bce5abfa329ac9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-d-commit-inputs\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/checks.json",
+      "sha256": "1aef95c9f8ba95dcfe442de6ab5cffe1f15e6c5b1d0136e5a1f5853dd1882726"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-d-commit-inputs\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/REPORT.md",
+      "sha256": "9549dbba2700b968de7ecaf09aaaf12e2def4653b757156c8d702d58829a0a7b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-d-commit-inputs\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/sources.json",
+      "sha256": "ce20091dcc877ad99c3f5244b238c8725ef596e23201b865c39b555da89455b9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-drain-inputs\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/check.py",
+      "sha256": "f4a6afd231928df191640009aeddafff8b9ffb41203dc0c653b1a86c5b5395ae"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-drain-inputs\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/checks.json",
+      "sha256": "d246a8adb9a6a6d150330574e038cf6014824f103320c42882afdc7023d0c76b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-drain-inputs\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/REPORT.md",
+      "sha256": "c70317913f9d264b041ebcfb280623ba921f8e7ccb8ce42dd5f336ce3862b94d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-drain-inputs\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/sources.json",
+      "sha256": "b80b626c5862e85620d609b6842275aeacecc835de9220229dfced3fc39922a4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-first-gu-numeric\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/check.py",
+      "sha256": "d2869a4f350594350934701c199cd2e3f2a6fac45fd8b43907a2be70e1d5cead"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-first-gu-numeric\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/checks.json",
+      "sha256": "4955b894270e9b5fcceddd9a9a7b1aa80ecc9b869ce5207b30d0151e95d3c4e2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-first-gu-numeric\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/REPORT.md",
+      "sha256": "06c24bd59c2a818d6ecd4d245d1b97ee53daa312d610de01ca9a9171585fafe9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-capture-inputs\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/check.py",
+      "sha256": "8a8ccb228c428fad2d18cac5951b4ac3476d4a75f8608ee45bcc3711cd205cfc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-capture-inputs\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/checks.json",
+      "sha256": "35427cc19d987a4845ddc3009dd0866952c1f241d79efc71f4b4e46d2a7c2470"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-capture-inputs\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/REPORT.md",
+      "sha256": "e4442d201a2c805d363a4dd140e882be0cc0dce4738952c0374c8fc7421f824d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-capture-inputs\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/sources.json",
+      "sha256": "1f9fa89a13acbdb11bc434c1a11d650f5ecaa95c96224c001982e452cfea050f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-operand-data\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/checks.json",
+      "sha256": "e931168a245586d8e7ffda4a97ca5fc75474366c2fc9b1a7314d78301fd2cde7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-operand-data\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/REPORT.md",
+      "sha256": "30b242510279c4931c1540d6f64007e8cee40037a3466b2a0f78f8ce7fc389c7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-gu-operand-data\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/sources.json",
+      "sha256": "b5eb2b64d73400b498198500b2c1437fba00b7cc5cdb0168810b5ec368e32566"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-h-path-composed\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/check.py",
+      "sha256": "bee74ce9badfdb71e3a9aa5291fb55970582904365391e53095cf74e6ff48bb6"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-h-path-composed\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/checks.json",
+      "sha256": "b86f16a96a329bf9d0b31f2612f2ab4ed2136c5e6d9c512bfd42306f0f1e8486"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-h-path-composed\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/model-sources.json",
+      "sha256": "cc3e04c91189f885821adc3dd71a1faa6555f642951625cb6aa2f974a997e42b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-h-path-composed\\phase-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/phase-sources.json",
+      "sha256": "5fc7831c3cc27242b1bc83958620c16d6d749935eeaa861c9c6515e75cfe7720"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-h-path-composed\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/REPORT.md",
+      "sha256": "2791a8dadf32cc3c357da64b5b00d2827a08631ac03f6211790089d6652b5f63"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-admission\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/check.py",
+      "sha256": "5a1c3ccbbb1e5a7f00e7eceebc4c5d1ff9ba1c43aabb1e33ddbdf77591e57604"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-admission\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/checks.json",
+      "sha256": "0f56423bb682fd4532be603f276078dea93fe94fbbb8f730778bec3b376b8e9b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-admission\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/model-sources.json",
+      "sha256": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-received\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/check.py",
+      "sha256": "233240ca71ef9a181dfbc7bcf596e2ecf90088c76e06cb00862e1b8b1853100f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-received\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/checks.json",
+      "sha256": "1f66afea5213a05e66b794310593ca9dae3807bf598cd2fb23410a8cfbf17a6d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-received\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/model-sources.json",
+      "sha256": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-received\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/REPORT.md",
+      "sha256": "6ec3439ab03cf785339da799ae6841825c8d07e0c72f9d18f91ac16ffa63bb68"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-retirement\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/check.py",
+      "sha256": "9ce71e6648c7266a186d9955ba8d7046c47b02edbd520d1f906ebcb8d087fd1e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-retirement\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/checks.json",
+      "sha256": "a467a46c63a44feac77036351ddd428f18967a04001def25d04fdbfb2db7331c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-normal-overlap-retirement\\model-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/model-sources.json",
+      "sha256": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-numeric-candidate-timing\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-numeric-candidate-timing/check.py",
+      "sha256": "7f500dfacea39cb4d54670ed8c5aa9134ab6778a381cf107de9961857a9a822f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-numeric-candidate-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-numeric-candidate-timing/checks.json",
+      "sha256": "9899e831998e389b70b88ebf94e9bb824acee9df31130679ee60aff72f9e377f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-output-arbitration-coverage\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/checks.json",
+      "sha256": "2a7786081c0bd824cb95758f0873fce500148afc5b60b3ad8d26190782d32f95"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-output-arbitration-coverage\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/REPORT.md",
+      "sha256": "8f54b2b6ae87dc0f540d5c787349c8400be5559c61092be4037b931b41629355"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-output-arbitration-coverage\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/sources.json",
+      "sha256": "82834f05fcb4b3d497be30bedcd3a564f6f4bae38c47aae2e9fe3c8515a8045a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-overlap-throughput\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/check.py",
+      "sha256": "44b3b3108a0f06487946c81371b293a77227c9f8c65c586957a91ef4628bafa9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-overlap-throughput\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/checks.json",
+      "sha256": "0d72e50475b65c26183c7ebe638e187a86cafe43642ec40c6f3e6022f4990cd0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-overlap-throughput\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/REPORT.md",
+      "sha256": "8e9ad4fbf33e39db46f7d9e181afa4268013947198a559c97bca07f3a30a8fff"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-overlap-throughput\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/sources.json",
+      "sha256": "09fb40ff7298f31b01ce3f7d548f9a7a8dadc48244c1c0850ab44809dcd4e6fe"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-pe-error-classification\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-classification/REPORT.md",
+      "sha256": "eca10731d193537b2ea828c3b644553fae066eb126b52d893f84e64454ae4869"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-pe-error-classification\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-classification/sources.json",
+      "sha256": "efe7bc0461de37b50081c97b0a7458e3ea7bddac443fa21991a68f11d94bc8a7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-pe-error-pipeline\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-pipeline/REPORT.md",
+      "sha256": "667f61ace7af31f65aa9ba91442451b59162e8f7ceecc1e7c9da9a4b0bdd9094"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-pe-error-pipeline\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-pipeline/sources.json",
+      "sha256": "681ce9ddc7ddc6b12fbbb0445e731f2a749c5ab063e196ab7dfaaf5d0ad24d93"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-hy-output\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/check.py",
+      "sha256": "30245d41ba85ccad0f0ad09c349f4657e8187a599d9b58835dd4f7e14b6908ce"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-hy-output\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/checks.json",
+      "sha256": "dbb8717e3fe73ef44a11c2c7ac5cb1949a591b8fb9358b0281acf1a5a76d94c7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-hy-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/REPORT.md",
+      "sha256": "b328e314e85c34a65b3861f7f6bdae8529f528526ea99c11c111567bddd7a83d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-hy-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/sources.json",
+      "sha256": "90e25cd913b74bb57c1174ac99ede489dad93db41a023212b37e8be3f95da4ce"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-hy-output\\status-gap.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/status-gap.json",
+      "sha256": "ac642596e69a6f8e83297efcb787acdc541c2ddd696c322d288be240ccf508b5"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-y-output\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/check.py",
+      "sha256": "c7d4fc576b0c42dfeabdd905950e2aa273357fbea0e000653a3dea897f6b6ee8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-y-output\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/checks.json",
+      "sha256": "986c67baf5a1c1e3c1e64498ca5349246d2c462ddf817a36763086b1efcaa909"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-y-output\\prediction-source.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/prediction-source.json",
+      "sha256": "72e5200968a1fd4240f384ba534b7be78d8d9c766cedb781322c925887d09f12"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-y-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/REPORT.md",
+      "sha256": "23822fdd57bf8e4517fde35818c642fec110c75907fb760ca3d3983bfd169201"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-predicted-y-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/sources.json",
+      "sha256": "ce20091dcc877ad99c3f5244b238c8725ef596e23201b865c39b555da89455b9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-quant-routing-reset\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset/checks.json",
+      "sha256": "9cfa52775f4d42fdc0f8fbe974fd6c8e147cd7280b7f5fbf0c4cfb5e2add6107"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-quant-routing-reset-final\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/checks.json",
+      "sha256": "158f83865920c3fc71ed55d78e2feb5e922f645f25dd8d7751395676d7a90e50"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-quant-routing-reset-final\\model-runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/model-runner-sources.json",
+      "sha256": "0292c81f83be54cf1b9ec09871ec47f9cfc232409575c53df4fc804ffe227548"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-quant-routing-reset-final\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/REPORT.md",
+      "sha256": "d7ac0a5c340ab65ef98cccfe500ec3785c672125bc1465663c7ce823567e52e4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-received-runs\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/check.py",
+      "sha256": "ae522c6d1d94079b93b7535b226c596f503de8251fe51b817b2700f93f8cb90e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-received-runs\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/checks.json",
+      "sha256": "b8ca2394a6dc2dfac9bff6bdc0658df3a353d120cfd8453d06342b5aa816df62"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-received-runs\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/REPORT.md",
+      "sha256": "a98bf25388be04b28047b60ecc03505a1b0eaf52931925a7308279b85fc2c27c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-retirement-inputs\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-retirement-inputs/check.py",
+      "sha256": "ddaab00826ddc930f5fb401738f46e13fde163f482903c06b1b0283e9a53e874"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261116-retirement-inputs\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261116-retirement-inputs/checks.json",
+      "sha256": "ec67854329903c6da9704c3ecfbd29c2a29b135d0c943f090e929fc72ed383d7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-delivery-compile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-delivery-compile/checks.json",
+      "sha256": "6021ecdd20f90fc9449306469451538b9e69a8e016bd7936c050d4ff14aaefa8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-delivery-compile\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-delivery-compile/REPORT.md",
+      "sha256": "456afd36428ee2d0213efb181bada7ed32cf46f138b7a8c62f3f66f260762b14"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-runner-gate\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-runner-gate/REPORT.md",
+      "sha256": "bb91012f1e226cb54449099165449a06cadd4b4269546681a60a2e7420e20069"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-runner-gate\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-runner-gate/sources.json",
+      "sha256": "3c4671963998ebfd6a312cdfcace47b796514c1ea3026013a8c9e09a2ae0e6d8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-compile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/checks.json",
+      "sha256": "502f04925d4858fa2412e853dea6c95e16ec0cf7f1e5a3f0135e864a9d099519"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-compile\\replay-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/replay-sources.json",
+      "sha256": "1591630f8217b5f965f1a9471505d4049728dc6c7897b960bb80f5ca2fa0c2dd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-compile\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/REPORT.md",
+      "sha256": "17b4e1b3f29756d54fe175c6b8750ba42ab26397b4a98ee8a32d4ea80f265fb1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-terminal\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal/checks.json",
+      "sha256": "f1e62f41e3f490379f6876f8382475305167412a3785c011fa25d86ab3919eb8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-terminal-fixed\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/checks.json",
+      "sha256": "714bc073783c3759d327f1b2824bdf3be0172fb7c516bfab5e775edcc76e3773"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-terminal-fixed\\replay-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/replay-sources.json",
+      "sha256": "1b60647e077dd635e8fa5b2b413a11a9fc43d458c308e3eed49586a9d1e81e71"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-trace-terminal-fixed\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/REPORT.md",
+      "sha256": "b0ba9bd08aea29327baee1eeda04f2f28f2939c71a1156871114116096ce2524"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-waveform\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/checks.json",
+      "sha256": "2237d190bb21aab7be8b606295d56359eca8aacece58902eedb1870ea0b8ac54"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-waveform\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/REPORT.md",
+      "sha256": "e9ecf63dd4cd679a01760bcd24068dfa592edc6931bd958942ede8c78e8cbb08"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-alarm-waveform\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/sources.json",
+      "sha256": "16d3800d657c6fa1865e1f44feb0ef38aa3b1ba644fe185fc4df50958298c32d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-events\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/check.py",
+      "sha256": "8397df23285b35a8742539a1569846f896c8855ee7807b047f8e63fd6dd69f0b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-events\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/checks.json",
+      "sha256": "202c535e179c95b790d6bb0f7db3d8607c76af3c921c1738b5496617a0c14e79"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-events\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/REPORT.md",
+      "sha256": "14b96e0fd1f680fb3f560155c6bc5e4fe4e9407b0cc3497a53f21eff2989da3e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-events\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/sources.json",
+      "sha256": "1db588e1ace9afd303a913b55a8e4de4d9c8d7eae4cbbdf28858b1168461f39b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-output\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/check.py",
+      "sha256": "288cc982a3ab6f0e7ff25c32b2dd044bd0e7496c6a9e49067aed328ae61a8811"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-output\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/checks.json",
+      "sha256": "554d18cc75d198a6f8c2288df27bb111225af5da8506b6029aedc096796ede4d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/REPORT.md",
+      "sha256": "93bf4dd4e2f1e98778630d1fc09264d07f9ab50982470c1d5ff810cebfe60463"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-command-error-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/sources.json",
+      "sha256": "6166037a1e647a37ec5b6e684aa86dc364f3c541721ecaf4d5292cbe9f889165"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/check.py",
+      "sha256": "9088fe7457bee1419b1526040d820b97db4256f550dd0f4be85ef8ace9bd62e3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/checks.json",
+      "sha256": "92c4cb6aaef75f071091d128a0a1b1d9688d95a5f17c4a1ed14be64a250aed10"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\negative-checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/negative-checks.json",
+      "sha256": "3993e5b40f5b7df04fdc502d8775436f765dda7c2ee6c5d54bcc973c34054414"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\negative-zero-h.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/negative-zero-h.py",
+      "sha256": "7304e8e5b8980ff2e68bf4c9dad0584ee20a91ecb4010be2464a0aa4d37482f1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/REPORT.md",
+      "sha256": "43e2ba5954b8994582fb4179f50b91102285c3fac6c850a0ab7e4290020610d4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-d-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/sources.json",
+      "sha256": "317994fd738afff35fcdb77cb70849812b14db124b6976c43ec04647ea7ea5f9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-gu-payload\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/check.py",
+      "sha256": "74060e843f4046b67b03187731054ad4f5481bcb14680f95aea10d17ff5bded0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-gu-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/checks.json",
+      "sha256": "d56079008c1f52e7ed1b4331c9ef4c1746a3ff9ed35dcd1dfeeef89cfc15edfa"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-gu-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/REPORT.md",
+      "sha256": "adc0b058158a314314aa799ffb25b687dd026c96dcca3f46ff86e1719eb7ab20"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-first-gu-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/sources.json",
+      "sha256": "0079aeeec1eb293cbe0c1797208537087b35fe48aadea232c11e24c7fe2b4a13"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/check.py",
+      "sha256": "e8136c8f57b5c230b4b39e51722199639cfa1a32f91e266eebb1b7d8dc5a9d77"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/checks.json",
+      "sha256": "2d76910b3161ae90d36bebe3c1b4ebf1e3b8ea9d4655256174bb9d8336b5bd2f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\final-checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/final-checks.json",
+      "sha256": "4b903d77f243560076d3bf5c7b9b2d7e276410f23320d06869a2f5e0c4d47816"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\progress.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/progress.json",
+      "sha256": "f844a425f1e63cb41fb277f5d4d413d17d404359fa5bf5e1151a3c34e255a982"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\recheck_metadata.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/recheck_metadata.py",
+      "sha256": "987f6bf587aa7c316fa2d51903fcc74afee80cf3756a0bd11db73983c6dd403e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/REPORT.md",
+      "sha256": "e8dff74f670c8f9d6a4b21f4a6411b1f2723ec44035578b064028083dfd730dd"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-full-numeric-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/sources.json",
+      "sha256": "5e25f903e1f8084b13bf91fb21429842a446d7c6b4343ec157f406f61abff122"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-numeric-output-contention\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/checks.json",
+      "sha256": "ff1a9b694bd891fe2198f750f71c34d86982f31c232d424b51884311d9adeeea"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-numeric-output-contention\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/REPORT.md",
+      "sha256": "5f834c1fedcd1af869ba0b3c44ab697e9cfd9c6ab699c2daca571c6dd1e76b15"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-numeric-output-contention\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/sources.json",
+      "sha256": "43d8fffca056e36a37ed6e7fa834e17db54a8857d992d6b3448e4d3c84ee246b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/check.py",
+      "sha256": "975c8c65de4f5a4919dc340f833d88972f3f32ecf2415b0ae46c1213eb493973"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/checks.json",
+      "sha256": "08ee5adbc83f54bd1706fe04009c68a3aaf1b09809f4e021396966a700db3ef9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/REPORT.md",
+      "sha256": "ccf9fe868e45f5c79258b7e3c911cde06093f4c66fce448d7add17daa95c5c8d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/sources.json",
+      "sha256": "8f35d022cec9eedc3b452d2c7eea40c892760ab4f5dc1dea9cf39a7cc2988caf"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention-rtl\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/checks.json",
+      "sha256": "aefe92f9d94e165d915263730c3abd73fb107314462d1d10fd5cf63296709da1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention-rtl\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/REPORT.md",
+      "sha256": "f1b49fe4dc3b84fe13d9379b27972ababaa0093262cf3235163950c9c605b124"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-output-contention-rtl\\runner-sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/runner-sources.json",
+      "sha256": "b0e664e5cdf3e980d45d283d444dc2490153dd1488932c683807fc59754d17fc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-error-output\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/check.py",
+      "sha256": "e8cc8d369a7810692ae218e2e030fdfde9158a1c97d2ac3b194e651a455635df"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-error-output\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/checks.json",
+      "sha256": "30e0777a0c094cb3700fa28edf0d09854b88aed5c1898e24e47b20d3d7fd4224"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-error-output\\coverage-assessment.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/coverage-assessment.json",
+      "sha256": "caa5b0767c02c817f71b9024f1d815be08395c190ed09174f07588c0a852dcdb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-error-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/REPORT.md",
+      "sha256": "f5a57ca7387706fad8db115fdbd4bba5d8658f0a4832cc87a95bbb07d84e8f52"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-error-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/sources.json",
+      "sha256": "3b9cf888dae4bb1dee5072e66bf737a62602549c79cea5b3a3243b3fe37b0c9c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-vcs-014645\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/checks.json",
+      "sha256": "3c0acfbc08c28a86335bba6c4832a94bd247c0ce4be05b191220c20f9cf6bca2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-vcs-014645\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/REPORT.md",
+      "sha256": "bc59a129eaeb522a2f9c98e1748ea2d35ba7edeb87e9dfdc58f8ac0ac79c6225"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-protocol-vcs-014645\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/sources.json",
+      "sha256": "37f15de50b3de73d5b4301f0e5abaafdd04984820ef4a51caac3c22f9a5b7d51"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-raw-alarm-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-raw-alarm-output/REPORT.md",
+      "sha256": "ff80a37df227fdb7f634ae6de2796cb5779629ec80e413f8f7682420035b5518"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-raw-alarm-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-raw-alarm-output/sources.json",
+      "sha256": "cf78bf7518813fffceb508200d111c56dc24dd0ab298094d2e79dd3b93bbdaf9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-real-credit-output\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/check.py",
+      "sha256": "5c9802bada41edad830d6b8531cc7283aa6642c0502cc8d0c473ea3b73ae8abb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-real-credit-output\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/checks.json",
+      "sha256": "88bd878a5665cdbdb26aea9285cd067f9238bf19ae376cfed0d903f92a522784"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-real-credit-output\\control-scope.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/control-scope.json",
+      "sha256": "cb4ecb57bb8867b4815e258104c64ed4207eb8435916c2034ccbe05300686fa3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-real-credit-output\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/REPORT.md",
+      "sha256": "4805b336271189050b09f6e0f419db9a1ff386d71f9a9cba84b713c59f363f28"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-real-credit-output\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/sources.json",
+      "sha256": "0f903ae7c00d49e895ef3197ebd607df6dc4a66fc45284a58f8a54353869ae23"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-h-payload\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/check.py",
+      "sha256": "e26507c7a3751eaf46cdabac8cbe95bc9b17b3932735d693726a46811d765724"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-h-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/checks.json",
+      "sha256": "4b1c9090e15b9fe7c29231e54aa7ff6c11a0cccff71d65a494358195606f409e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-h-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/REPORT.md",
+      "sha256": "b7785b7d6c80e41c11e4dd0e6fcd865b9bbe11327c7ed1ac5d09fa413a09c712"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-h-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/sources.json",
+      "sha256": "88f8d7b3243b15c70f318433edecd5c818770834fd99d2a07395190de8e2b457"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-hy-payload\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/check.py",
+      "sha256": "46646ee149e5fdb36a9363f8c584355c5b58de8277d5c6f0706f24d39a5fe829"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-hy-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/checks.json",
+      "sha256": "6fcdae8e492e02f04cd0ee36bb9f792bd84376fc873c0e0df18dca874bf3e972"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-hy-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/REPORT.md",
+      "sha256": "ba59c18e7110525174edf1ea31d41d224ad8706699025b7279e669b5052ce09f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-streamed-hy-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/sources.json",
+      "sha256": "d2327120332ace6e470e42f92119da9b57a6e1a1679498e320ccf2fb817d9a4c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-drain-payload\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/checks.json",
+      "sha256": "baf0491855ab06cb5fb4fc5ecde9e904c46aa6e3cfb6de85474a0676bd77d511"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-drain-payload\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/REPORT.md",
+      "sha256": "60d4bc0412f0c4c5a6db3cdf4af51da416acdd515623ad8bd283487a05c46d06"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-drain-payload\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/sources.json",
+      "sha256": "feb98b1de839dc3fa8f87f7f1fa49746a290192c8c8eb946461ca9ce70660c6d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-external-replay\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/checks.json",
+      "sha256": "0c721ee6a082eb8910f136fa1e57cd4fecf2bd43b66f0012e7fdbabb754665d9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-external-replay\\historical-waveform-check.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/historical-waveform-check.json",
+      "sha256": "9a113cd95a74df18717f7ff45f9f274a1f0845a982f87b97e1ad6aef0d7ffcff"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-external-replay\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/REPORT.md",
+      "sha256": "7af1bb373e9de3824306a88fe91326b22d3a7abbc20e962e8dff98cea0af19db"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-external-replay\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/sources.json",
+      "sha256": "fb787a2004cd8de73b6a0147c4ae8bd2abf90898d363b6a07a26d001df4134bc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-math\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/checks.json",
+      "sha256": "dd250340290aae8832adfcc8d858f70d891bf7049818107ba4a84d25ba6d2e4d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-math\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/REPORT.md",
+      "sha256": "0b98e4b3a70b460222841ce6422fb36b2602ec490ada685dfb7796d078e2df8d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-math\\reset-compile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/reset-compile/checks.json",
+      "sha256": "5ca1cb942f880e4a208e13db64a5db6588753b58d2372f9170c40a76567fd449"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-math\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/sources.json",
+      "sha256": "b65a11e4c9a7813ae7191bd4484ccd7fc724658a88acde8b1c6bfa6f41ee0115"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-math\\waveform.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/waveform.json",
+      "sha256": "6e5ab651d66e1e8c4f3a7ebafa641c904a75fef18d43533ed0346a720bd05ddc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-memory-integration\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/checks.json",
+      "sha256": "5ce91afc1e15df5407b227e9935e0ffbbbcbf8945afb83faa8b565015019461a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-memory-integration\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/REPORT.md",
+      "sha256": "ef2cae2547f76ad7f4776fac145160f76b4af394f9abe4289aa256d50a40d6d1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-memory-integration\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/sources.json",
+      "sha256": "c5695e6bd54bd3c0b2ba5655b37f55bebba0ed5cebb4113e413190b64aceeede"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-composition\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/checks.json",
+      "sha256": "f07a7a12cbc62e005fb0aa327275cd4090bb7bb993f3aba296fb7bc18bd71282"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-composition\\compile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/compile/checks.json",
+      "sha256": "cb0418aa9ab481ca90b561caf1ca05fbd027103e1b186165a12b792b461a5e58"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-composition\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/REPORT.md",
+      "sha256": "842939a22092918aba90868b06be67f5ad4d29f250e74876571e67f15b148198"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-composition\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/sources.json",
+      "sha256": "54e94fe51420785c1dbd3f463622c4e43f10db91b2316595d20d1991bbb61b9e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-matrix\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/checks.json",
+      "sha256": "d1f7de65af27329ea6e1c654d99b477c1c75c64cbb251ada3947fb2bff22ded2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-matrix\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/REPORT.md",
+      "sha256": "c4dd61b32d68f448c8fb93789fd25a330fd8fe976e4da54e2bf24a8d830dfe9e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-numeric-matrix\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/sources.json",
+      "sha256": "eb4cc224b181aaa4fc6b27fdff346686bd9a99927640b6aa54f96ffed85966ed"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-read-port\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/check.py",
+      "sha256": "278c1708c06ef1e6bd8e3a80ce34c863ca6864fee71b04db975077e25b7023b3"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-read-port\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/checks.json",
+      "sha256": "624e875e235c0a72538a000e928eecc2683b1633628c9cf7e7cee545bf7c2285"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-read-port\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/REPORT.md",
+      "sha256": "ee1cb128db0babbe348b8e8de0d225325c285aaf48995062135ffb4c183bb1aa"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-read-port\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/sources.json",
+      "sha256": "1c4a15683ed400c049a0459125c477a10cd2a30236575d7a8814386fe55a8763"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-foundation\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/check.py",
+      "sha256": "46646ee149e5fdb36a9363f8c584355c5b58de8277d5c6f0706f24d39a5fe829"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-foundation\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/checks.json",
+      "sha256": "6fcdae8e492e02f04cd0ee36bb9f792bd84376fc873c0e0df18dca874bf3e972"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-foundation\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/REPORT.md",
+      "sha256": "460cacb6b9455651938046aada0910f5fa9a87832ce212ddc6061b22df4f57ce"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-foundation\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/sources.json",
+      "sha256": "53ce778fa57d7037fb8ac2efa65dbbe3d1b5353184849a09a846551ab2f4d097"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-waveform\\check.py",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/check.py",
+      "sha256": "ab90aa1bbfd0c6877070db8d7d7d20624bdc6d30f1a5434607fd0d72afe188bf"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-waveform\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/checks.json",
+      "sha256": "7dede04aef9869a734bdd92cd1ce0e38d145c0e999bb3181286210d9755c1953"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-waveform\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/REPORT.md",
+      "sha256": "d1871bca240e2074e7c419af65998b0259b4179630d20e7e2e18565083a079bc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261117-y-sram-waveform\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/sources.json",
+      "sha256": "af429694a7aa1e2fc51161053312d00b8b196a5c502907c5d9b5a4d555f2319a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-binding\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/checks.json",
+      "sha256": "e9365a706e975440e5b5c5758f6d1aa32357b4246db3549745d4b96a466b6d21"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-binding\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/REPORT.md",
+      "sha256": "8b1bc469fd7c77953dd2e5e1d9d01655c134860aecbddc68b7743bc380275feb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-binding\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/sources.json",
+      "sha256": "15c8097b79bf272c54289812471da4263f73f500a1bef7f79bfcfeabf3513781"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-replay\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/checks.json",
+      "sha256": "d7afab6085eb85681a0f02aa4e1f9eb0b92e75d7db9b1fde7e8e869304e9ed2b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-replay\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/REPORT.md",
+      "sha256": "c4ee1f386d431763df0f47858d566888906569b90b9aee2599ea644d158f3335"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-direct-replay\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/sources.json",
+      "sha256": "ec6e672ba74e73adde51a5d10b23b1e43b4c48a957ccef29aeea35fa25ad6cd1"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-protocol-timing\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/checks.json",
+      "sha256": "7b84c0e339699c59dfa25d3835ecd505a533444d72ac3096726621632fd1b94b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-protocol-timing\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/REPORT.md",
+      "sha256": "5ef44cfbea4075caa7ef60c8f261937438f74b318a06d42afc08324be6d92b8f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-protocol-timing\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/sources.json",
+      "sha256": "102d49bc5ad89dac97a761065c3ed1f290d4219f5da4ceaffa5e88fd25f9682a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-experiment\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/checks.json",
+      "sha256": "2b4b4ac46229c0c611426a840a4657fab56821a36d8c7449e8b95d8c95dfb47b"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-experiment\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/REPORT.md",
+      "sha256": "70ac150b632caa3d446489aac3520a79f905c1a8cc1d022af854ac92a458dd16"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-experiment\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/sources.json",
+      "sha256": "7017d0c691ce22d963312ffe470a13dc498c80ed8eb657928562c20c16f8ca1f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\baseline\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/baseline/checks.json",
+      "sha256": "888b9a7ae30648059f0debac9201f6fe8d800e147d60af76707f0610dbf7c5eb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/checks.json",
+      "sha256": "20918f540cb3ac9279bfbb667197e1d6c7fa3e1cf583d424ad11de0dfd3e0211"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\direct\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/direct/checks.json",
+      "sha256": "c92412f619da0ae0b3b38a7d2ac73aa9a7effcfeb10c138cc3a6b8aa7672dd0c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/REPORT.md",
+      "sha256": "bd8f83e491f96a5a23b9ce5e9fe0066fbfdce4bbfaa0a77b394f7a3f3a95b6f8"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/sources.json",
+      "sha256": "e8f97ffdab153593ce559b719b4044476dde1331c56e3e995223416e03b7242d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-direct-rtl\\tile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/tile/checks.json",
+      "sha256": "14edad4f82770852bef9ecc2ab5b0c4623cba47097dc7e13e96308e7d84cf0e0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-drain\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/checks.json",
+      "sha256": "55f51c3e5dbcdfe7729642bf355a29cd046f9a767f282475eaaf0d74db5f0c01"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-drain\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/REPORT.md",
+      "sha256": "e7c91b098d60ab0a4488d265908021424e2692cffa584cd5a7c8e20ba1bdae43"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-drain\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/sources.json",
+      "sha256": "700d910595c69ed9889590c182c09a12a9d3abac6020d4276cc2171ed7bf2c9a"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-rtl\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/checks.json",
+      "sha256": "4190e8ca3395d802555aa0cebb2bed48623de828ade06fa3b05347076d70406d"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-rtl\\compile\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/compile/checks.json",
+      "sha256": "e49f1dad17baa625a42dca540c1a424c12b9a379ecb50950ee9d7277be29edbc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-rtl\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/REPORT.md",
+      "sha256": "b82e6d7f2a16bf55aee28ed40c6d831ab2d097785aa13a548a42d1c53d47cb53"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-invalid-rtl\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/sources.json",
+      "sha256": "a6e0927bb36c229a4b6b4c1fa4a36ff3d07d9109f28090e1d83a392a5dd35412"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-run-binding\\historical-rejection\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/historical-rejection/checks.json",
+      "sha256": "abd3333e972d1ccca410d81a6d3e8a83fda20c15a74b0c9c9f55665ccaa54a28"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-run-binding\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/REPORT.md",
+      "sha256": "98ae89f09a5eda3ccdf8e772656bb81027e662e77f5d04bf4d3033962b4f3928"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-run-binding\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/sources.json",
+      "sha256": "e74c7f3422537784acf38df4011de62630a819059e75221fb44a372588772676"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-synthesis-variants\\checks.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/checks.json",
+      "sha256": "9306281ab324f9da960848f0bce2561f3354489a7b7afae9b99177ac8fb896b0"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-synthesis-variants\\REPORT.md",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/REPORT.md",
+      "sha256": "83ab3d028ea5b53d3894442bba6231d1324034cf0df92bae9308e3982d4e0072"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\audit\\20261118-y-synthesis-variants\\sources.json",
+      "copy": "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/sources.json",
+      "sha256": "bf1757af3408a2d15157873b64ef1cc5eb48da30d1b45d826021f459b319a82e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\baseline.json",
+      "copy": "baseline/Tile_eval/rev4/docs/baseline.json",
+      "sha256": "4c0c738129819d31c8a5874efe9a1716c0c9cd5a7f8481ef91835564bc113eb7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\CALIBRATION_COMPARE.md",
+      "copy": "baseline/Tile_eval/rev4/docs/CALIBRATION_COMPARE.md",
+      "sha256": "6a4ccac00dc18e911b5b566c448c64349bbff8a945148ccaee3111b6ff54ffdb"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\control-id-fix-20261108.md",
+      "copy": "baseline/Tile_eval/rev4/docs/control-id-fix-20261108.md",
+      "sha256": "5d3bb5f23cd0e75ed77e77a79a1ef9152f6b626cd333dd1eac115e81075fe317"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\CYCLE_MODEL.md",
+      "copy": "baseline/Tile_eval/rev4/docs/CYCLE_MODEL.md",
+      "sha256": "850cf560e11c4536ad492f47ae1808f1d0578afbcbcbeb42a7cbc346d3b0be87"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\probes-20261108\\local_validation.json",
+      "copy": "baseline/Tile_eval/rev4/docs/probes-20261108/local_validation.json",
+      "sha256": "ffbb7b8cd50d720b436f4c2663aade32954b70a3ea98d42869fcec8e09668cc5"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\probes-20261108\\probe_matrix.json",
+      "copy": "baseline/Tile_eval/rev4/docs/probes-20261108/probe_matrix.json",
+      "sha256": "54607fe0c235e62b1c71b79ad266c24cd4a73e3ee1c953c3b072c92e227cd049"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\probes-20261108\\README.md",
+      "copy": "baseline/Tile_eval/rev4/docs/probes-20261108/README.md",
+      "sha256": "2051540e06a2ad0c9c16ace41917995522d577d7e9f2eb48234dc308d39f3eac"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\PROTOCOL_VCD_20261109.md",
+      "copy": "baseline/Tile_eval/rev4/docs/PROTOCOL_VCD_20261109.md",
+      "sha256": "8a4b6f16cdd0eed1464643696383b77ae42b099ef5f3a44ecff5fc0b94d9cb71"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\SPEC.md",
+      "copy": "baseline/Tile_eval/rev4/docs/SPEC.md",
+      "sha256": "9c084867987c6c90be8c9d85095b57e1c5191058b93e791da0fff1c03967dd7e"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\TIMEOUT_DIAGNOSTICS.md",
+      "copy": "baseline/Tile_eval/rev4/docs/TIMEOUT_DIAGNOSTICS.md",
+      "sha256": "4f1be4cfa041dfe34bbecff538cd7b142a241f3a1b26ae8a36ed3d0226f95214"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\VALIDATION.md",
+      "copy": "baseline/Tile_eval/rev4/docs/VALIDATION.md",
+      "sha256": "288a0090a606f76edb6c0f6bfa23db57af729ba5677b907c782cc85cb4091879"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\WIDTHS.md",
+      "copy": "baseline/Tile_eval/rev4/docs/WIDTHS.md",
+      "sha256": "2891ef091fead88389a6ba22fa6aba5330685f6267a1632644aa1ca21e35fcc2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\docs\\\u591a\u7cbe\u5ea6Tensor Core.md",
+      "copy": "baseline/Tile_eval/rev4/docs/\u591a\u7cbe\u5ea6Tensor Core.md",
+      "sha256": "7359fa96ecffa101983c58bd82628103016bf04f492957d93fd75b4ca1ebf6b4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\syn\\constraints.tcl",
+      "copy": "baseline/Tile_eval/rev4/syn/constraints.tcl",
+      "sha256": "b8ab2d30c477ef6654aea033905402521dd251eab7aafabce80ed8c12a24ad3f"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\syn\\run_dc.sh",
+      "copy": "baseline/Tile_eval/rev4/syn/run_dc.sh",
+      "sha256": "17b69967c67f330dd384da0ada1ad09b3efc3e413d0e5e0056e0e98e5520ef49"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\syn\\run_dc.tcl",
+      "copy": "baseline/Tile_eval/rev4/syn/run_dc.tcl",
+      "sha256": "46ab2f03b601b35c5cf39a55cae72dd99a579a39df161f8c808fe58fc3d7f4c7"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev4\\syn\\run_spyglass.sh",
+      "copy": "baseline/Tile_eval/rev4/syn/run_spyglass.sh",
+      "sha256": "52904a9fdb17a9f0c019113aec3f9935c785f9791cd00925b34ad0ec6de7fa6c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_cpa.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_cpa.sv",
+      "sha256": "6dba2f29f2366f440b7709cece33c0d3c9ff89365cc08f102cef5986dd5c0cd4"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_dot32.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_dot32.sv",
+      "sha256": "4730857a1e7b4fdaa28a715c23b8bfdf9a9d8be1e127e86e3d1e390bb30bcc5c"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_float.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_float.sv",
+      "sha256": "000bc129562c723826ba8f3760795cd0d89b16d87cb4c2b1dedaaef4730ae9ac"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_pkg.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_pkg.sv",
+      "sha256": "26c21e0a0d6b5ea1b1213de9eda937d80dc3e92628a6bb59ebbf33341ba245c9"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_probes.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_probes.sv",
+      "sha256": "c12b28b0ebb18d825aef22f6dc9a417914b4a58f275bd54f77c138c0d0a0a831"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\pe3_round.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/pe3_round.sv",
+      "sha256": "badcbc3ed04f995aaf35fcce8994d40b52aeb2a12f2c7173a0f12d7b459726ad"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\rev3\\rtl\\tile_pe_v3.sv",
+      "copy": "baseline/Tile_eval/rev3/rtl/tile_pe_v3.sv",
+      "sha256": "6122752665ef426512914f76e53c47d94d307acc55beead8ea9168e42d90d5d2"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\model\\generate_vectors.py",
+      "copy": "baseline/Tile_eval/model/generate_vectors.py",
+      "sha256": "7b2db79e29c1fa23473440ecb148de2f7ba891ea81663351f5260a22a2853944"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\model\\reference.py",
+      "copy": "baseline/Tile_eval/model/reference.py",
+      "sha256": "f1785c3e92cae81e4c6b5005d61514897f90f68dce61c685b9ca86c4da7c7efc"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\model\\test_reference.py",
+      "copy": "baseline/Tile_eval/model/test_reference.py",
+      "sha256": "d8ce77141ff57eae26bb11b0a6cda02d170fc9b2ef30211ae6f2969fa4268d49"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\model\\test_run_script.py",
+      "copy": "baseline/Tile_eval/model/test_run_script.py",
+      "sha256": "b1b74da4a683e1cf71b37ed2847f408b2f17f624528619a86e07a6aa91297273"
+    },
+    {
+      "source": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\model\\test_vectors.py",
+      "copy": "baseline/Tile_eval/model/test_vectors.py",
+      "sha256": "9347c82dae4dd9007e2616d0a308a38af51644b057411e29c9c86b3610e56642"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\arch_upgrade_pkg.sv",
+      "copy": "baseline/extension/rtl/arch_upgrade_pkg.sv",
+      "sha256": "e60577c2a44e23dcbb73a8c08a8b4241c47c23bc2335ce3db94a46daf42b144c"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\pe4_param_reader.sv",
+      "copy": "baseline/extension/rtl/pe4_param_reader.sv",
+      "sha256": "f907ccc304c8fa180d55272bc86f262d28664290300a09de8172599b34ae0870"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\pe4_vec_add.sv",
+      "copy": "baseline/extension/rtl/pe4_vec_add.sv",
+      "sha256": "2f722be313544a386968a20ec1eb2713ce78f92ee0a9b3cf3bae8eec8e09dfe0"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\pe4_vec_bank_port.sv",
+      "copy": "baseline/extension/rtl/pe4_vec_bank_port.sv",
+      "sha256": "aaebfacd7dc0fbd031a54c6dd306067bacf0109c8adb79f5eadffd2348c65508"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\pe4_vec_codec.sv",
+      "copy": "baseline/extension/rtl/pe4_vec_codec.sv",
+      "sha256": "b1b367630d055684d2f69c5af815e7d94155058ff22ebc5b82c3ef16e6fa3413"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\rtl\\pe4_yacc_upgrade.sv",
+      "copy": "baseline/extension/rtl/pe4_yacc_upgrade.sv",
+      "sha256": "4264da8af57ecb291e453654923543701e095eb739084e70d532e03fe1cef0c4"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\tools\\check_rtl.py",
+      "copy": "baseline/extension/tools/check_rtl.py",
+      "sha256": "5bf108296ee6b15d1c19f87cbfd20540731acdf00fb3f7c2133fbe319831e41d"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\tools\\derive_yacc.py",
+      "copy": "baseline/extension/tools/derive_yacc.py",
+      "sha256": "51d073c368fbb80107d1da7a5eec91ac311099ed1201f76f437383bd4a00e7ae"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\tools\\verify.py",
+      "copy": "baseline/extension/tools/verify.py",
+      "sha256": "8f679ca1b8bb2784ef8960b78d2504584310fffe50340c540551acc359142220"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\model\\upgrade.py",
+      "copy": "baseline/extension/model/upgrade.py",
+      "sha256": "61f12c01f09cbeedec3f3465d8cf3831dc62781eedbe66a465e9235e71124bfa"
+    },
+    {
+      "source": "D:\\Documents\\ChatGPT\\AF\u5206\u79bb\u6570\u5b57\u8fd1\u5b58\u52a0\u901f\u5668\u67b6\u6784\u8bbe\u8ba1\\Arch_UPGRADE\\rev4\\tests\\test_upgrade.py",
+      "copy": "baseline/extension/tests/test_upgrade.py",
+      "sha256": "8edd612657fda77924ca452c5a046f6a66f6ecd6ed1fd1c9e7618fd5a9ea9833"
+    }
+  ],
+  "previous_rev4_prototype": {
+    ".gitignore": "110c6b962cc3e49b9e799f30b8d95c9eb2b4d97569b8fa40d8382a361e4a4f72",
+    "README.md": "cf28b77389885112fbd94e08c4e135a24c190e766d1682c63024655838cbf35e",
+    "source_manifest.json": "6c8382c6a589a7e34d8b7291d6db8d9ac13c3736a7ab8c30d637c2658533a42e",
+    "model/upgrade.py": "61f12c01f09cbeedec3f3465d8cf3831dc62781eedbe66a465e9235e71124bfa",
+    "results/example-inputs-7168.npz": "090e43c8d4ab558a6d0e11af4f6dc8111f167729f8a585973ad88aec363c45c7",
+    "results/example-layernorm-7168.json": "39299ce38eb2a745a29a49c0c9fa68fcfd45ad9da5525e8943821198877d6905",
+    "results/functional-tests.txt": "8945ceffde2563b9bb67526525580fc8b96d2380aa1dbc8c337b9c20252d57a0",
+    "results/rtl-check.json": "2db0dcb2c78900838a4c1ead66469fd4eb0d83ab0f21e065ebc97e081523a2bd",
+    "results/rtl-diagnostics.txt": "2304d478a1c43781281c4079a6f2121b2d5f42132f0f1de54591bc535a3dbef4",
+    "results/verification.json": "4793395e704dbead73f27822dab320fe3786f8947a42cd70f9e9ff89aee435d7",
+    "rtl/arch_upgrade_pkg.sv": "e60577c2a44e23dcbb73a8c08a8b4241c47c23bc2335ce3db94a46daf42b144c",
+    "rtl/pe4_param_reader.sv": "f907ccc304c8fa180d55272bc86f262d28664290300a09de8172599b34ae0870",
+    "rtl/pe4_vec_add.sv": "2f722be313544a386968a20ec1eb2713ce78f92ee0a9b3cf3bae8eec8e09dfe0",
+    "rtl/pe4_vec_bank_port.sv": "aaebfacd7dc0fbd031a54c6dd306067bacf0109c8adb79f5eadffd2348c65508",
+    "rtl/pe4_vec_codec.sv": "b1b367630d055684d2f69c5af815e7d94155058ff22ebc5b82c3ef16e6fa3413",
+    "rtl/pe4_yacc_upgrade.sv": "4264da8af57ecb291e453654923543701e095eb739084e70d532e03fe1cef0c4",
+    "tests/test_upgrade.py": "8edd612657fda77924ca452c5a046f6a66f6ecd6ed1fd1c9e7618fd5a9ea9833",
+    "tools/check_rtl.py": "5bf108296ee6b15d1c19f87cbfd20540731acdf00fb3f7c2133fbe319831e41d",
+    "tools/derive_yacc.py": "51d073c368fbb80107d1da7a5eec91ac311099ed1201f76f437383bd4a00e7ae",
+    "tools/verify.py": "8f679ca1b8bb2784ef8960b78d2504584310fffe50340c540551acc359142220",
+    "baseline/rev4/rtl/pe4_act.sv": "2e203ec73b0a3237f27b23dc8d3c773428db25bd2185e402fc4b18be74ac9d61",
+    "baseline/rev4/rtl/pe4_blackbox.sv": "5cf795b76ab46f5a444d40769ca62a900745077dc1978729aba811232c362bc6",
+    "baseline/rev4/rtl/pe4_bus.sv": "4bb1f2cf489ecbe3e4289cc242b50197643166f441e0adf140784f9ac6546b8e",
+    "baseline/rev4/rtl/pe4_fmul.sv": "b4c4758a90373c87a3ade463827cf3d21244e0906bc9264dac753f4b54095ee2",
+    "baseline/rev4/rtl/pe4_hbuf.sv": "e00d0788be10c2092f7bf1a2ee97e59b27c36ca517ffc374e14d1d4b1d9f3b99",
+    "baseline/rev4/rtl/pe4_pkg.sv": "3b140987785364a96a92642d8d9f7369c4836a6375846a82d798ce9c12c720bb",
+    "baseline/rev4/rtl/pe4_probes.sv": "7c0006ced83573df62fb137e1457795c4a0145e8697aa8be9e3a483aa97e3d36",
+    "baseline/rev4/rtl/pe4_quant.sv": "19739881155a0775b82442a808b3de93cead5118852e72c3d7f8eed2c9bd8be4",
+    "baseline/rev4/rtl/pe4_sched.sv": "6323b08248e66acb4d679f533eac1e8b6bd768caabcfdd69c0b563b23e026cf6",
+    "baseline/rev4/rtl/pe4_sigmoid_rom.hex": "b041becb8f31067459f0f9d9935d10af7cbe036817dc010a6624b41b89c6692c",
+    "baseline/rev4/rtl/pe4_sram.sv": "5f3fa94b574cdd06c635ca0c51b41f375ee4dde2f1c4ab5e16bc635729d48b53",
+    "baseline/rev4/rtl/pe4_staging.sv": "64b0738bfbb3a10cd884a409887bb4da627821ddc942d14351a115a2d43204cd",
+    "baseline/rev4/rtl/pe4_yacc.sv": "e8d38acabed2b7d654c0c7ffb66f9e350c8e6e41c882868b530ad861a03ada61",
+    "baseline/rev4/rtl/pe4_yacc_variants.sv": "0835f01cd7c91738181d723945eb77a94d46b8999d029dc80c1a6df1b338b3b5",
+    "baseline/rev4/rtl/tile_ffn_v4.sv": "1f4951da9a774770980082df1c2ee4857c0b86ab8479229fd80c3bf69de96b16",
+    "baseline/rev3/rtl/pe3_cpa.sv": "6dba2f29f2366f440b7709cece33c0d3c9ff89365cc08f102cef5986dd5c0cd4",
+    "baseline/rev3/rtl/pe3_dot32.sv": "4730857a1e7b4fdaa28a715c23b8bfdf9a9d8be1e127e86e3d1e390bb30bcc5c",
+    "baseline/rev3/rtl/pe3_float.sv": "000bc129562c723826ba8f3760795cd0d89b16d87cb4c2b1dedaaef4730ae9ac",
+    "baseline/rev3/rtl/pe3_pkg.sv": "26c21e0a0d6b5ea1b1213de9eda937d80dc3e92628a6bb59ebbf33341ba245c9",
+    "baseline/rev3/rtl/pe3_probes.sv": "c12b28b0ebb18d825aef22f6dc9a417914b4a58f275bd54f77c138c0d0a0a831",
+    "baseline/rev3/rtl/pe3_round.sv": "badcbc3ed04f995aaf35fcce8994d40b52aeb2a12f2c7173a0f12d7b459726ad",
+    "baseline/rev3/rtl/tile_pe_v3.sv": "6122752665ef426512914f76e53c47d94d307acc55beead8ea9168e42d90d5d2"
+  }
+}

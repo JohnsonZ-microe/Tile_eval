@@ -1,0 +1,10 @@
+{
+  "tool": "pyslang",
+  "version": "12.2.0",
+  "files": 27,
+  "errors": 0,
+  "warnings_and_notes": 195,
+  "scope": "syntax and elaboration only; inherited baseline warnings retained",
+  "rtl_simulation": "not_run",
+  "synthesis": "not_run"
+}

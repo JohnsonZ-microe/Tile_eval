@@ -1,0 +1,21 @@
+{
+  "architecture": "Arch_UPGRADE",
+  "version": "0.1",
+  "date": "2026-12-22",
+  "artifact_kind": "architecture_specification",
+  "implementation_status": "not_implemented",
+  "ing_descriptor_bytes": 64,
+  "opcode_byte_offset": 37,
+  "capability_negotiation_required": true,
+  "opcodes": [
+    {"code": 1, "hex": "0x01", "name": "STEP", "status": "existing", "payload": "legacy_step_header_and_records", "semantics": "existing FFN/MoE execution"},
+    {"code": 2, "hex": "0x02", "name": "RMSNORM", "status": "user_defined_extension", "payload": "versioned_vector_operation_header", "input_dtypes": ["BF16", "FP32"], "output_dtypes": ["BF16", "FP32"], "compute_dtype": "FP32", "gamma_dtype": "FP32", "modes_proposed": ["NORMAL", "FUSE_ADD", "FUSE_ADD_RETURN_RESIDUAL"]},
+    {"code": 3, "hex": "0x03", "name": "LayerNorm", "status": "user_defined_extension", "payload": "versioned_vector_operation_header", "input_dtypes": ["BF16", "FP32"], "output_dtypes": ["BF16", "FP32"], "compute_dtype": "FP32", "gamma_dtype": "FP32", "beta_dtype": "FP32", "modes_proposed": ["NORMAL", "FUSE_ADD", "FUSE_ADD_RETURN_RESIDUAL"]},
+    {"code": 4, "hex": "0x04", "name": "ADD", "status": "user_defined_extension", "payload": "versioned_vector_operation_header", "input_dtypes": ["BF16", "FP32"], "output_dtypes": ["BF16", "FP32"], "compute_dtype": "FP32", "modes_proposed": ["ELEMENTWISE_ADD", "SHORTCUT"]}
+  ],
+  "unsupported_opcode_policy": "reject before execution",
+  "vector_header_wire_layout_status": "pending_bit_layout_freeze",
+  "new_modes_location": "versioned operation header; legacy ING flags remain unchanged",
+  "proposed_scalar_placement": "HUB shared FP32 reducer and rsqrt",
+  "proposed_local_placement": "Tile y-bank access, FP32 add/mul, local reduction, affine parameters"
+}

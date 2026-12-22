@@ -1,0 +1,34 @@
+{
+  "architecture": "Arch_UPGRADE",
+  "revision": "Rev5",
+  "version": 1,
+  "status": "Tile_RTL_and_protocol_models_dynamic_pending",
+  "down": {
+    "width_bits": 512,
+    "sideband_bits": 32,
+    "VEC_CTRL": 6,
+    "VEC_DATA": 7
+  },
+  "up": {
+    "width_bits": 128,
+    "sideband_bits": 24,
+    "VEC": 3
+  },
+  "down_subtypes": {
+    "BEGIN": 0,
+    "COEF": 2,
+    "RELEASE": 3,
+    "MAIN": 4,
+    "RESIDUAL": 5
+  },
+  "up_subtypes": {
+    "STAT": 8,
+    "RESULT": 9,
+    "RESIDUAL": 10,
+    "ACK": 11,
+    "ERROR": 12
+  },
+  "protocol_spec": "rev5/docs/INTERFACES.md",
+  "old_draft": "history/v0.2/tree_protocol_draft.json",
+  "tree_node_rtl": "not_implemented"
+}
