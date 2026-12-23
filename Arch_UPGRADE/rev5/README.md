@@ -2,7 +2,7 @@
 
 本目录是新的开发入口，顶层为 `tile_ffn_v5`，新增模块采用 `pe5_` 前缀。Rev4 源码、冻结依赖、上一版扩展及其历史结果不作修改。
 
-**交付状态：单 Tile RTL 实现、参考模型和接入规范已提供；模型与静态检查通过，尚未完成动态 RTL 验证。** 本机未安装 VCS；补充尝试的 Icarus 12 无法解析原 Rev4 的 package 数组常量。没有为通过工具检查改写冻结源码。不能据此宣称 STEP 周期一致、64 Tile 芯片 RTL 已验证或综合/时序已收敛。
+**交付状态：固定 ROM 激活 RTL、参考模型和接入规范已实现；模型与静态检查通过，VCS 动态验收尚未完成。** 本轮补充 Verilator 已通过 ACT 单元、完整 Tile 激活、三个 vector Tile 和全矩阵 Rev4 逐周期对照，逐项结果见 [验证状态](docs/VALIDATION.md)。冻结源码保持不变；不能据此宣称 STEP 周期一致、64 Tile 芯片 RTL 已验证或综合/时序已收敛。
 
 ## 入口
 
@@ -10,15 +10,17 @@
 - [Norm、HUB、统计网络与 HDMA 接口](docs/INTERFACES.md)
 - [bank 生命周期、资源复用与有限缓冲](docs/BANKS.md)
 - [验证结果与待完成项](docs/VALIDATION.md)
-- [机器可读验证记录](results/verification.json)
+- [本轮验证证据](validation/activation-v1/evidence/qualification.json)
+- [迁移前的机器可读历史记录](results/verification.json)
 - [Rev4 来源及冻结哈希](source_manifest.json)
 
 ## 已落地内容
 
 | 范围 | 实现 | 当前证据 |
 |---|---|---|
+| 激活 | `pe5_act`、`pe5_fdiv`、`pe5_tanh_rom`、派生 `pe5_sched` | 四 lane II=1，24/64 周期，1.0625 MiB 固定 ROM，无新增 ACT 表 SRAM |
 | 算术共享 | `pe5_yacc` 将原 YACC 加乘输入复用给向量请求，跟踪在途结果 | 展开得到 8 个 FP32 乘法器、16 个 FP32 加法器、2 个 y-bank；额外向量阵列为 0 |
-| 向量控制器 | `pe5_norm`：ADD、两扫描 RMSNorm、三扫描 LayerNorm、参数读取、结果/残差导出 | RTL 与 testbench 静态展开通过；动态待测 |
+| 向量控制器 | `pe5_norm`：ADD、两扫描 RMSNorm、三扫描 LayerNorm、参数读取、结果/残差导出 | RTL 与 testbench 静态展开通过；VCS 待测 |
 | Tile 接入 | `pe5_vec_link`、`pe5_bus`、`tile_ffn_v5`；原树物理宽度不变 | 单 Tile 接口和编解码已实现，树节点 RTL 未改造 |
 | 数值基准 | `model/reference.py`、独立标量参考测试 | 逐步 FP32 舍入；保留 subnormal；有限输入契约 |
 | HUB / 统计 | `model/hub.py`、`model/integration.py` | 64 槽、位图、身份与阶段检查、固定归约、协议重放模型测试 |
@@ -29,7 +31,7 @@
 
 ## 复现
 
-在此目录运行，Python 需要 NumPy；静态检查需要 pyslang（本机使用前一原型隔离安装的版本 12.2.0）。
+在此目录运行，Python 需要 requirements.txt 中的 NumPy、pyslang 和 mpmath；模型/静态输出写入新的 results/activation-<timestamp>，不覆盖迁移前证据。
 
 ```powershell
 C:/ProgramData/miniconda3/python.exe scripts/verify.py
@@ -60,3 +62,5 @@ csh -f scripts/launch_vcs.csh status
 两条命令分别启动、查询；不需要切换 Bash 或手工定义 REV5_RUN/REV5_LOG。启动器快照本地 Git HEAD 到服务器本地 Products，核验冻结刺激后后台运行完整 VCS，记录目录、PID、日志及退出码。status 的 STARTED/RUNNING 不是仿真 PASS。
 
 此模式支持 Python 3.6.8，只需标准库，不需要 pip、NumPy 或 pyslang。核验绑定的 RTL、模型、bench 和刺激，源码变更时拒绝复用；旧 STEP 全量刺激仍使用冻结的标准库发生器。完整步骤、环境变量、验收和回传见 [仿真指南](../../docs/REV5_SIMULATION.md)。
+
+Rev5 programmable activations: [contract and reproduction](docs/ACTIVATION.md). Adds fixed 64 KiB tanh ROM and no activation-table SRAM; VCS and supplementary simulation qualifications remain separate.

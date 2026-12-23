@@ -87,6 +87,7 @@ module tile_ffn_v5 #(
     logic [6:0] pe_col_base, pe_out_col_base;
     logic pe_first, pe_last;
     logic act_in_valid, act_out_valid;
+    logic [31:0] act_cfg [0:7];
     logic [31:0] act_g [0:3], act_u [0:3], act_w [0:3];
     logic [15:0] act_gb, act_ub;
     logic [15:0] act_h [0:3];
@@ -280,9 +281,9 @@ module tile_ffn_v5 #(
         .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
         .out_results(pe_out_results), .out_error(), .error_sticky(pe_err_sticky),
         .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
-    pe4_act act_i (
+    pe5_act act_i (
         .clk(clk), .rst_n(rst_n), .in_valid(act_in_valid),
-        .g(act_g), .u(act_u), .w(act_w), .gb(act_gb), .ub(act_ub),
+        .g(act_g), .u(act_u), .w(act_w), .gb(act_gb), .ub(act_ub), .cfg(act_cfg),
         .out_valid(act_out_valid), .h(act_h));
     pe5_yacc yacc_u (
         .vec_lock_req, .vec_resources_free, .vec_lock_grant, .vec_conflict,
@@ -310,7 +311,7 @@ module tile_ffn_v5 #(
         .yb_valid(yb_valid), .yb_ready(ysrc_ready),
         .yb_payload(yb_payload), .yb_last(yb_last),
         .yb_segment(yb_segment), .yb_tag(yb_tag));
-    pe4_sched #(.TILE_ID(SRC_ID[5:0])) sched_u (
+    pe5_sched #(.TILE_ID(SRC_ID[5:0])) sched_u (
         .clk(clk), .rst_n(rst_n),
         .err_pulse(), .err_idx(),
         .cmd_in_valid(cmd_valid), .cmd_in_payload(cmd_payload),
@@ -347,7 +348,7 @@ module tile_ffn_v5 #(
         .pe_col_base(pe_col_base), .pe_first(pe_first), .pe_last(pe_last),
         .pe_tag(pe_tag), .pe_out_valid(pe_out_valid),
         .pe_out_results(pe_out_results), .pe_out_col_base(pe_out_col_base),
-        .act_in_valid(act_in_valid), .act_g(act_g), .act_u(act_u),
+        .act_cfg(act_cfg), .act_in_valid(act_in_valid), .act_g(act_g), .act_u(act_u),
         .act_w(act_w), .act_out_valid(act_out_valid), .act_h(act_h),
         .act_gb(act_gb), .act_ub(act_ub),
         .hup_valid(hup_valid), .hup_ready(hup_ready),

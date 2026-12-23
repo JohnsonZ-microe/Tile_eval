@@ -23,9 +23,9 @@ class FrozenInputsTests(unittest.TestCase):
             target = root / 'results/vectors' / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(str(ROOT / 'results/vectors' / name), str(target))
-        ledger = repo / 'docs/migration/rev5-import-20261222.json'
+        ledger = root / frozen_inputs.LEDGER
         ledger.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(str(ROOT.parents[1] / 'docs/migration/rev5-import-20261222.json'), str(ledger))
+        shutil.copyfile(str(ROOT / frozen_inputs.LEDGER), str(ledger))
         return root
 
     def test_real_snapshot_and_staging(self):
@@ -44,6 +44,14 @@ class FrozenInputsTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'snapshot mismatch'):
                 frozen_inputs.stage(Path(tmp) / 'output', root)
             self.assertFalse((Path(tmp) / 'output').exists())
+
+    def test_changed_activation_stimulus_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self.make_copy(tmp)
+            with (root / 'tests/activation_vectors/act.txt').open('a') as handle:
+                handle.write('corrupted activation stimulus\n')
+            with self.assertRaisesRegex(ValueError, 'snapshot mismatch'):
+                frozen_inputs.verify(root)
 
     def test_changed_rtl_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:

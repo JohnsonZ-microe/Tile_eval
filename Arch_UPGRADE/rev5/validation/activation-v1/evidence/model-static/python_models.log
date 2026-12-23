@@ -1,0 +1,43 @@
+test_compressed_tanh_all_codes (test_activation.ActivationTests.test_compressed_tanh_all_codes) ... ok
+test_configuration_boundaries (test_activation.ActivationTests.test_configuration_boundaries) ... ok
+test_division_independent_numpy (test_activation.ActivationTests.test_division_independent_numpy) ... ok
+test_exact_division_midpoints (test_activation.ActivationTests.test_exact_division_midpoints) ... ok
+test_oai_offset_and_situ_sigmoid_order (test_activation.ActivationTests.test_oai_offset_and_situ_sigmoid_order) ... ok
+test_zero_bypass_and_special_values (test_activation.ActivationTests.test_zero_bypass_and_special_values) ... ok
+test_failed_frozen_check_has_completion_and_no_worker (test_csh_launcher.CshLauncherTests.test_failed_frozen_check_has_completion_and_no_worker) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_incomplete_run_is_not_reported_as_success (test_csh_launcher.CshLauncherTests.test_incomplete_run_is_not_reported_as_success) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_lock_rejects_duplicate_before_snapshot (test_csh_launcher.CshLauncherTests.test_lock_rejects_duplicate_before_snapshot) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_missing_vcs_is_explicit_and_does_not_start (test_csh_launcher.CshLauncherTests.test_missing_vcs_is_explicit_and_does_not_start) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_runner_failure_preserves_exit_code_and_logs (test_csh_launcher.CshLauncherTests.test_runner_failure_preserves_exit_code_and_logs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_running_status_and_live_lock (test_csh_launcher.CshLauncherTests.test_running_status_and_live_lock) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_status_without_history_or_vcs (test_csh_launcher.CshLauncherTests.test_status_without_history_or_vcs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_success_snapshot_and_collected_logs_with_spaces (test_csh_launcher.CshLauncherTests.test_success_snapshot_and_collected_logs_with_spaces) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_changed_activation_stimulus_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_activation_stimulus_rejected) ... ok
+test_changed_rtl_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_rtl_rejected) ... ok
+test_changed_stimulus_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_stimulus_rejected) ... ok
+test_new_rtl_module_rejected (test_frozen_inputs.FrozenInputsTests.test_new_rtl_module_rejected) ... ok
+test_real_snapshot_and_staging (test_frozen_inputs.FrozenInputsTests.test_real_snapshot_and_staging) ... ok
+test_bad_descriptor_waits_behind_prior_work (test_rev5.Dma.test_bad_descriptor_waits_behind_prior_work) ... ok
+test_completion_order_capacity_and_write_fence (test_rev5.Dma.test_completion_order_capacity_and_write_fence) ... ok
+test_header_alias_overflow_and_epoch_reset (test_rev5.Dma.test_header_alias_overflow_and_epoch_reset) ... ok
+test_ring_blocked_until_completion_consumed (test_rev5.Dma.test_ring_blocked_until_completion_consumed) ... ok
+test_ring_wrap_and_legacy_dispatch (test_rev5.Dma.test_ring_wrap_and_legacy_dispatch) ... ok
+test_64_tile_statistics_reordering_and_rounded_scalar (test_rev5.Network.test_64_tile_statistics_reordering_and_rounded_scalar) ... ok
+test_credits_and_barrier (test_rev5.Network.test_credits_and_barrier) ... ok
+test_full_protocol_model_replay (test_rev5.Network.test_full_protocol_model_replay) ... ok
+test_identity_stage_empty_overflow (test_rev5.Network.test_identity_stage_empty_overflow) ... ok
+test_parameter_identity_and_rram_manifest (test_rev5.Network.test_parameter_identity_and_rram_manifest) ... ok
+test_wire_offsets_and_up (test_rev5.Network.test_wire_offsets_and_up) ... ok
+test_aggregation_and_quiescence (test_rev5.Numerics.test_aggregation_and_quiescence) ... ok
+test_banks_lifetime_identity_reset (test_rev5.Numerics.test_banks_lifetime_identity_reset) ... ok
+test_dimension_dtype_opcode_matrix (test_rev5.Numerics.test_dimension_dtype_opcode_matrix) ... ok
+test_independent_norm_constants_and_near_constants (test_rev5.Numerics.test_independent_norm_constants_and_near_constants) ... ok
+test_numerical_errors_invalidate (test_rev5.Numerics.test_numerical_errors_invalidate) ... ok
+test_parameters_padding_and_boundaries (test_rev5.Numerics.test_parameters_padding_and_boundaries) ... ok
+test_subnormal_retained (test_rev5.Numerics.test_subnormal_retained) ... ok
+test_preserved_sources (test_rev5.Provenance.test_preserved_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 12.788s
+
+OK (skipped=8)

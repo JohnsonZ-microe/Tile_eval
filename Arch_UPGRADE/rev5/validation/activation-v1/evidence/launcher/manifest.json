@@ -1,0 +1,10 @@
+{
+  "scope": "launcher tests with fake runner; no VCS",
+  "command": [
+    "python3",
+    "-B",
+    "tests/test_csh_launcher.py",
+    "-v"
+  ],
+  "exit_code": 0
+}

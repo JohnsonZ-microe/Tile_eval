@@ -1,0 +1,28 @@
+{
+  "contract": "ACT-FIXED-ROM-1",
+  "configurations": [
+    "swiglu",
+    "oai",
+    "situ",
+    "clamp10",
+    "custom0",
+    "situ_again"
+  ],
+  "ctx_sequence": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "flits": 3858,
+  "beats": 348,
+  "sync1": 12,
+  "files": {
+    "checks.txt": "b6de978da1f00a62c1c909c59fcce7e1c4c633607452d13b2a33452fd1302d40",
+    "expect.txt": "9d504b3d74638aad6150c0420fea4afbc013fc97bf59fc5e71954edace0711bf",
+    "flits.txt": "d8a20e8cda26582b39d58132b0fe43ccca68a9861d70e0d5dd1536c85bfdb074",
+    "rram.hex": "011cf6e3c95ab614466ce6c05b0b2a3d52fcd0b3bb3d611c150799a11e6e53f1"
+  }
+}

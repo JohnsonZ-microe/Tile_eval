@@ -1,0 +1,10 @@
+PROGRESS event=heartbeat time=100040000 cycle=10000 stage=rram_load target=0 flits=0 beats=0 sync1=0 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=0 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=000
+loaded 14370 RRAM words
+PROGRESS event=rram_loaded time=143750000 cycle=14371 stage=rram_load target=0 flits=0 beats=0 sync1=0 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=0 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=000
+PROGRESS event=gu_sent time=144280000 cycle=14424 stage=send_flit target=0 flits=18 beats=0 sync1=0 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=0 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=0 drain_blocked=c02
+PROGRESS event=heartbeat time=200040000 cycle=20000 stage=wait_phase target=1 flits=350 beats=0 sync1=0 y_packets=0 x_credit=124 up_credit=6 x_fifo=4 state=0 rq=3 pe_busy=1 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=9 drain_blocked=41e
+PROGRESS event=phase_complete time=204895000 cycle=20485 stage=wait_phase target=1 flits=350 beats=18 sync1=1 y_packets=0 x_credit=128 up_credit=0 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=100
+PROGRESS event=d_sent time=204920000 cycle=20488 stage=send_flit target=1 flits=351 beats=18 sync1=1 y_packets=0 x_credit=128 up_credit=0 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=0 drain_blocked=c02
+[239725000] %Fatal: tb_activation_tile_v5.sv:371: Assertion failed in tb_activation_tile_v5: PE orphan state=1 slot=0 valid=00 phase=1 kb=73 group=0 rq=3 cap=10 iss=00 last=0
+%Error: /mnt/c/Users/Administrator/Dropbox/LNS_DSE/Tile_eval/Arch_UPGRADE/rev5/tb/tb_activation_tile_v5.sv:371: Verilog $stop
+Aborting...

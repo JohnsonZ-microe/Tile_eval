@@ -25,4 +25,12 @@ package pe5_pkg;
     function automatic logic finite32(input logic [31:0] x);
         return x[30:23] != 8'hff;
     endfunction
+    // W8..W15 retain their existing CTX addresses.
+    function automatic logic act_cfg_legal(input logic [31:0] c [0:7]);
+        logic ok;
+        ok=finite32(c[0])&&finite32(c[5])&&finite32(c[6])&&finite32(c[7]);
+        ok=ok&&(!c[6][31]||c[6][30:0]==0)&&(!c[7][31]||c[7][30:0]==0);
+        for (int k=1;k<=4;k++) ok=ok&&!pe4_pkg::fp32_is_nan(c[k]);
+        return ok&&pe4_pkg::fp32_ge(c[2],c[1])&&pe4_pkg::fp32_ge(c[4],c[3]);
+    endfunction
 endpackage

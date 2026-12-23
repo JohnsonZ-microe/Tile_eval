@@ -3,17 +3,22 @@ from pathlib import Path
 import sys,subprocess,json,hashlib,datetime,shutil,os
 ROOT=Path(__file__).resolve().parents[1]
 def main():
-    results=ROOT/'results';results.mkdir(exist_ok=True)
+    results=ROOT/'results'/('activation-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S'));results.mkdir(parents=True,exist_ok=False)
+    os.environ['REV5_RESULTS_DIR']=str(results)
     evidence={'revision':'Rev5','architecture':'Arch_UPGRADE','timestamp':datetime.datetime.now().isoformat(),
               'checks':{},'dynamic_rtl':'not_run','VCS':shutil.which(os.getenv('VCS','vcs')) or 'unavailable locally',
               'chip_rtl':'not_in_scope','synthesis_timing_area':'not_run','throughput':'not_reported'}
     commands={
         'generated_rtl':['tools/derive_sv.py','--check'],
+        'activation_rom':['tools/gen_tanh_rom.py','--check'],
+        'activation_bench':['tools/gen_activation_bench.py','--check'],
+        'frozen_inputs':['tools/frozen_inputs.py'],
+        'activation_precision':['tools/evaluate_activation_precision.py','--out',str(results/'precision.json')],
         'generated_reference':['tools/derive_reference.py','--check'],
         'python_models':['-m','unittest','discover','-s','tests','-v'],
         'static_rtl_and_benches':['tools/check_rtl.py'],
         'arithmetic_structure':['tools/check_structure.py'],
-        'vector_generation':['tools/gen_vectors.py'],
+        'vector_generation':['tools/gen_vectors.py','--outdir',str(results/'vectors')],
     }
     success=True
     for name,args in commands.items():
@@ -28,5 +33,5 @@ def main():
         for area in ('rtl','model','tools','tests','tb','scripts') for p in sorted((ROOT/area).glob('*')) if p.is_file()}
     evidence['qualification']='model_and_static_only; dynamic RTL acceptance pending'
     (results/'verification.json').write_text(json.dumps(evidence,indent=2),encoding='utf-8')
-    return 0 if success else 1
+    print(results);return 0 if success else 1
 if __name__=='__main__': raise SystemExit(main())

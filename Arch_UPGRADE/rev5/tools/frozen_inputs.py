@@ -9,12 +9,9 @@ import json
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-AREAS = ('rtl', 'model', 'tb', 'baseline')
-EXTRAS = (
-    'tools/gen_vectors.py', 'tools/gen_legacy_bench.py',
-    'tools/derive_reference.py', 'tools/derive_sv.py',
-    'tools/top_vector.sv.inc', 'source_manifest.json',
-)
+AREAS = ('rtl', 'model', 'tb', 'baseline', 'tools', 'scripts', 'tests')
+EXTRAS = ('source_manifest.json', 'requirements.txt', 'docs/ACTIVATION.md', 'docs/tanh-rom.json')
+LEDGER = 'validation/activation-v1/inputs.json'
 VECTOR_FILES = ('manifest.json', 'tile0.txt', 'tile1.txt', 'tile63.txt')
 
 
@@ -32,15 +29,10 @@ def source_paths(root):
 
 
 def verify(root=ROOT):
-    ledger = root.parents[1] / 'docs/migration/rev5-import-20261222.json'
-    imported = json.loads(ledger.read_text(encoding='utf-8-sig'))
-    records = {}
-    for item in imported['files']:
-        if item['path'].startswith('rev5/'):
-            name = item['path'][5:]
-            if name in records:
-                raise ValueError('duplicate snapshot record: ' + name)
-            records[name] = item['sha256']
+    ledger = root / LEDGER
+    imported = json.loads(ledger.read_text(encoding='utf-8'))
+    if imported['contract'] != 'ACT-FIXED-ROM-1': raise ValueError('unknown snapshot contract')
+    records = imported['files']
     expected_sources = set(name for name in records if
                            name in EXTRAS or any(name.startswith(area + '/') for area in AREAS))
     actual_sources = source_paths(root)
@@ -59,10 +51,11 @@ def verify(root=ROOT):
         raise ValueError('incomplete frozen vector manifest')
     return {
         'mode': 'frozen_vectors',
-        'ledger': 'docs/migration/rev5-import-20261222.json',
+        'ledger': LEDGER,
         'ledger_sha256': sha(ledger),
         'numeric_cases': 1191, 'fault_scenarios': 7,
         'source_files_verified': len(expected_sources),
+        'activation_cases': json.loads((root/'tests/activation_vectors/manifest.json').read_text())['counts'],
         'sha256': verified,
         'model_and_static_checks': 'existing local evidence; not rerun by this path',
         'dynamic_rtl': 'not_implied',

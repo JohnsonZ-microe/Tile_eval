@@ -23,7 +23,7 @@ set nonomatch
 set rev5_copy_failed = 0
 foreach rev5_result ("$rev5_root"/results/vcs-*)
     if (-d "$rev5_result") then
-        if (-f "$rev5_result/generate-vector.log") then
+        if (-f "$rev5_result/manifest.json") then
             set rev5_dest = "$rev5_log/$rev5_result:t"
             mkdir -p "$rev5_dest"
             if ($status != 0) set rev5_copy_failed = 1

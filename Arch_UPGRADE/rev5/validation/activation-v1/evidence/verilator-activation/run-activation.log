@@ -1,0 +1,5 @@
+REV5_ACTIVATION_PASS div=151374 tanh=65536 act=3958 cancelled=1174
+- /mnt/c/Users/Administrator/Dropbox/LNS_DSE/Tile_eval/Arch_UPGRADE/rev5/tb/tb_activation_v5.sv:96: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 2ms; walltime 5.142 s; speed 474.187 us/s
+- Verilator: cpu 4.751 s on 1 threads; alloced 138 MB

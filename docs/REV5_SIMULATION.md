@@ -29,7 +29,7 @@ csh -f scripts/launch_vcs.csh
 
 当前 requirements.txt 固定的 NumPy 2.3.3 与 pyslang 12.2.0 的 PyPI Linux wheel 要求 glibc >=2.27；只升级 Python 不能使这些 wheel 适配 glibc 2.17。参考：[NumPy 发布文件](https://pypi.org/project/numpy/2.3.3/#files)、[pyslang 发布文件](https://pypi.org/project/pyslang/12.2.0/#files)。
 
-因此此入口固定使用 `--frozen-vectors`：核验迁移快照绑定的 446 个 RTL/模型/testbench/依赖/生成器文件及四个刺激文件，复制已提交的 **1191 个数值 + 7 个故障刺激**；旧 STEP 全矩阵刺激仍由冻结的纯标准库发生器生成。哈希或文件清单变化会拒绝继续，不得修改历史 manifest 来绕过检查。后续 RTL 更新应在新版环境重新生成、验证并发布新快照。
+因此此入口固定使用 `--frozen-vectors`：核验 `Arch_UPGRADE/rev5/validation/activation-v1/inputs.json` 绑定的 RTL、模型、testbench、生成器及新旧刺激，包含 **20 组 ACT 配置、151374 个除法用例、65536 个 tanh 编码、完整 Tile 激活流程**和原 **1191 个数值 + 7 个故障刺激**；旧 STEP 全矩阵刺激仍由冻结的纯标准库发生器生成。哈希或文件清单变化会拒绝继续，不得修改历史 manifest 来绕过检查。后续 RTL 更新应在新版环境重新生成、验证并发布新快照。
 
 ### 查询状态和查看日志
 
@@ -81,7 +81,7 @@ worker 实际调用：
 python3 -u scripts/run_vcs.py --suite all --step-suite full --frozen-vectors
 ```
 
-使用 REV5_PYTHON 时，上述 python3 替换为所选解释器。runner 按顺序编译/运行 Tile 0、1、63，然后运行原全矩阵 STEP 回归及 Rev4 shadow 逐周期对比。此入口复用哈希绑定的 STEP shadow bench，不重新运行 tools/gen_legacy_bench.py。VCS 每次向量编译/运行限时 1800 秒，STEP 刺激生成/运行限时 7200 秒；超时算失败。
+使用 REV5_PYTHON 时，上述 python3 替换为所选解释器。runner 按顺序编译/运行 ACT 单元、完整 Tile 激活/CTRL 流程、Tile 0/1/63 vector，然后运行原全矩阵 STEP 回归及 Rev4 shadow 逐周期对比，共六组仿真。此入口复用哈希绑定的 STEP shadow bench，不重新运行 tools/gen_legacy_bench.py。VCS 每次向量编译/运行限时 1800 秒，STEP 刺激生成/运行限时 7200 秒；超时算失败。
 
 runner 自身不支持 PRODUCTS_DIR/LOGS_DIR 重定向，启动器通过完整独立源码快照实现隔离。它也不支持旧 Rev4 的 --test、--waves 或 WAVES 参数。
 
@@ -90,7 +90,8 @@ runner 自身不支持 PRODUCTS_DIR/LOGS_DIR 重定向，启动器通过完整�
 1. 本次日志目录的 exit_code.txt 为 **0**。
 2. **本次** results/vcs-*/manifest.json 的 dynamic_rtl 为 **passed**。
 3. run-vec0.log、run-vec1.log、run-vec63.log 各有 **REV5_VECTOR_PASS**。
-4. run-step.log 有 **PASS tile**，且没有 shadow 差异、fatal 或 timeout。
+4. run-activation.log 有 **REV5_ACTIVATION_PASS**；run-activation-tile.log 有 **ACT_CONTROL_PASS** 和 **REV5_ACTIVATION_TILE_PASS**。
+5. run-step.log 有 **PASS tile**，且所有日志均没有 shadow 差异、fatal 或 timeout。
 
 worker 收集本次阶段日志和 manifest 到 LOG/vcs-<本次时间戳>/；完整产物仍在 RUN/source/Arch_UPGRADE/rev5/results 下。不得使用导入的历史结果、preflight 的 verification.json 或仅生成刺激来宣称 RTL 通过。失败后保留目录；修复在本机 Tile_eval 进行，提交后再从新的服务器快照复验。
 
@@ -129,3 +130,7 @@ sha256sum "${rev5_run}-logs.tgz" >! "${rev5_run}-logs.tgz.sha256"
 csh 启动器通过真实 Linux tcsh 的语法和流程测试，包括含空格路径、后台启动、状态查询、退出码、日志收集和锁竞争。测试中的 runner 为明确标记的替身，**不是 VCS 动态验证**。可在 Linux 设置 REV5_TEST_CSH 后运行 `python3 tests/test_csh_launcher.py -v`，只需要标准库和 git/tar/flock/nohup。
 
 仍待实际 VCS 的是单 Tile 动态数值/故障回归与 STEP 周期一致性。64 Tile 统计树、真实 HUB 标量单元、HDMA/CDC/PCIe 驱动及综合时序属于后续实现，不会因为本次完整单 Tile 回归通过而获得资格。
+
+## 固定 ROM 激活改造的资格
+
+数值契约和资源见 [ACTIVATION](../Arch_UPGRADE/rev5/docs/ACTIVATION.md)，本轮证据见 [验证状态](../Arch_UPGRADE/rev5/docs/VALIDATION.md)。补充 Verilator 仿真与 VCS 资格分别记录；本机补充通过不替代上述六组真实 VCS PASS。迁移前的 `results/verification.json` 和旧 manifest 保留不变。

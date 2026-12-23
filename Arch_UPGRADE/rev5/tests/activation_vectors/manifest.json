@@ -1,0 +1,16 @@
+{
+  "contract": "ACT-FIXED-ROM-1",
+  "seed": 817,
+  "counts": {
+    "division": 151374,
+    "tanh": 65536,
+    "activation_transactions": 5120,
+    "activation_lanes": 20480,
+    "configurations": 20
+  },
+  "files": {
+    "act.txt": "7bd2cb3366d9695b54480775dcd9712b58144ea024b2b757ad8164cb63da44b3",
+    "div.txt": "50094f3e528c4c9794fec0bc763cf4887fa29caadc6911690d4d9e88074b6eba",
+    "tanh.txt": "6dd3fc449e0bb0a41e65ab57010efda919e13fdfd76caf805534112358dc6381"
+  }
+}

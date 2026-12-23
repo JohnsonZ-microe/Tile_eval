@@ -7,13 +7,13 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools'))
 from check_rtl import source_files
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['all','vector','step'],default='all')
+    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['all','vector','step','activation','activation-tile'],default='all')
     ap.add_argument('--step-suite',choices=['full','legacy','smoke'],default='full')
     ap.add_argument('--frozen-vectors',action='store_true',
                     help='use hash-bound committed stimuli; Python 3.6 stdlib only, no pip')
     a=ap.parse_args();os.chdir(ROOT)
     out=ROOT/'results'/('vcs-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S-%f'));out.mkdir(parents=True)
-    result={'dynamic_rtl':'not_run','tool':'VCS','scope':'single Tile; STEP V4/V5 shadow; HUB is model','commands':[]}
+    result={'dynamic_rtl':'not_run','tool':'VCS','scope':'single Tile; STEP V4/V5 shadow; HUB is model','commands':[],'suite':a.suite,'step_suite':a.step_suite,'checks':{}}
     def save(): (out/'manifest.json').write_text(json.dumps(result,indent=2))
     def run(cmd,name,cwd=ROOT,timeout=1800):
         result['commands'].append(list(map(str,cmd)));save()
@@ -40,6 +40,20 @@ def main():
     try:
         files=[p.relative_to(ROOT).as_posix() for p in source_files()]
         rom=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex'
+        tanh=ROOT/'rtl/pe5_tanh_rom.hex'
+        for suite,top,vecdir,marker in (
+            ('activation','tb_activation_v5',ROOT/'tests/activation_vectors','REV5_ACTIVATION_PASS'),
+            ('activation-tile','tb_activation_tile_v5',ROOT/'tests/activation_tile_vectors','REV5_ACTIVATION_TILE_PASS')):
+            if a.suite not in ('all',suite): continue
+            if not a.frozen_vectors:
+                run([sys.executable,'tools/gen_activation_vectors.py' if suite=='activation' else 'tools/gen_activation_tile.py'],'generate-'+suite)
+            binary=out/('simv_'+suite)
+            run([exe,'-full64','-sverilog','-timescale=1ns/1ps',*files,'tb/'+top+'.sv',
+                 '-top',top,'-Mdir='+str(out/('csrc_'+suite)),'-o',binary],'compile-'+suite)
+            vector_arg=('+ACT_VECTORS=' if suite=='activation' else '+VECTORS=')+str(vecdir)
+            run([binary,vector_arg,'+SIGMOID_HEX='+str(rom),'+TANH_HEX='+str(tanh),'+CRED_PERIOD=13'],'run-'+suite,timeout=7200)
+            if marker not in (out/('run-'+suite+'.log')).read_text(): raise RuntimeError('missing '+marker)
+            result['checks'][suite]='passed';save()
         if a.suite in ('all','vector'):
             if a.frozen_vectors:
                 from frozen_inputs import stage
@@ -53,8 +67,9 @@ def main():
                 run([exe,'-full64','-sverilog','-timescale=1ns/1ps',*files,'tb/tb_vec_v5.sv',
                      '-top','tb_vec_v5',f'-pvalue+tb_vec_v5.TILE={tile}',
                      '-Mdir='+str(out/f'csrc_vec{tile}'),'-o',binary],f'compile-vec{tile}')
-                run([binary,'+SCRIPT='+str(out/f'vectors/tile{tile}.txt'),'+SIGMOID_HEX='+str(rom)],f'run-vec{tile}')
+                run([binary,'+SCRIPT='+str(out/f'vectors/tile{tile}.txt'),'+SIGMOID_HEX='+str(rom),'+TANH_HEX='+str(tanh)],f'run-vec{tile}')
                 if 'REV5_VECTOR_PASS' not in (out/f'run-vec{tile}.log').read_text(): raise RuntimeError('missing vector PASS')
+                result['checks']['vec%d'%tile]='passed';save()
         if a.suite in ('all','step'):
             if a.frozen_vectors:
                 (out/'generate-step-bench.log').write_text(
@@ -67,8 +82,9 @@ def main():
             run([exe,'-full64','-sverilog','-timescale=1ns/1ps',*files,'tb/tb_step_v5.sv',
                  '-top','tb_step_v5','-Mdir='+str(out/'csrc_step'),'-o',binary],'compile-step')
             run([binary,'+VECTORS='+str(out/'step-vectors'),'+SIGMOID_HEX='+str(rom),
-                 '+MAX_CYCLES=4000000'],'run-step',timeout=7200)
+                 '+MAX_CYCLES=4000000','+TANH_HEX='+str(tanh)],'run-step',timeout=7200)
             if 'PASS tile ' not in (out/'run-step.log').read_text(): raise RuntimeError('missing STEP PASS')
+            result['checks']['step']='passed';save()
         result['dynamic_rtl']='passed';save();print(str(out));return 0
     except Exception as e:
         result['dynamic_rtl']='failed';result['reason']=str(e);save();raise

@@ -46,7 +46,7 @@ if ("$rev5_action" == "status") then
         set rev5_rc = `cat "$rev5_log/exit_code.txt"`
         echo "EXIT_CODE: $rev5_rc"
         if ("$rev5_rc" == "0") then
-            echo "FINISHED: check this run's manifest and all four PASS logs."
+            echo "FINISHED: check this run's manifest and all six PASS logs."
             exit 0
         endif
         if (-f "$rev5_log/launcher.log") tail -n 30 "$rev5_log/launcher.log"

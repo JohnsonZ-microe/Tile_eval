@@ -106,8 +106,39 @@ def bus():
     assert anchor in t
     return t.replace(anchor,replacement,1)
 
+def sched():
+    t=(BASE/'pe4_sched.sv').read_text(encoding='utf-8').replace('module pe4_sched','module pe5_sched',1)
+    t=t.replace('    output logic act_in_valid,', '    output logic [31:0] act_cfg [0:7],\n    output logic act_in_valid,',1)
+    t=t.replace('        logic legal;','        logic legal;',1)
+    t=t.replace('        int nc, nkb, swd, per, guw, dwv;', '        int nc, nkb, swd, per, guw, dwv;\n        logic [31:0] ac [0:7];',1)
+    old="        for (int k = 0; k < 8; k++)\n            if (w[8+k] != V41_ACT[k]) r.legal = 1'b0;"
+    assert old in t
+    t=t.replace(old, "        for (int k=0;k<8;k++) ac[k]=w[8+k];\n        r.legal=r.legal&&pe5_pkg::act_cfg_legal(ac);",1)
+    anchor='    assign act_in_valid ='
+    assert anchor in t
+    t=t.replace(anchor,'    for (genvar k=0;k<8;k++) assign act_cfg[k]=ctx_word[slot[0].ctx_sel][8+k];\n'+anchor,1)
+    # One writeback per issuer: equivalent NBA priority, portable across simulators.
+    for slot in (0,1):
+        old=("                iss[%d] <= nxt;\n" % slot +
+             "                if (nxt.kb == ((slot[%d].phase == 0)\n" % slot +
+             "                        ? cp[slot[%d].ctx_sel].nkb : 17'(NKB_D)))\n" % slot +
+             "                    iss[%d].valid <= 1'b0;" % slot)
+        new=("                if (nxt.kb == ((slot[%d].phase == 0)\n" % slot +
+             "                        ? cp[slot[%d].ctx_sel].nkb : 17'(NKB_D)))\n" % slot +
+             "                    nxt.valid = 1'b0;\n" +
+             "                iss[%d] <= nxt;" % slot)
+        assert old in t
+        t=t.replace(old,new,1)
+    return t
+
+
 def top():
     t=(BASE/'tile_ffn_v4.sv').read_text(encoding='utf-8').replace('module tile_ffn_v4','module tile_ffn_v5',1)
+    t=t.replace('    pe4_sched #(', '    pe5_sched #(',1)
+    t=t.replace('    pe4_act act_i', '    pe5_act act_i',1)
+    t=t.replace('    logic act_in_valid, act_out_valid;', '    logic act_in_valid, act_out_valid;\n    logic [31:0] act_cfg [0:7];',1)
+    t=t.replace('.gb(act_gb), .ub(act_ub),', '.gb(act_gb), .ub(act_ub), .cfg(act_cfg),',1)
+    t=t.replace('.act_in_valid(act_in_valid),', '.act_cfg(act_cfg), .act_in_valid(act_in_valid),',1)
     t=t.replace('    parameter int RRAM_WORDS', '    parameter int TILE_INDEX = 0,\n    parameter int RRAM_WORDS',1)
     t=t.replace("SRC_ID = 32'd16", "SRC_ID = 32'(16+TILE_INDEX)")
     glue=(ROOT/'tools/top_vector.sv.inc').read_text(encoding='utf-8')
@@ -131,7 +162,7 @@ def top():
     return t
 
 def derive_all():
-    files={'pe5_yacc.sv':yacc(),'pe5_bus.sv':bus(),'tile_ffn_v5.sv':top()}
+    files={'pe5_sched.sv':sched(),'pe5_yacc.sv':yacc(),'pe5_bus.sv':bus(),'tile_ffn_v5.sv':top()}
     for old,new in [('pe4_vec_bank_port','pe5_vec_bank_port'),('pe4_param_reader','pe5_param_reader'),('pe4_vec_codec','pe5_vec_codec')]:
         files[new+'.sv']=(EXT/(old+'.sv')).read_text(encoding='utf-8').replace('pe4_vec_unpack','pe5_vec_unpack').replace('pe4_vec_pack','pe5_vec_pack').replace(old,new)
     return files

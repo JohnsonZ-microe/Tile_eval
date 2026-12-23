@@ -1,0 +1,10 @@
+{
+  "tool": "pyslang",
+  "version": "12.2.0",
+  "files": 38,
+  "errors": 0,
+  "other_diagnostics": 503,
+  "kind": "syntax_and_elaboration",
+  "dynamic_simulation": "not_implied",
+  "synthesis": "not_run"
+}

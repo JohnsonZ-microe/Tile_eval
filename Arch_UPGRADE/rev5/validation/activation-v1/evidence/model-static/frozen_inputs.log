@@ -1,0 +1,17 @@
+{
+  "mode": "frozen_vectors",
+  "ledger": "validation/activation-v1/inputs.json",
+  "ledger_sha256": "f63ce32aa3f9fbac3cc06fc51521e6626cb46f9372f331ef92f87439cb524292",
+  "numeric_cases": 1191,
+  "fault_scenarios": 7,
+  "source_files_verified": 486,
+  "activation_cases": {
+    "division": 151374,
+    "tanh": 65536,
+    "activation_transactions": 5120,
+    "activation_lanes": 20480,
+    "configurations": 20
+  },
+  "model_and_static_checks": "existing local evidence; not rerun by this path",
+  "dynamic_rtl": "not_implied"
+}

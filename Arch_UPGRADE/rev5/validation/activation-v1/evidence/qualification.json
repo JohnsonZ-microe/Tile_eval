@@ -1,0 +1,94 @@
+{
+  "contract": "ACT-FIXED-ROM-1",
+  "date": "2026-12-23",
+  "implementation": "complete",
+  "vcs_dynamic_acceptance": "not_run",
+  "synthesis_timing_area": "not_run",
+  "chip_rtl": "not_in_scope",
+  "logical_resources": {
+    "rom_bytes": 1114112,
+    "sigmoid_copies": 4,
+    "sigmoid_bytes_per_copy": 262144,
+    "tanh_copies": 8,
+    "tanh_bytes_per_copy": 8192,
+    "act_table_sram_bytes": 0,
+    "act_fmul": 24,
+    "act_add": 12,
+    "act_fdiv": 8,
+    "yacc_fmul": 8,
+    "yacc_add": 16,
+    "yacc_sram_instances": 2
+  },
+  "pipelines": {
+    "lanes": 4,
+    "II": 1,
+    "legacy_cycles": 24,
+    "general_cycles": 64,
+    "divider_cycles": 29
+  },
+  "checks": {
+    "model_static": "passed",
+    "verilator_activation": "passed",
+    "verilator_activation_tile": "passed",
+    "verilator_step_smoke": "passed",
+    "verilator_vector": "passed",
+    "verilator_step_full": "passed",
+    "linux_tcsh_launcher": "passed"
+  },
+  "coverage": {
+    "division_results": 151374,
+    "tanh_codes": 65536,
+    "act_configurations": 20,
+    "act_transactions_generated": 5120,
+    "act_transactions_checked": 3958,
+    "act_transactions_reset_cancelled": 1162,
+    "divider_reset_cancelled": 12,
+    "tile_activation_flits": 3858,
+    "tile_activation_phits": 348,
+    "tile_activation_sync1": 12,
+    "unittest_windows": {
+      "run": 38,
+      "passed": 30,
+      "skipped": 8
+    },
+    "unittest_linux_launcher": {
+      "run": 8,
+      "passed": 8
+    },
+    "vector_phits": {
+      "tile0": 13173,
+      "tile1": 12887,
+      "tile63": 12371
+    },
+    "step_full": {
+      "formats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tokens": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "scenarios": 24,
+      "flits": 9818,
+      "phits": 877,
+      "sync1": 48,
+      "rram_requests_checked": 108600,
+      "rev4_cycle_shadow": "passed"
+    }
+  },
+  "inputs_ledger_sha256": "f63ce32aa3f9fbac3cc06fc51521e6626cb46f9372f331ef92f87439cb524292",
+  "limits": [
+    "VCS unavailable locally; remote ecelvd711 connection unavailable. Supplementary results do not grant VCS qualification.",
+    "Quantization report is sampled, not a full-domain bound or model accuracy report.",
+    "Resource counts are logical elaboration counts, not synthesized PPA.",
+    "VCS preflight exit code 2 is a tool-availability failure, not an RTL PASS."
+  ],
+  "supplementary_rtl": "passed"
+}

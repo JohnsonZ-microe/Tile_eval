@@ -26,3 +26,7 @@ Only one vector operation/token/group is live per Tile. D is 1..327680,
 local width is ceil(D/64), valid count is clipped to the actual global range.
 Padding is neither added nor counted in D. Legacy STEP retains its native
 80-column/10-row shape; vector support does not generalize the FFN engine.
+
+## Programmable ACT extension
+
+ACT-FIXED-ROM-1 extends CTX W8..W15 with fixed sigmoid/tanh ROM and FP32 arithmetic. See [ACTIVATION.md](ACTIVATION.md) for the numerical and 24/64-cycle contracts. Vector finite-input rules above do not apply to ACT.

@@ -1,5 +1,5 @@
 from pathlib import Path
-import os,sys,json
+import os,sys,json,datetime
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT.parent/'rev4/.deps'))
 def source_files():
@@ -21,9 +21,9 @@ def main():
     result={'tool':'pyslang','version':pyslang.__version__,'files':len(files),
         'errors':len(errors),'other_diagnostics':len(ds)-len(errors),'kind':'syntax_and_elaboration',
         'dynamic_simulation':'not_implied','synthesis':'not_run'}
-    (ROOT/'results').mkdir(exist_ok=True)
-    (ROOT/'results/rtl-check.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
-    (ROOT/'results/rtl-diagnostics.txt').write_text(pyslang.DiagnosticEngine.reportAll(sm,ds),encoding='utf-8')
+    out=Path(os.environ.get('REV5_RESULTS_DIR',str(ROOT/'results/activation-local')));out.mkdir(parents=True,exist_ok=True)
+    (out/'rtl-check.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+    (out/'rtl-diagnostics.txt').write_text(pyslang.DiagnosticEngine.reportAll(sm,ds),encoding='utf-8')
     print(json.dumps(result)); print(pyslang.DiagnosticEngine.reportAll(sm,errors))
     if errors: raise SystemExit(1)
 if __name__=='__main__': main()

@@ -1,0 +1,1 @@
+{"status": "passed", "YACC_FP32_multipliers": 8, "YACC_FP32_adders": 16, "y_banks": 2, "extra_vector_arrays": 0, "ACT": {"pe4_fmul": 24, "pe3_add": 12, "pe5_fdiv": 8, "pe4_sigmoid_rom": 4, "pe5_tanh_rom": 8, "pe4_sram": 0}, "ACT_ROM_bytes": 1114112}

@@ -1,0 +1,19 @@
+loaded 2395 RRAM words
+PROGRESS event=rram_loaded time=24000000 cycle=2396 stage=rram_load target=0 flits=0 beats=0 sync1=0 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=0 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=000
+PROGRESS event=gu_sent time=24530000 cycle=2449 stage=send_flit target=0 flits=18 beats=0 sync1=0 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=0 rq=0 pe_busy=0 y_busy=0 err=000000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=0 drain_blocked=c02
+PROGRESS event=phase_complete time=83025000 cycle=8298 stage=wait_phase target=1 flits=101 beats=6 sync1=1 y_packets=0 x_credit=128 up_credit=4 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=100
+PROGRESS event=d_sent time=83050000 cycle=8301 stage=send_flit target=1 flits=102 beats=6 sync1=1 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=0 drain_blocked=c02
+PROGRESS event=heartbeat time=100040000 cycle=10000 stage=wait_phase target=2 flits=174 beats=6 sync1=1 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=1 rq=4 pe_busy=1 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=0 slot_valid=01 cap=10 drain_blocked=01e
+PROGRESS event=phase_complete time=111375000 cycle=11133 stage=wait_phase target=2 flits=174 beats=6 sync1=2 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=040
+PROGRESS event=drain_sent time=113640000 cycle=11360 stage=send_flit target=2 flits=175 beats=6 sync1=2 y_packets=0 x_credit=128 up_credit=6 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=1 slot_valid=00 cap=0 drain_blocked=880
+PROGRESS event=drain_complete time=114360000 cycle=11432 stage=wait_y_packet target=1 flits=175 beats=16 sync1=2 y_packets=1 x_credit=128 up_credit=5 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=040000 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=000
+CHECK promotion addresses=0 distinct_tail=0
+DRAIN_BLOCK_BITS 0=state 1=slots 2=x_or_rram_queue 3=capture_queue 4=pe 5=epilogue 6=y_commit 7=drain_engine 8=up_packet 9=pending_output 10=memory_io 11=down_input; X/Z blocks idle
+PROGRESS event=final_drain_begin time=114420000 cycle=11438 stage=final_drain target=1 flits=177 beats=16 sync1=2 y_packets=1 x_credit=128 up_credit=6 x_fifo=0 state=1 rq=0 pe_busy=0 y_busy=0 err=0e0004 y_bank=0 y_slot=0 y_valid=0 slot_valid=00 cap=0 drain_blocked=000
+CHECK rq_identity issued=2396 returned=2396 consumed=2396
+CHECK phase_counters gu=1 d=1 sync1=2
+PASS tile flits=177 beats=16 sync1=2
+- /mnt/c/Users/Administrator/Dropbox/LNS_DSE/Tile_eval/Arch_UPGRADE/rev5/tb/tb_step_v5.sv:701: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 116us; walltime 43.002 s; speed 2.718 us/s
+- Verilator: cpu 42.840 s on 1 threads; alloced 216 MB
