@@ -1,5 +1,112 @@
 # Rev5 验证与证据边界
 
+## Rev4 同级周期性能模型（2026-12-23）
+
+模型与接口说明见 [CYCLE_MODEL.md](CYCLE_MODEL.md)。当前输入账本为
+[`cycle-model-v2/inputs.json`](../validation/cycle-model-v2/inputs.json)：499 个源码/契约文件和 4 个冻结向量文件。
+初始周期账本 v1、激活账本和迁移证据均保留。rtl/ 与 baseline/ 内的已有文件未因本轮周期模型建设而改动。
+新增的是性能模型、testbench 探针/微测试、分析工具及启动流程。
+
+| 检查 | 本轮状态与边界 |
+|---|---|
+| 本地模型、生成一致性、冻结清单 | 11 项检查全部通过；58 个 unittest 方法中 Windows 通过 49 个、跳过 9 个平台测试 |
+| 原生 Linux tcsh 启动器 | 9 个方法全部通过；使用 fake runner 检查启动、锁、失败传播及日志收集，不是 VCS 仿真 |
+| 静态语法/展开 | pyslang 12.2.0，40 文件，0 错误、536 条其他诊断保留 |
+| 结构 | YACC 8 mul / 16 add / 2 banks；ACT 24 mul / 12 add / 8 div / 4 sigmoid / 8 tanh，无新增阵列 |
+| Verilator 端口微测试 | 36 个完整事务；包括两种共享加法请求、连续请求和响应背压；严格核对延迟、最小请求间隔及覆盖 |
+| Verilator 完整 Tile 时序采集 | 六组全部通过：端口、Tile 0/1/63、完整 Tile ACT、STEP 全矩阵；这是补充测量，不是 VCS 资格 |
+| 整体周期模型校准 | **未授予**；STEP 继承近似，外部环境仍需显式配置；模型基线相同不等于 RTL 校准 |
+| VCS 动态验收 | **未执行**；新的 `timing` 入口已实现，需在服务器实际测量 |
+| 64 Tile、综合/时序、真实 HUB/HDMA/CDC 延迟 | 未执行或未实现，不从单 Tile 测量外推 |
+
+本地模型/静态原始记录见 [model-static](../validation/cycle-model-v2/evidence/model-static)，
+Linux 启动器记录见 [tcsh-launcher.log](../validation/cycle-model-v2/evidence/tcsh-launcher.log)。
+第一次 Linux 测试未设置 REV5_TEST_CSH 而全部跳过的日志另存，不计为通过。
+
+基线兼容测试覆盖六格式 × 1–4 token × bias 开/关，分别比较默认单 pass 与慢输入/慢信用三 pass。
+ACT 测试比较八字完整位模式，包含负零改变路径；自定义配置的连续输入/排空/切换由已有 ACT 证据和完整 Tile 刺激补充。
+向量模型测试覆盖独立/融合 Norm、ADD、beta、残差导出、全部四路 dtype 组合，局部元素数 1/7/8/9/31/32/33 和容量边界 5120。
+
+三个 Tile 的 1191 个数值场景，bank 读/写、共享加/乘、参数请求次数均与模型一致。
+其中 594 个 period=1 场景的逐请求边沿、事件入队、物理上行及租约边沿均精确匹配。
+重现工具为 [check_vector_schedule.py](../validation/cycle-model-v2/evidence/check_vector_schedule.py)，
+结果为 [Tile 0](../validation/cycle-model-v2/evidence/vector-schedule-tile0.json)、
+[Tile 1](../validation/cycle-model-v2/evidence/vector-schedule-tile1.json)、
+[Tile 63](../validation/cycle-model-v2/evidence/vector-schedule-tile63.json)。
+
+对照环境是 row_delay=2、coef_delay_mean/scale=39、main_ready_delay=0、release_delay=2；
+这些是现有 testbench 驱动边沿（统计后的 delay(37) 另含发送边沿），不是芯片 HUB 延迟。
+慢信用场景的测试台按全局 cycle%19 返回，和模型“收到后至少等待 period 拍”的策略不同；
+显式停信用 500 拍的三个场景亦单独排除于周期一致性断言，但请求次数仍核对。
+它们均在真实 RTL 数值回归中执行，不能通过统一偏移变成模型精度 PASS。
+
+### 端口延迟的当前证据
+
+以下均以请求接受为 E0，visible 是 post/NBA 后，consume 是 pre 采样。
+
+| 端口 | visible | 最早 consume | 最小相邻请求间隔 |
+|---|---:|---:|---:|
+| bank 写 | E0 | E1 | 2 |
+| bank 读 | E2 | E3 | 4 |
+| 共享乘法 | E4 | E5 | 6 |
+| 共享加法 | E7 | E8 | 9 |
+| 单个参数字 | E4 | E5 | 6 |
+
+ACT 24/64 级分别对应 E23/E63 可见，四 lane、II=1。本轮完整 Tile 采集分别观察到 36/180 个事务，均严格匹配。继承 STEP 的常量包括
+PE 接受→commit 可见 35 拍、同组重接受间隔 36、RRAM 请求→控制器采样返回 3、
+STEP staging/hbank 请求到下游消费为 2（pre→pre 实测）、YACC 行 22、standalone DRAIN beat 间隔 7。
+这些组件约定不构成完整 STEP 事务的校准；输入装载边沿和 standalone DRAIN 同 bank 仲裁的近似继续保留。
+
+向量 compute_done 采用最终结果 bank 写响应被控制器消费的边沿；同一写入的数据可见边沿单独在事件中报告。
+
+### 完整 STEP 和证据绑定
+
+STEP 的 24 个场景、9818 个输入 flit、877 个输出 phit、48 个 phase 全部通过 Rev4/Rev5 RTL shadow 对照。
+本轮逐事务探针另观察到：
+
+| STEP 采样边界 | 事务数 | 边沿差 |
+|---|---:|---:|
+| memory_issue(pre) → memory_return(pre) | 108600 | 固定 3 |
+| memory_issue(pre) → memory_consume(pre) | 108600 | 4..27，随排队/消费背压变化 |
+| pe_accept(pre) → pe_commit_visible(post) | 103680 | 固定 35 |
+| staging_request(pre) → staging_consume(pre) | 6080 | 固定 2 |
+| hbank_request(pre) → hbank_consume(pre) | 2736 | 固定 2 |
+| act_accept(pre) → act_consume(pre) | 864 | 固定 24；另一个探针测得 post E23 可见 |
+
+STEP SRAM 的这项结果只测请求和消费边沿，不等同于向量 bank wrapper 的 E2 可见/E3 消费边界。
+[STEP 诊断](../validation/cycle-model-v2/evidence/step-diagnostic.json) 保留每个 phase 的“首个 memory_issue → 最后 memory_consume”跨度。
+RTL 实测减自主性能模型得到的差值为 0、4、5、13、45、324 拍，未拟合统一偏移。
+**这不是同一输入序列下的模型误差测试**：模型没有重放 testbench 的原始 CMD/X/H/credit 边沿，差异包含驱动时序和继承的控制近似。
+整段 finish/DRAIN 不据此授予校准。可通过同目录 `inspect_step_trace.py` 重现诊断。
+
+总记录见 [qualification.json](../validation/cycle-model-v2/evidence/qualification.json)。
+原始完整采集及日志保存在 `results/cycle-timing-20261223-v1-capture`；
+当前分析结果位于 `results/cycle-timing-20261223-v2-analysis`。
+本轮采集使用初始周期账本 v1 的本地 Products 快照，之后 v2 修正 V_BEGIN=0 的分析归类并加强微测试间隔/覆盖检查。
+重分析已严格核对所有 RTL/baseline/探针字节与 CSV 哈希，再绑定当前 499 个输入源码；没有为了分析器改动重新执行模拟器。
+这两个 manifest 分别保留采集和分析来源，不能将重分析计作新的 VCS/Verilator 仿真。
+
+使用本机这批组件证据生成模型报告：
+
+```text
+python -B scripts/profile_cycles.py --environment rev4_compat --evidence results/cycle-timing-20261223-v2-analysis/manifest.json
+```
+
+接口会核对完整源码清单及哈希，并附加组件证据；整体 calibration 仍为 not_calibrated。
+示例预算扫描与未定项报告保存在 `results/cycle-profile-v2`，不是硬件外部延迟的测量值。
+
+### 获取尚未确定的周期
+
+服务器同步并提交本次源码后，从 Rev5 目录运行 `csh -f scripts/launch_vcs.csh timing`，
+通过 `csh -f scripts/launch_vcs.csh status` 查询。源码与 I/O 均放服务器本地 Products。
+回传该次日志目录的 CSV、配置/manifest、source-commit、编译/运行日志、退出码和 latency JSON；
+仅有 PASS 文本、空 trace、缺事件或超时均不足以通过。
+
+HUB/统计树/HDMA 等待用环境 JSON 的预算做扫描。实际实现后分别测量 STAT 最末 phit→COEF、
+MAIN_READY→首个残差及 DONE→RELEASE；跨时钟域到达时间统一换算为 Tile 采样边沿。
+不指定相关输入时，报告保留未定项及局部时间线，受影响的绝对完成时刻为 null。
+
+
 ## 固定 ROM 激活改造（2026-12-23）
 
 契约为 [ACT-FIXED-ROM-1](ACTIVATION.md)。本轮独立证据保存在

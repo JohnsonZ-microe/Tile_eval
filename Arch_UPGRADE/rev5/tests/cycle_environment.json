@@ -1,0 +1,9 @@
+{
+  "row_delay": 1,
+  "up_credit_period": 1,
+  "main_ready_delay": 0,
+  "coef_delay_mean": 40,
+  "coef_delay_scale": 40,
+  "release_delay": 1,
+  "credit_pauses": []
+}

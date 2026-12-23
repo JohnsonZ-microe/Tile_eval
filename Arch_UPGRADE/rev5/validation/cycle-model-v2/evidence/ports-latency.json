@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "scope": "observed component latency contracts only",
+  "whole_tile_calibrated": false,
+  "ports": {
+    "bank_write": {
+      "transactions": 6,
+      "visible": {
+        "min": 0,
+        "max": 0,
+        "histogram": {
+          "0": 6
+        }
+      },
+      "consume": {
+        "min": 1,
+        "max": 5,
+        "histogram": {
+          "1": 4,
+          "2": 1,
+          "5": 1
+        }
+      },
+      "held": {
+        "min": 0,
+        "max": 4,
+        "histogram": {
+          "0": 4,
+          "1": 1,
+          "4": 1
+        }
+      },
+      "observed_request_interval_min": 2
+    },
+    "bank_read": {
+      "transactions": 6,
+      "visible": {
+        "min": 2,
+        "max": 2,
+        "histogram": {
+          "2": 6
+        }
+      },
+      "consume": {
+        "min": 3,
+        "max": 6,
+        "histogram": {
+          "3": 5,
+          "6": 1
+        }
+      },
+      "held": {
+        "min": 0,
+        "max": 3,
+        "histogram": {
+          "0": 5,
+          "3": 1
+        }
+      },
+      "observed_request_interval_min": 4
+    },
+    "mul": {
+      "transactions": 6,
+      "visible": {
+        "min": 4,
+        "max": 4,
+        "histogram": {
+          "4": 6
+        }
+      },
+      "consume": {
+        "min": 5,
+        "max": 8,
+        "histogram": {
+          "5": 5,
+          "8": 1
+        }
+      },
+      "held": {
+        "min": 0,
+        "max": 3,
+        "histogram": {
+          "0": 5,
+          "3": 1
+        }
+      },
+      "observed_request_interval_min": 6
+    },
+    "add": {
+      "transactions": 12,
+      "visible": {
+        "min": 7,
+        "max": 7,
+        "histogram": {
+          "7": 12
+        }
+      },
+      "consume": {
+        "min": 8,
+        "max": 11,
+        "histogram": {
+          "8": 10,
+          "11": 2
+        }
+      },
+      "held": {
+        "min": 0,
+        "max": 3,
+        "histogram": {
+          "0": 10,
+          "3": 2
+        }
+      },
+      "observed_request_interval_min": 9
+    },
+    "param": {
+      "transactions": 6,
+      "visible": {
+        "min": 4,
+        "max": 4,
+        "histogram": {
+          "4": 6
+        }
+      },
+      "consume": {
+        "min": 5,
+        "max": 8,
+        "histogram": {
+          "5": 5,
+          "8": 1
+        }
+      },
+      "held": {
+        "min": 0,
+        "max": 3,
+        "histogram": {
+          "0": 5,
+          "3": 1
+        }
+      },
+      "observed_request_interval_min": 6
+    }
+  },
+  "cancelled_at_reset": 0,
+  "events": {
+    "reset": 1,
+    "lock_grant": 1,
+    "bank_req": 12,
+    "bank_rsp_visible": 12,
+    "bank_rsp_fire": 12,
+    "math_req": 18,
+    "math_rsp_visible": 18,
+    "math_rsp_fire": 18,
+    "param_req": 6,
+    "param_rsp_visible": 6,
+    "param_rsp_fire": 6,
+    "lock_release": 1,
+    "trace_end": 1
+  },
+  "vector_windows": [],
+  "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+  "trace_sha256": "2031b0670e06bddd25afc32e19bcdafe32d9bd3abea89d4da10d905c21e52606"
+}

@@ -49,6 +49,7 @@ rc = int(os.environ.get('TEST_RUN_RC', '0'))
 print('TEST_STUB runner exit={}'.format(rc), flush=True)
 sys.exit(rc)
 ''')
+        shutil.copyfile(str(self.root / 'scripts/run_vcs.py'), str(self.root / 'scripts/run_timing.py'))
         self.git('init', '-q')
         self.git('add', '.')
         self.git('-c', 'user.name=Rev5 launcher test', '-c',
@@ -107,6 +108,15 @@ sys.exit(rc)
         self.assertEqual(status.returncode, 0, status.stdout)
         self.assertIn('EXIT_CODE: 0', status.stdout)
         self.assertIn('FINISHED', status.stdout)
+
+    def test_timing_mode_passes_frozen_flag_and_records_mode(self):
+        result = self.launch('timing')
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertEqual(self.await_completion(), 0)
+        log = self.logdir()
+        self.assertEqual((log / 'run-mode.txt').read_text().strip(), 'timing')
+        manifest = json.loads((log / 'vcs-test-stub/manifest.json').read_text())
+        self.assertEqual(manifest['argv'], ['--frozen'])
 
     def test_missing_vcs_is_explicit_and_does_not_start(self):
         self.env['VCS'] = '/nonexistent/rev5-vcs-test'

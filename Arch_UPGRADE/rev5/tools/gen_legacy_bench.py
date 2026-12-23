@@ -2,6 +2,7 @@
 Only the DUT module name changes in the original bench; no baseline edit.
 """
 from pathlib import Path
+import argparse
 ROOT=Path(__file__).resolve().parents[1]
 SHADOW='''
     wire gold_up_valid,gold_sync0,gold_sync1,gold_error;
@@ -23,6 +24,9 @@ SHADOW='''
 def generate():
     s=(ROOT/'baseline/Tile_eval/rev4/tb/tb_tile_v4.sv').read_text()
     assert s.count('tile_ffn_v4 #')==1
-    return s.replace('tb_tile_v4','tb_step_v5').replace('tile_ffn_v4 #','tile_ffn_v5 #').replace('endmodule',SHADOW+'\nendmodule')
+    return s.replace('tb_tile_v4','tb_step_v5').replace('tile_ffn_v4 #','tile_ffn_v5 #').replace('endmodule',SHADOW+(ROOT/'tools/timing_probe.sv.inc').read_text()+'\nendmodule')
 if __name__=='__main__':
-    (ROOT/'tb/tb_step_v5.sv').write_text('// Generated from immutable Rev4 bench.\n'+generate())
+    ap=argparse.ArgumentParser();ap.add_argument('--check',action='store_true');a=ap.parse_args()
+    p=ROOT/'tb/tb_step_v5.sv';s='// Generated from immutable Rev4 bench.\n'+generate()
+    if a.check:assert p.read_text()==s,'stale STEP bench'
+    else:p.write_text(s)

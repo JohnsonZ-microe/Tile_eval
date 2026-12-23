@@ -1,0 +1,570 @@
+{
+  "status": "diagnostic_complete",
+  "whole_tile_calibrated": false,
+  "scope": "observed component spans and autonomous phase comparison; inputs are not raw-replayed into model",
+  "warning": "No global offset correction. Full finish is not compared because driver/raw-input and standalone DRAIN schedules differ.",
+  "component_spans": {
+    "memory_issue -> memory_return": {
+      "transactions": 108600,
+      "samples": [
+        "pre",
+        "pre"
+      ],
+      "histogram": {
+        "3": 108600
+      }
+    },
+    "memory_issue -> memory_consume": {
+      "transactions": 108600,
+      "samples": [
+        "pre",
+        "pre"
+      ],
+      "histogram": {
+        "4": 73072,
+        "5": 17128,
+        "9": 68,
+        "10": 204,
+        "11": 272,
+        "12": 1168,
+        "13": 1560,
+        "14": 1388,
+        "15": 2540,
+        "16": 2412,
+        "17": 1428,
+        "24": 856,
+        "25": 1848,
+        "26": 2116,
+        "27": 2540
+      }
+    },
+    "pe_accept -> pe_commit_visible": {
+      "transactions": 103680,
+      "samples": [
+        "pre",
+        "post"
+      ],
+      "histogram": {
+        "35": 103680
+      }
+    },
+    "staging_request -> staging_consume": {
+      "transactions": 6080,
+      "samples": [
+        "pre",
+        "pre"
+      ],
+      "histogram": {
+        "2": 6080
+      }
+    },
+    "hbank_request -> hbank_consume": {
+      "transactions": 2736,
+      "samples": [
+        "pre",
+        "pre"
+      ],
+      "histogram": {
+        "2": 2736
+      }
+    },
+    "act_accept -> act_consume": {
+      "transactions": 864,
+      "samples": [
+        "pre",
+        "pre"
+      ],
+      "histogram": {
+        "24": 864
+      }
+    }
+  },
+  "phase_comparisons": [
+    {
+      "fmt": 0,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 5,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5747,
+      "autonomous_model_issue_to_last_consume": 5742,
+      "delta_rtl_minus_model": 5
+    },
+    {
+      "fmt": 0,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 5,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2794,
+      "autonomous_model_issue_to_last_consume": 2749,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 0,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 6,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5740,
+      "autonomous_model_issue_to_last_consume": 5740,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 0,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 6,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2573,
+      "autonomous_model_issue_to_last_consume": 2573,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 0,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 7,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5759,
+      "autonomous_model_issue_to_last_consume": 5746,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 0,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 7,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3226,
+      "autonomous_model_issue_to_last_consume": 2902,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 0,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 8,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5740,
+      "autonomous_model_issue_to_last_consume": 5740,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 0,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 8,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2573,
+      "autonomous_model_issue_to_last_consume": 2573,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 1,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 9,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5759,
+      "autonomous_model_issue_to_last_consume": 5754,
+      "delta_rtl_minus_model": 5
+    },
+    {
+      "fmt": 1,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 9,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2807,
+      "autonomous_model_issue_to_last_consume": 2762,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 1,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 10,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5752,
+      "autonomous_model_issue_to_last_consume": 5752,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 1,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 10,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2586,
+      "autonomous_model_issue_to_last_consume": 2586,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 1,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 11,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5771,
+      "autonomous_model_issue_to_last_consume": 5758,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 1,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 11,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3239,
+      "autonomous_model_issue_to_last_consume": 2915,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 1,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 12,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5752,
+      "autonomous_model_issue_to_last_consume": 5752,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 1,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 12,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2586,
+      "autonomous_model_issue_to_last_consume": 2586,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 2,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 13,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5761,
+      "autonomous_model_issue_to_last_consume": 5757,
+      "delta_rtl_minus_model": 4
+    },
+    {
+      "fmt": 2,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 13,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2810,
+      "autonomous_model_issue_to_last_consume": 2765,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 2,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 14,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5754,
+      "autonomous_model_issue_to_last_consume": 5754,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 2,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 14,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2589,
+      "autonomous_model_issue_to_last_consume": 2589,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 2,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 15,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5773,
+      "autonomous_model_issue_to_last_consume": 5760,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 2,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 15,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3242,
+      "autonomous_model_issue_to_last_consume": 2918,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 2,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 16,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5754,
+      "autonomous_model_issue_to_last_consume": 5754,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 2,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 16,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2589,
+      "autonomous_model_issue_to_last_consume": 2589,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 3,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 17,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5760,
+      "autonomous_model_issue_to_last_consume": 5756,
+      "delta_rtl_minus_model": 4
+    },
+    {
+      "fmt": 3,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 17,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2809,
+      "autonomous_model_issue_to_last_consume": 2764,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 3,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 18,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5753,
+      "autonomous_model_issue_to_last_consume": 5753,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 3,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 18,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2588,
+      "autonomous_model_issue_to_last_consume": 2588,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 3,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 19,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5772,
+      "autonomous_model_issue_to_last_consume": 5759,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 3,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 19,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3241,
+      "autonomous_model_issue_to_last_consume": 2917,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 3,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 20,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5753,
+      "autonomous_model_issue_to_last_consume": 5753,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 3,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 20,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2588,
+      "autonomous_model_issue_to_last_consume": 2588,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 4,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 21,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5748,
+      "autonomous_model_issue_to_last_consume": 5744,
+      "delta_rtl_minus_model": 4
+    },
+    {
+      "fmt": 4,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 21,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2795,
+      "autonomous_model_issue_to_last_consume": 2750,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 4,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 22,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5741,
+      "autonomous_model_issue_to_last_consume": 5741,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 4,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 22,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2574,
+      "autonomous_model_issue_to_last_consume": 2574,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 4,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 23,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5760,
+      "autonomous_model_issue_to_last_consume": 5747,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 4,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 23,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3227,
+      "autonomous_model_issue_to_last_consume": 2903,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 4,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 24,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 5741,
+      "autonomous_model_issue_to_last_consume": 5741,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 4,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 24,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 2574,
+      "autonomous_model_issue_to_last_consume": 2574,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 5,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 25,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 7689,
+      "autonomous_model_issue_to_last_consume": 7685,
+      "delta_rtl_minus_model": 4
+    },
+    {
+      "fmt": 5,
+      "tokens": 1,
+      "bias": true,
+      "pass_id": 25,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 4063,
+      "autonomous_model_issue_to_last_consume": 4018,
+      "delta_rtl_minus_model": 45
+    },
+    {
+      "fmt": 5,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 26,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 7682,
+      "autonomous_model_issue_to_last_consume": 7682,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 5,
+      "tokens": 2,
+      "bias": false,
+      "pass_id": 26,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3842,
+      "autonomous_model_issue_to_last_consume": 3842,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 5,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 27,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 7701,
+      "autonomous_model_issue_to_last_consume": 7688,
+      "delta_rtl_minus_model": 13
+    },
+    {
+      "fmt": 5,
+      "tokens": 3,
+      "bias": true,
+      "pass_id": 27,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 4495,
+      "autonomous_model_issue_to_last_consume": 4171,
+      "delta_rtl_minus_model": 324
+    },
+    {
+      "fmt": 5,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 28,
+      "phase": "GU",
+      "rtl_issue_to_last_consume": 7682,
+      "autonomous_model_issue_to_last_consume": 7682,
+      "delta_rtl_minus_model": 0
+    },
+    {
+      "fmt": 5,
+      "tokens": 4,
+      "bias": false,
+      "pass_id": 28,
+      "phase": "D",
+      "rtl_issue_to_last_consume": 3842,
+      "autonomous_model_issue_to_last_consume": 3842,
+      "delta_rtl_minus_model": 0
+    }
+  ],
+  "sha256": {
+    "/mnt/c/Users/Administrator/Dropbox/LNS_DSE/Tile_eval/Arch_UPGRADE/rev5/validation/cycle-model-v2/evidence/inspect_step_trace.py": "81b3be93031bcb2bfb0cfe4a6fdcabe6cacf5ec1c489096d6c60f38adbfcbb7c",
+    "/home/zhyzhao/Products/rev5-cycle-20261223/final-full/step-calibration.csv": "e620e9e3db0664596f3f48f25879922dafc8e06bd32e92074519179278b60a4e",
+    "/home/zhyzhao/Products/rev5-cycle-20261223/final-full/step-vectors/checks.json": "b6e43b90efe4ec0fc45ac2c915804ae90ecaf09a5931bc7f9b681f7f42c882ac",
+    "/mnt/c/Users/Administrator/Dropbox/LNS_DSE/Tile_eval/Arch_UPGRADE/rev5/model/tile_cycles.py": "c43fb00115915a0d02b9909853324739a8d7903db4f5c18f337c5d36dfdf7d60"
+  }
+}

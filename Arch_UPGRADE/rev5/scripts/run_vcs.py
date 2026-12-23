@@ -38,7 +38,7 @@ def main():
         result['reason']='VCS executable unavailable';save();print(json.dumps(result));return 2
     result['dynamic_rtl']='running';save()
     try:
-        files=[p.relative_to(ROOT).as_posix() for p in source_files()]
+        files=[p.relative_to(ROOT).as_posix() for p in source_files()]+['tb/pe5_timing_monitor.sv']
         rom=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex'
         tanh=ROOT/'rtl/pe5_tanh_rom.hex'
         for suite,top,vecdir,marker in (

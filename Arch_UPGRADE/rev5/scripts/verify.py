@@ -12,6 +12,7 @@ def main():
         'generated_rtl':['tools/derive_sv.py','--check'],
         'activation_rom':['tools/gen_tanh_rom.py','--check'],
         'activation_bench':['tools/gen_activation_bench.py','--check'],
+        'step_bench':['tools/gen_legacy_bench.py','--check'],
         'frozen_inputs':['tools/frozen_inputs.py'],
         'activation_precision':['tools/evaluate_activation_precision.py','--out',str(results/'precision.json')],
         'generated_reference':['tools/derive_reference.py','--check'],

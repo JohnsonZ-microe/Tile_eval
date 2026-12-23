@@ -1,0 +1,17 @@
+{
+  "mode": "frozen_vectors",
+  "ledger": "validation/cycle-model-v1/inputs.json",
+  "ledger_sha256": "33d39d4a8f63af6fd67edf0a23d09482ba097b96e9127d41946682c70b3bcb6b",
+  "numeric_cases": 1191,
+  "fault_scenarios": 7,
+  "source_files_verified": 498,
+  "activation_cases": {
+    "division": 151374,
+    "tanh": 65536,
+    "activation_transactions": 5120,
+    "activation_lanes": 20480,
+    "configurations": 20
+  },
+  "model_and_static_checks": "existing local evidence; not rerun by this path",
+  "dynamic_rtl": "not_implied"
+}

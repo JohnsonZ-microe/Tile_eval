@@ -1,0 +1,168 @@
+{
+  "revision": "Rev5",
+  "architecture": "Arch_UPGRADE",
+  "timestamp": "2026-12-23T19:01:36.019131",
+  "checks": {
+    "generated_rtl": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/derive_sv.py",
+        "--check"
+      ]
+    },
+    "activation_rom": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/gen_tanh_rom.py",
+        "--check"
+      ]
+    },
+    "activation_bench": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/gen_activation_bench.py",
+        "--check"
+      ]
+    },
+    "step_bench": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/gen_legacy_bench.py",
+        "--check"
+      ]
+    },
+    "frozen_inputs": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/frozen_inputs.py"
+      ]
+    },
+    "activation_precision": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/evaluate_activation_precision.py",
+        "--out",
+        "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\results\\activation-20261223-190136\\precision.json"
+      ]
+    },
+    "generated_reference": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/derive_reference.py",
+        "--check"
+      ]
+    },
+    "python_models": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    },
+    "static_rtl_and_benches": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/check_rtl.py"
+      ]
+    },
+    "arithmetic_structure": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/check_structure.py"
+      ]
+    },
+    "vector_generation": {
+      "status": "passed",
+      "command": [
+        "C:\\ProgramData\\miniconda3\\python.exe",
+        "tools/gen_vectors.py",
+        "--outdir",
+        "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\results\\activation-20261223-190136\\vectors"
+      ]
+    }
+  },
+  "dynamic_rtl": "not_run",
+  "VCS": "unavailable locally",
+  "chip_rtl": "not_in_scope",
+  "synthesis_timing_area": "not_run",
+  "throughput": "not_reported",
+  "preserved_dependencies": 424,
+  "preserved_prototype_files": 42,
+  "source_hashes": {
+    "rtl/pe5_act.sv": "abe4593aecd388f66b0766dad2c77164330d77a4e971ec0783954d53b639c073",
+    "rtl/pe5_bus.sv": "f2dddf46c826438482ee46936bca91afc2f2120978d6e4d977a1db5e7c334919",
+    "rtl/pe5_fdiv.sv": "1a5d078a4e8f09c42263d2d04410c608945b0005f35f4b9a855b7a1a815d9bbc",
+    "rtl/pe5_norm.sv": "24331d73cfc8c9933d48abed2d13461784d74d5378789aa14ebf92a951d3a47d",
+    "rtl/pe5_param_reader.sv": "95a21ec335adf632e600b25c4e8f26f4936d920a8ff3c8c49e578182ce20955c",
+    "rtl/pe5_pkg.sv": "f9a8a37393830f27b9afad577b2fc89ec8cc48a44bade939392bfa0e66980325",
+    "rtl/pe5_sched.sv": "7d5b7ed1381b911bfe6e8d0425a11bbca721439367f88f2e358926c6b3e8f152",
+    "rtl/pe5_tanh_rom.hex": "f6e21a3505d5d6f553f226bd15794865c22a31ea052a88cb42db6a1362eb2a55",
+    "rtl/pe5_tanh_rom.sv": "f2906c736108d41712e0345f0143a2fff196193dada41a73037ecec13c52fbf5",
+    "rtl/pe5_vec_bank_port.sv": "d22db26afdd3070f706f03df6ecb1573d61eb196c7afc96c251480e77cc8eff6",
+    "rtl/pe5_vec_codec.sv": "b0b66a65fb959deb2ce127bab43f486b488e28be2672fe63989d1379c3a9343d",
+    "rtl/pe5_vec_link.sv": "cd3f1b2c1cf151823f7490c4efde141e60e48c538e0491354bef1b3b7e1353e5",
+    "rtl/pe5_yacc.sv": "cea8ff4b2782ece98dbbdd58e0fb778fed7767530e7316727effbc4952997a80",
+    "rtl/tile_ffn_v5.sv": "7416d7ee76142367a9f3c0b580fdb153b82d468ebded27e32edee058b91367f2",
+    "model/activation.py": "690a2b00a0d99301224596641893a06fb8a202515ec67478285ffd0b0f4289d8",
+    "model/hdma.py": "cff6cbbd49cb2269f826379ec7cf4f7ebab53de909f90ecb4305ad91a9bdafe3",
+    "model/hub.py": "7a95268c43a4f0dc4c67b284607b710a5b69a75627bd83f7b8c3df3132fe3a17",
+    "model/integration.py": "2dc27d6bdfbe649bba926f58475b796ff9628ce48bd63c823480e2599547a6b6",
+    "model/protocol.py": "1dbddb7a18cbe7f5c67dd2d71151462c0c25f14692b867bdf4ac1d551597c2cb",
+    "model/reference.py": "a0c13c03e11695354062e159cd684b4a43049ba28760c8aa5417ee0e1cba359b",
+    "model/tile_cycles.py": "c43fb00115915a0d02b9909853324739a8d7903db4f5c18f337c5d36dfdf7d60",
+    "tools/activation_control.sv.inc": "16d31815107d54b1a1023e7857797fc33309beb77e3124697ca38274bf8f6c70",
+    "tools/analyze_timing.py": "0e8023ecf9bbe320bb29f380027d98919545006f1a0272af49778bff7cc5f3ae",
+    "tools/bootstrap.py": "56ef4acdc99c9388c06847750e17a019f1d3b8c8c1b07db595f155c0ee70fcf0",
+    "tools/check_rtl.py": "af510cc3dbded5b2668e1bea352b34a972da8bddb271a59700f4542bb25a65ec",
+    "tools/check_structure.py": "5ddb7c477fb619d2ecdeb112249799888d4a66da83e21fd6eb9a21ca9a1840ed",
+    "tools/derive_reference.py": "2a36bc3012e5f41e5831b044963f91f5bdbfcb228cad1b7ed71348ff1eb3d34b",
+    "tools/derive_sv.py": "485850debd73b20aa3db74fc601167750dfdff76f284088ed080884b3b628d64",
+    "tools/evaluate_activation_precision.py": "b1e90d9372baeb91fd97d0b188df2735e1fd20b61ed850bdc583f647d7670faf",
+    "tools/freeze_activation_inputs.py": "4a1dcddd9e31b229657ae4acc05e7e145eb981ead355645081ea340f9e6a83fc",
+    "tools/frozen_inputs.py": "ed988c4fc14f8013568c5f161e328285452058010dacd00a7dc4ce0f7a8656cc",
+    "tools/gen_activation_bench.py": "8f303d32f5b13efc2494d3883bb2e633c5bdbf036d07dc0c746491e2abdaf506",
+    "tools/gen_activation_tile.py": "e8d83f9f2e725d3118db9d0a44df9ec1602b389e9458b4c5bd18e809c7aa5d75",
+    "tools/gen_activation_vectors.py": "247aff0d4de434d6d63e95d5cfbca32d87452b5fb39d2e02d51f10a11f9d7000",
+    "tools/gen_legacy_bench.py": "56d15f40a569c3f8bc90e2706a013a49aa4513a2bd5291e524851dd1942d6891",
+    "tools/gen_tanh_rom.py": "289cf7041b6b159b0e9fe2f92e26061ad17a6ac410036b8a2932cc6f6b4ae70a",
+    "tools/gen_vectors.py": "a4ed5edc9191259caa1140c7d54b7dacf49ca6a8e66aaf9af0d386f8ea9393e6",
+    "tools/timing_probe.sv.inc": "994557dce6dcdeaf141683e14962b802e7d59c12a101074644fab0cc5f68c6f1",
+    "tools/top_vector.sv.inc": "c629cfae4f741a819b78c45738114d136e1ca76c82d5bf51fac89c8d87335f2a",
+    "tests/cycle_environment.json": "ace1cb951e69caeac0290c78a6c05c2aecfb781cb3d513b9cd07e14de4cc289f",
+    "tests/test_activation.py": "c7f7d9a2fac1cacb944ea074efe484daab4f516abd5393ac43e9571ec171de6a",
+    "tests/test_csh_launcher.py": "09f8a2c77747925e0dac1b498db43e23e2431cfa3644b2468f4481eadeab8f52",
+    "tests/test_cycle_cli.py": "01bf5b46c30f0ac1697b40cdd5307645c7602c01b107711610979054acf49630",
+    "tests/test_frozen_inputs.py": "02c29c10f09c45206e4d4a7ad94f1c0d3d868cb6b5d0b73bd9398e2b2adfc8c7",
+    "tests/test_rev5.py": "14354e945268de0383955e9033b153e9f5f43e23d6fa9276efd165d5bee8a35c",
+    "tests/test_tile_cycles.py": "0e550e57e421a8d927446f2519d659cd3d3a68eea77aec07ba24f3edca910364",
+    "tests/test_timing_analysis.py": "e46c86d461eea97e133a80795c828d20fda1498bf00342ecf9787b725742e514",
+    "tb/pe5_timing_monitor.sv": "e351c5d077b6fc94e0ee4ec09c589367094f78b00493ad4ba92819355aef6074",
+    "tb/tb_activation_tile_v5.sv": "2c01f821eb06fcee9695667e6c01909b66dd389dc679ba253b4fd51a06f920d6",
+    "tb/tb_activation_v5.sv": "26988545151307dbc5ea0ad4cf25235cf1a0d30894afdc9296bd6f2d7da2370e",
+    "tb/tb_step_v5.sv": "4ed8450887d3a1a68b6744db046a62760612b95fd5ddd6534fb066d28ca6a0a9",
+    "tb/tb_timing_ports_v5.sv": "041476bedc69370e2644d5b5a158962789b84329174704de63fda6f825902be3",
+    "tb/tb_vec_v5.sv": "afc5ed87c0cfe1900a4d660ce97effce25f8888d78ce847f357159a36539eb61",
+    "scripts/launch_vcs.csh": "ec5829b9fa68deabd915b94650cc282c5a4ba1372a06ffccb0f19db1f15242e5",
+    "scripts/profile_cycles.py": "b64f360a1b14574d645d34c9539ba1f8c5664f71c7c01c0ccdfb765d7ef35e76",
+    "scripts/run_timing.py": "b239058500a8c5693ac7762f1582e4153c19466953c623803334c432e1ad3b80",
+    "scripts/run_vcs.py": "ccbdabdde064465d91f13455119c1668fbb884b90b2fcd6fd86293fed12bd673",
+    "scripts/run_verilator.py": "3fe0844d0018670fb895fb9bc82adbd1c97c2d10df62a3d9770a9777ea001064",
+    "scripts/vcs_worker.csh": "d3a5fc00ab59ffbc1623959419111e72289e7aa9d86d7ea0e765c67e2cc71135",
+    "scripts/verify.py": "2268051740755680472085acf6f84ce9cd062d778e90f44f4586d1401e187020"
+  },
+  "qualification": "model_and_static_only; dynamic RTL acceptance pending"
+}

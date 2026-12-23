@@ -1,0 +1,201 @@
+{
+  "seed": 817,
+  "scope": "sampled ROM-input quantization; GU/output BF16 identical in both references",
+  "domain": {
+    "gate": [
+      -32,
+      32
+    ],
+    "up": [
+      -40,
+      40
+    ],
+    "weight": [
+      -2,
+      2
+    ],
+    "bias": 0
+  },
+  "configurations": [
+    {
+      "configuration": "clamp10",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "swiglu",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "oai",
+      "samples": 2048,
+      "bf16_output_mismatches": 945,
+      "max_abs_error": 0.0625,
+      "max_relative_error_nonzero_reference": 0.136986301369863,
+      "max_bf16_encoding_distance": 30,
+      "rms_abs_error": 0.002021140633650738
+    },
+    {
+      "configuration": "situ",
+      "samples": 2048,
+      "bf16_output_mismatches": 346,
+      "max_abs_error": 1.0,
+      "max_relative_error_nonzero_reference": 0.0078125,
+      "max_bf16_encoding_distance": 1,
+      "rms_abs_error": 0.10136751967395471
+    },
+    {
+      "configuration": "custom0",
+      "samples": 2048,
+      "bf16_output_mismatches": 1218,
+      "max_abs_error": 0.125,
+      "max_relative_error_nonzero_reference": 0.15950920245398773,
+      "max_bf16_encoding_distance": 26,
+      "rms_abs_error": 0.01876990457326892
+    },
+    {
+      "configuration": "custom1",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom2",
+      "samples": 2048,
+      "bf16_output_mismatches": 312,
+      "max_abs_error": 0.03125,
+      "max_relative_error_nonzero_reference": 0.007692307692307693,
+      "max_bf16_encoding_distance": 1,
+      "rms_abs_error": 0.0027980272994035846
+    },
+    {
+      "configuration": "custom3",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom4",
+      "samples": 2048,
+      "bf16_output_mismatches": 1180,
+      "max_abs_error": 0.125,
+      "max_relative_error_nonzero_reference": 0.06565656565656566,
+      "max_bf16_encoding_distance": 13,
+      "rms_abs_error": 0.02070973274037305
+    },
+    {
+      "configuration": "custom5",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom6",
+      "samples": 2048,
+      "bf16_output_mismatches": 348,
+      "max_abs_error": 0.015625,
+      "max_relative_error_nonzero_reference": 0.007751937984496124,
+      "max_bf16_encoding_distance": 1,
+      "rms_abs_error": 0.0016838174039772243
+    },
+    {
+      "configuration": "custom7",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom8",
+      "samples": 2048,
+      "bf16_output_mismatches": 1255,
+      "max_abs_error": 0.125,
+      "max_relative_error_nonzero_reference": 0.028368794326241134,
+      "max_bf16_encoding_distance": 6,
+      "rms_abs_error": 0.017469687750532228
+    },
+    {
+      "configuration": "custom9",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom10",
+      "samples": 2048,
+      "bf16_output_mismatches": 328,
+      "max_abs_error": 0.015625,
+      "max_relative_error_nonzero_reference": 0.007751937984496124,
+      "max_bf16_encoding_distance": 1,
+      "rms_abs_error": 0.0012642643847649764
+    },
+    {
+      "configuration": "custom11",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom12",
+      "samples": 2048,
+      "bf16_output_mismatches": 1188,
+      "max_abs_error": 0.125,
+      "max_relative_error_nonzero_reference": 0.8095238095238095,
+      "max_bf16_encoding_distance": 112,
+      "rms_abs_error": 0.020392944314128553
+    },
+    {
+      "configuration": "custom13",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    },
+    {
+      "configuration": "custom14",
+      "samples": 2048,
+      "bf16_output_mismatches": 313,
+      "max_abs_error": 0.0078125,
+      "max_relative_error_nonzero_reference": 0.007751937984496124,
+      "max_bf16_encoding_distance": 1,
+      "rms_abs_error": 0.00066074714558108
+    },
+    {
+      "configuration": "custom15",
+      "samples": 2048,
+      "bf16_output_mismatches": 0,
+      "max_abs_error": 0,
+      "max_relative_error_nonzero_reference": 0,
+      "max_bf16_encoding_distance": 0,
+      "rms_abs_error": 0.0
+    }
+  ]
+}

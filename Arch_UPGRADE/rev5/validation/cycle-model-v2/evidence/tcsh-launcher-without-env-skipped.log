@@ -1,0 +1,14 @@
+test_failed_frozen_check_has_completion_and_no_worker (test_csh_launcher.CshLauncherTests.test_failed_frozen_check_has_completion_and_no_worker) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_incomplete_run_is_not_reported_as_success (test_csh_launcher.CshLauncherTests.test_incomplete_run_is_not_reported_as_success) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_lock_rejects_duplicate_before_snapshot (test_csh_launcher.CshLauncherTests.test_lock_rejects_duplicate_before_snapshot) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_missing_vcs_is_explicit_and_does_not_start (test_csh_launcher.CshLauncherTests.test_missing_vcs_is_explicit_and_does_not_start) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_runner_failure_preserves_exit_code_and_logs (test_csh_launcher.CshLauncherTests.test_runner_failure_preserves_exit_code_and_logs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_running_status_and_live_lock (test_csh_launcher.CshLauncherTests.test_running_status_and_live_lock) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_status_without_history_or_vcs (test_csh_launcher.CshLauncherTests.test_status_without_history_or_vcs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_success_snapshot_and_collected_logs_with_spaces (test_csh_launcher.CshLauncherTests.test_success_snapshot_and_collected_logs_with_spaces) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_timing_mode_passes_frozen_flag_and_records_mode (test_csh_launcher.CshLauncherTests.test_timing_mode_passes_frozen_flag_and_records_mode) ... skipped 'requires Linux and REV5_TEST_CSH'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK (skipped=9)

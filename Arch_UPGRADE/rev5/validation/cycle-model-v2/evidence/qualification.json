@@ -1,0 +1,1260 @@
+{
+  "status": "completed",
+  "model_contract": "REV5-CYCLE-PERFORMANCE-1",
+  "input_ledger": "validation/cycle-model-v2/inputs.json",
+  "input_ledger_sha256": "008b13a147d2ce4f1bf89a741a5baf5933b17cc460fbee001c5f535e5fc3114c",
+  "model_and_static": {
+    "checks_passed": 11,
+    "unittest_methods": 58,
+    "windows_passed": 49,
+    "windows_skipped": 9,
+    "linux_tcsh_passed": 9,
+    "pyslang_version": "12.2.0",
+    "files": 40,
+    "errors": 0,
+    "other_diagnostics": 536,
+    "evidence": "model-static/verification.json",
+    "sha256": "59575c6033752b51c0fddf36855c0fe85afe4ffca4a2cf5e4cc6af76947fa01c"
+  },
+  "verilator": {
+    "version": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1)",
+    "status": "passed",
+    "suites": [
+      "ports",
+      "vec0",
+      "vec1",
+      "vec63",
+      "activation-tile",
+      "step"
+    ],
+    "captured_ledger": "validation/cycle-model-v1/inputs.json",
+    "capture_manifest": "results/cycle-timing-20261223-v1-capture/manifest.json",
+    "capture_manifest_sha256": "29ab770dab35c8cca88f0a121dbc765159519c87ebb92233cb2b66d2819f6c94",
+    "analysis_manifest": "results/cycle-timing-20261223-v2-analysis/manifest.json",
+    "analysis_manifest_sha256": "3faf4158bafffd0252064a0c0bf6e9213b2340635ef58c0c604fecc342208b15",
+    "analysis_only": true,
+    "reanalysis_scope": "hardware/probe inventory and bytes unchanged; original CSV hashes verified; simulator not rerun for analysis changes",
+    "checks": {
+      "ports": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "bank_write": {
+            "transactions": 6,
+            "visible": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 6
+              }
+            },
+            "consume": {
+              "min": 1,
+              "max": 5,
+              "histogram": {
+                "1": 4,
+                "2": 1,
+                "5": 1
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 4,
+              "histogram": {
+                "0": 4,
+                "1": 1,
+                "4": 1
+              }
+            },
+            "observed_request_interval_min": 2
+          },
+          "bank_read": {
+            "transactions": 6,
+            "visible": {
+              "min": 2,
+              "max": 2,
+              "histogram": {
+                "2": 6
+              }
+            },
+            "consume": {
+              "min": 3,
+              "max": 6,
+              "histogram": {
+                "3": 5,
+                "6": 1
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 3,
+              "histogram": {
+                "0": 5,
+                "3": 1
+              }
+            },
+            "observed_request_interval_min": 4
+          },
+          "mul": {
+            "transactions": 6,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 6
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 8,
+              "histogram": {
+                "5": 5,
+                "8": 1
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 3,
+              "histogram": {
+                "0": 5,
+                "3": 1
+              }
+            },
+            "observed_request_interval_min": 6
+          },
+          "add": {
+            "transactions": 12,
+            "visible": {
+              "min": 7,
+              "max": 7,
+              "histogram": {
+                "7": 12
+              }
+            },
+            "consume": {
+              "min": 8,
+              "max": 11,
+              "histogram": {
+                "8": 10,
+                "11": 2
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 3,
+              "histogram": {
+                "0": 10,
+                "3": 2
+              }
+            },
+            "observed_request_interval_min": 9
+          },
+          "param": {
+            "transactions": 6,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 6
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 8,
+              "histogram": {
+                "5": 5,
+                "8": 1
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 3,
+              "histogram": {
+                "0": 5,
+                "3": 1
+              }
+            },
+            "observed_request_interval_min": 6
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 1,
+          "lock_grant": 1,
+          "bank_req": 12,
+          "bank_rsp_visible": 12,
+          "bank_rsp_fire": 12,
+          "math_req": 18,
+          "math_rsp_visible": 18,
+          "math_rsp_fire": 18,
+          "param_req": 6,
+          "param_rsp_visible": 6,
+          "param_rsp_fire": 6,
+          "lock_release": 1,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "2031b0670e06bddd25afc32e19bcdafe32d9bd3abea89d4da10d905c21e52606"
+      },
+      "vec0": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "bank_write": {
+            "transactions": 5013,
+            "visible": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 5013
+              }
+            },
+            "consume": {
+              "min": 1,
+              "max": 1,
+              "histogram": {
+                "1": 5013
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 5013
+              }
+            },
+            "observed_request_interval_min": 8
+          },
+          "bank_read": {
+            "transactions": 8160,
+            "visible": {
+              "min": 2,
+              "max": 2,
+              "histogram": {
+                "2": 8160
+              }
+            },
+            "consume": {
+              "min": 3,
+              "max": 3,
+              "histogram": {
+                "3": 8160
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 8160
+              }
+            },
+            "observed_request_interval_min": 5
+          },
+          "add": {
+            "transactions": 11489,
+            "visible": {
+              "min": 7,
+              "max": 7,
+              "histogram": {
+                "7": 11489
+              }
+            },
+            "consume": {
+              "min": 8,
+              "max": 8,
+              "histogram": {
+                "8": 11489
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 11489
+              }
+            },
+            "observed_request_interval_min": 9
+          },
+          "mul": {
+            "transactions": 3866,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 3866
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 3866
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 3866
+              }
+            },
+            "observed_request_interval_min": 6
+          },
+          "param": {
+            "transactions": 708,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 708
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 708
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 708
+              }
+            },
+            "observed_request_interval_min": 6
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 405,
+          "down": 4939,
+          "lock_grant": 404,
+          "event_fire": 8064,
+          "up_observed": 13173,
+          "credit": 12123,
+          "bank_req": 13173,
+          "bank_rsp_visible": 13173,
+          "bank_rsp_fire": 13173,
+          "math_req": 15355,
+          "math_rsp_visible": 15355,
+          "math_rsp_fire": 15355,
+          "param_req": 708,
+          "param_rsp_visible": 708,
+          "param_rsp_fire": 708,
+          "lock_release": 403,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "453d5a441e65637650b3fa665f7445713a12081aabcf426e016427e6f86b924d"
+      },
+      "vec1": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "bank_write": {
+            "transactions": 4874,
+            "visible": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 4874
+              }
+            },
+            "consume": {
+              "min": 1,
+              "max": 1,
+              "histogram": {
+                "1": 4874
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 4874
+              }
+            },
+            "observed_request_interval_min": 8
+          },
+          "bank_read": {
+            "transactions": 7936,
+            "visible": {
+              "min": 2,
+              "max": 2,
+              "histogram": {
+                "2": 7936
+              }
+            },
+            "consume": {
+              "min": 3,
+              "max": 3,
+              "histogram": {
+                "3": 7936
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 7936
+              }
+            },
+            "observed_request_interval_min": 5
+          },
+          "add": {
+            "transactions": 11167,
+            "visible": {
+              "min": 7,
+              "max": 7,
+              "histogram": {
+                "7": 11167
+              }
+            },
+            "consume": {
+              "min": 8,
+              "max": 8,
+              "histogram": {
+                "8": 11167
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 11167
+              }
+            },
+            "observed_request_interval_min": 9
+          },
+          "mul": {
+            "transactions": 3756,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 3756
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 3756
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 3756
+              }
+            },
+            "observed_request_interval_min": 6
+          },
+          "param": {
+            "transactions": 654,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 654
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 654
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 654
+              }
+            },
+            "observed_request_interval_min": 6
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 397,
+          "down": 4818,
+          "lock_grant": 397,
+          "event_fire": 7907,
+          "up_observed": 12887,
+          "credit": 11917,
+          "lock_release": 397,
+          "bank_req": 12810,
+          "bank_rsp_visible": 12810,
+          "bank_rsp_fire": 12810,
+          "math_req": 14923,
+          "math_rsp_visible": 14923,
+          "math_rsp_fire": 14923,
+          "param_req": 654,
+          "param_rsp_visible": 654,
+          "param_rsp_fire": 654,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "64f9eb82ab67b0cc1538d4e553f13a84926c1cb5d13cb0e48d5a007b9590f284"
+      },
+      "vec63": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "bank_write": {
+            "transactions": 4608,
+            "visible": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 4608
+              }
+            },
+            "consume": {
+              "min": 1,
+              "max": 1,
+              "histogram": {
+                "1": 4608
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 4608
+              }
+            },
+            "observed_request_interval_min": 8
+          },
+          "bank_read": {
+            "transactions": 7504,
+            "visible": {
+              "min": 2,
+              "max": 2,
+              "histogram": {
+                "2": 7504
+              }
+            },
+            "consume": {
+              "min": 3,
+              "max": 3,
+              "histogram": {
+                "3": 7504
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 7504
+              }
+            },
+            "observed_request_interval_min": 5
+          },
+          "add": {
+            "transactions": 10560,
+            "visible": {
+              "min": 7,
+              "max": 7,
+              "histogram": {
+                "7": 10560
+              }
+            },
+            "consume": {
+              "min": 8,
+              "max": 8,
+              "histogram": {
+                "8": 10560
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 10560
+              }
+            },
+            "observed_request_interval_min": 9
+          },
+          "mul": {
+            "transactions": 3552,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 3552
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 3552
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 3552
+              }
+            },
+            "observed_request_interval_min": 6
+          },
+          "param": {
+            "transactions": 552,
+            "visible": {
+              "min": 4,
+              "max": 4,
+              "histogram": {
+                "4": 552
+              }
+            },
+            "consume": {
+              "min": 5,
+              "max": 5,
+              "histogram": {
+                "5": 552
+              }
+            },
+            "held": {
+              "min": 0,
+              "max": 0,
+              "histogram": {
+                "0": 552
+              }
+            },
+            "observed_request_interval_min": 6
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 397,
+          "down": 4620,
+          "lock_grant": 397,
+          "event_fire": 7641,
+          "up_observed": 12371,
+          "credit": 11552,
+          "lock_release": 397,
+          "bank_req": 12112,
+          "bank_rsp_visible": 12112,
+          "bank_rsp_fire": 12112,
+          "math_req": 14112,
+          "math_rsp_visible": 14112,
+          "math_rsp_fire": 14112,
+          "param_req": 552,
+          "param_rsp_visible": 552,
+          "param_rsp_fire": 552,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "2df4ecbbf2dbe6ec32ed356bc80c1014779185f679643363753f12816e8440f0"
+      },
+      "activation-tile": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "act64": {
+            "transactions": 180,
+            "visible": {
+              "min": 63,
+              "max": 63,
+              "histogram": {
+                "63": 180
+              }
+            },
+            "observed_request_interval_min": 1
+          },
+          "act24": {
+            "transactions": 36,
+            "visible": {
+              "min": 23,
+              "max": 23,
+              "histogram": {
+                "23": 36
+              }
+            },
+            "observed_request_interval_min": 1
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 11,
+          "legacy_down": 4029,
+          "act_req": 216,
+          "act_rsp_visible": 216,
+          "up_observed": 357,
+          "credit": 348,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "7194644c0cb7773133e2eeb43e0bd0828657f435e1fb03b193263a135b433ac8"
+      },
+      "step": {
+        "status": "passed",
+        "scope": "observed component latency contracts only",
+        "whole_tile_calibrated": false,
+        "ports": {
+          "act24": {
+            "transactions": 864,
+            "visible": {
+              "min": 23,
+              "max": 23,
+              "histogram": {
+                "23": 864
+              }
+            },
+            "observed_request_interval_min": 1
+          }
+        },
+        "cancelled_at_reset": 0,
+        "events": {
+          "reset": 1,
+          "legacy_down": 9818,
+          "up_observed": 877,
+          "credit": 877,
+          "act_req": 864,
+          "act_rsp_visible": 864,
+          "trace_end": 1
+        },
+        "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+        "trace_sha256": "424ab6a8bcc4906508725494d32a20124d29d33248967ca514cd2e0c90e12913"
+      }
+    }
+  },
+  "vector_model_comparison": {
+    "numeric_case_counts_matched": 1191,
+    "fast_credit_schedules_matched": 594,
+    "remaining_schedules": "597 excluded from edge parity: period19 modulo credit policy and explicit 500-cycle pause; request counts still checked"
+  },
+  "step_model_comparison": {
+    "status": "diagnostic_only",
+    "phases": 48,
+    "delta_rtl_minus_autonomous_model": [
+      0,
+      4,
+      5,
+      13,
+      45,
+      324
+    ],
+    "boundary": "first memory issue to final consume within each phase",
+    "same_stimulus_replay": false,
+    "offset_fit": false
+  },
+  "source_hashes": {
+    "baseline/Tile_eval/model/generate_vectors.py": "7b2db79e29c1fa23473440ecb148de2f7ba891ea81663351f5260a22a2853944",
+    "baseline/Tile_eval/model/reference.py": "f1785c3e92cae81e4c6b5005d61514897f90f68dce61c685b9ca86c4da7c7efc",
+    "baseline/Tile_eval/model/test_reference.py": "d8ce77141ff57eae26bb11b0a6cda02d170fc9b2ef30211ae6f2969fa4268d49",
+    "baseline/Tile_eval/model/test_run_script.py": "b1b74da4a683e1cf71b37ed2847f408b2f17f624528619a86e07a6aa91297273",
+    "baseline/Tile_eval/model/test_vectors.py": "9347c82dae4dd9007e2616d0a308a38af51644b057411e29c9c86b3610e56642",
+    "baseline/Tile_eval/rev3/rtl/pe3_cpa.sv": "6dba2f29f2366f440b7709cece33c0d3c9ff89365cc08f102cef5986dd5c0cd4",
+    "baseline/Tile_eval/rev3/rtl/pe3_dot32.sv": "4730857a1e7b4fdaa28a715c23b8bfdf9a9d8be1e127e86e3d1e390bb30bcc5c",
+    "baseline/Tile_eval/rev3/rtl/pe3_float.sv": "000bc129562c723826ba8f3760795cd0d89b16d87cb4c2b1dedaaef4730ae9ac",
+    "baseline/Tile_eval/rev3/rtl/pe3_pkg.sv": "26c21e0a0d6b5ea1b1213de9eda937d80dc3e92628a6bb59ebbf33341ba245c9",
+    "baseline/Tile_eval/rev3/rtl/pe3_probes.sv": "c12b28b0ebb18d825aef22f6dc9a417914b4a58f275bd54f77c138c0d0a0a831",
+    "baseline/Tile_eval/rev3/rtl/pe3_round.sv": "badcbc3ed04f995aaf35fcce8994d40b52aeb2a12f2c7173a0f12d7b459726ad",
+    "baseline/Tile_eval/rev3/rtl/tile_pe_v3.sv": "6122752665ef426512914f76e53c47d94d307acc55beead8ea9168e42d90d5d2",
+    "baseline/Tile_eval/rev4/docs/CALIBRATION_COMPARE.md": "6a4ccac00dc18e911b5b566c448c64349bbff8a945148ccaee3111b6ff54ffdb",
+    "baseline/Tile_eval/rev4/docs/CYCLE_MODEL.md": "850cf560e11c4536ad492f47ae1808f1d0578afbcbcbeb42a7cbc346d3b0be87",
+    "baseline/Tile_eval/rev4/docs/PROTOCOL_VCD_20261109.md": "8a4b6f16cdd0eed1464643696383b77ae42b099ef5f3a44ecff5fc0b94d9cb71",
+    "baseline/Tile_eval/rev4/docs/SPEC.md": "9c084867987c6c90be8c9d85095b57e1c5191058b93e791da0fff1c03967dd7e",
+    "baseline/Tile_eval/rev4/docs/TIMEOUT_DIAGNOSTICS.md": "4f1be4cfa041dfe34bbecff538cd7b142a241f3a1b26ae8a36ed3d0226f95214",
+    "baseline/Tile_eval/rev4/docs/VALIDATION.md": "288a0090a606f76edb6c0f6bfa23db57af729ba5677b907c782cc85cb4091879",
+    "baseline/Tile_eval/rev4/docs/WIDTHS.md": "2891ef091fead88389a6ba22fa6aba5330685f6267a1632644aa1ca21e35fcc2",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/REPORT.md": "b0afb8cc4a2856023730c950cd9d706590e683f9120a59eafa006a2bc2181a91",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/audit-data.json": "58eb999df4a34c0c725e8221e237ef1ed4ace3268d2bced4693f98c56c8dc4da",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/checks.json": "528fe1fe81fd5a999149a1d5220a709e3976bb9d181b907abcd4296dd27624f5",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/source_hashes.json": "75c4878055ed3fdccc48da298e00309a5d5c61447b22a63bf86c9abfbbfdb0f0",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/verify.py": "2cf0c2bf7646e267078bf870ac8da497fa5362b9e623ebc9717b47e25b492f94",
+    "baseline/Tile_eval/rev4/docs/audit/20261031T104748Z/web-checks.json": "42a8a564ca76b84ccea5d4900a1d55735de5bdc8bcd08745e638d1ee3033dffe",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/REPORT.md": "4fa215db8b8595cbcd1d408b5515006ce441f3e6ee3c5b019d4444bed0039dc4",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/drain-after.json": "3f78504569aa4451e422dd2e5c204b9aa8b7981845a6ae237d8de8bd73178812",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/drain-before.json": "4ba42c63d73db799b07f5440dd354aabe5353af910a9c3643f90ee59fb7eeb78",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-integration/sources.json": "ff20386f29dc75643cfc47b76c92958194da956eb4041ed324bf3e0e398ac7ad",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-interruption/REPORT.md": "7ed878d15bc56242237097195194876ac4da7a244332c756d50d18fbfe3c6117",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-drain-interruption/sources.json": "4ebfa5c71de1b519d9da795670eb42c86ed1801893b8e2e21dd8c19b9a517048",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/check.py": "2923ca6d811cf82c955f099131bcf12692e2d94850b411d44d58839ac623ffa1",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/checks.json": "6c254762b337159a0d28b43cf7d1535a12884447ba752ab53540906ce67411e4",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-tile-trace-103159/stimulus.json": "194edd7d5ba62f7a4643065074efeb1e96d516119f4b0bc21a87ff9d5a6d280f",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/DRAIN.md": "55ac07968367255d1d08c5160c975dedb6ddc898e0882e691e1b7a432a78e58e",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/REPORT.md": "fd8366189e176f31b3b17e4ee531d616c002c5423d69f8af357c4c1154de7757",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/drain-check.json": "26a3b0f69c38541081b2ad5be935edeedcfa771980033cf012992c26d714020f",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/yacc-model-impact.json": "56ca5e1a36c958e3985959211922133ee947583a7762c263b95483b16e4ce7c2",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-timing/yacc-timing-checked.json": "b56b705522b10da1b56adc2bfefa18e571fd4fe27ab97285ff8bb6fd3c544eb2",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/REPORT.md": "1c0d657f4a53ef5633ea48be1162e012dbcf9a91beb3928161d73a66c297985d",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/check.py": "b7f3528975cdabeaf8e3a5265186f2fbe930ac175470438ae2e3411d28f6097e",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/checks.json": "3b39b9de18339a9ed979657ea50f8e18b510f1af1d235c59edd053a279756f98",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/commit-timing.json": "b69e62721c2996b017ac9a5fecdbe6177250a7a6b3f27e942f672c26337281cd",
+    "baseline/Tile_eval/rev4/docs/audit/20261114-yacc-vcs-042332/drain-replay.json": "d015fcaa1960688dadd0f94d37e206007fc0fcc29da68cb4360ecce2cc60065b",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/REPORT.md": "00098bc3bf5c501f8796c1e77fb776a37357855e606dae9ca918f15586be5cb7",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/checks.json": "8f7616c301a30d393aeed4b5d2325b0bf07dc442f7aa5bbdd35e3df019c2ac8f",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-final/verification-sources.json": "f4563ba4748f1907789794c4ae2a6333c9f6b19996b1f5949c96d84653372cf5",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair-v2/checks.json": "e2cdfa7a4c4d143226b6dd78b0e11ca52ba53a0d077e2c7476334f96e85c350b",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-cmd-retire-repair/checks.json": "f346b7a04f654a6f4ddf65881b9a1036e5826f8339e8dfb264b3cf5deacda4fa",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/REPORT.md": "abd34f666771c6fb08e723c6c041cf15bc9fa97728617fe755d130ddd6bc5f4e",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/checks.json": "b55bbcac526e47d1fe20b9ed904b370a5b4688a24bcc5bd05cf0ec40ab6c7149",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-counter-boundaries/runner-sources.json": "24049b259f144dddc67f4687c33d9cde4f4979b84052380a0b4dd5db1a1d06b8",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/REPORT.md": "c4221a4272bae97b47dd25498792f5539ba285f78f944658397426db79ca8ed4",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/check.py": "d4bf68b2259323db5c2523bcaab812e9aef55360b539b298db4354aad193ce54",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/checks.json": "64f3d4d9d8017e66a938ba00a0580721877576367afdfec1396c14c6abc7cca3",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-d-input-timing/sources.json": "6bfca535e93f845bc26ef6a7578b67d48d1cfa487c9f4866d1752838e9171957",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/REPORT.md": "c4238420d9e570bfe1cce8db3344cbc39a5427032787bdd4b1f7d729b382ecdb",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/check.py": "0b7a04660cc19e891ad0145f741b8c26977db0a26acb281be5cb391be2fd9a31",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/checks.json": "ec0be75e61e369a92fd449f0c1b66e155925611d19d7d74606617f60415f5924",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-gu-input-timing/sources.json": "60e07acc3b69b258ab1224037e47aecd3883f895b1a142f9d3ca68621d14cede",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/REPORT.md": "8c7989f9113f543be5ae4e41bbbb8e9719cd753986eeca9c803fd2464731be5f",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/checks.json": "68c2dfded6deb86062c8271f1d6f3de50400904a4bbc7a0f90f799e339a668e0",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-release-fence/model-runner-sources.json": "2e2307309dcea7d196b602cf8e501d772041a3cdde1eb0c0cd7418f1f56eba74",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/REPORT.md": "ad23cde15e775ffe46de8362beff8bcbdd1de90ced0915be932ddbb64af87b7a",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/checks.json": "09360c088a615feb227dd2f1d35c9e9ff769645090d1bb9d86d3403d6fdb8119",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hbank-trace-replay/model-sources.json": "fd6d322e1e1798bd7d30fd4387f2c8642dcb8279c90f709047b25d3a83af8b18",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/REPORT.md": "b840fe4b909e375c50be3d84ad8911d2c4286c14b14a2be91c9ff7ddc83c7172",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/check.py": "5c4f5bc93f2c088f613abf78fb7ff3e23b6a03d3ec414ceafdaca3b268665bcd",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/checks.json": "09c17bec62633f990370a732a27baee2044eea91722854696cd960ca4ccfa23a",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-hup-input-timing/sources.json": "4bb10a72319f81d0abfc457804be1f0181235ab41c546e35de0da1457529a898",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-local-sv-compile-v2/REPORT.md": "ef802b7b8b5e257ddf8787be72c58ae06478a375946a45cd524bf9e951fad0da",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-local-sv-compile-v2/checks.json": "dd70cf6e215c50402012994fa9a6f3edfe2d6bb1c5cf24de64e3e86b711c6e4d",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/check.py": "bd3a0a09e28007174a89e8f68fc68cc9c343d6700bfa5236b9067747608f3958",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/checks.json": "3609c7ca3c0b22595292649629c5dc58030937a9829b559292ff00309d5a7cbd",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-components/stimulus.json": "9daeedf31e099f28066edc2bd3bba11b8d27f26556b0c3dbddeec97b22cd5370",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-hup/check.py": "586418a859a6a72f76802325ba26cc967bb7459f8e2e139d538fa4e0d3fadfc8",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-hup/checks.json": "33a725c0086fc22c705f1fa0c73cbbcc2932ed58d535b08521751cef17c73787",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-y/check.py": "2ff460589c7d0ae147b5105895825b6695b97924dc7492cbad0ed2f2fe4450d1",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649-y/checks.json": "5d4ef2553ac2c4e55887aebf0165dcb7964a3783cc543aab959bdb4debc4be0d",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/REPORT.md": "4df90a73e2163acc8ed5826a7d8ab196efb5477cf33daa249105e01bee8b55c3",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/artifacts-received.json": "62944b381c9ec48790e5d1bd814d30c0079170cfc6647d99397377e4f9f64ea1",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/checks.json": "6f4b4d24c6bbcd05ffea94bf14a54d4c22e72b64f5bfc9631c2b7b25cac373b4",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-overlap-095649/replay-results.json": "171be76e5c4b338aa6d005b87f1a21964a979cd5146040fd097462f53de5b450",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/REPORT.md": "38ae4f23e6833699d47ecee37b3983e122a285a79c8918b9a099f8090343fd08",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/checks.json": "691bb1c101a205df85d721b73db1a514e6f1d6c5e43d6dfbe81d7abc042c36fb",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-final/verification-sources.json": "4d6de7867e48a23bb54e8e2a75a5d6e9184f44497c0dac2b252877157a6f1d1b",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed-v2/checks.json": "a679163fb3759ba05a436ccf7c0c7458782b8268c3c72b98bd1a59240beeb7ad",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-directed/checks.json": "83831bbc75943fba6b039100cee29404f1e933d460e5d8ce1abee231301dcf6b",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-issue-v2/checks.json": "8fe5584f2748db02123af23624dde9412b2661328e3a556317bc62baa31e9098",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-promotion-issue/checks.json": "5cee09854bc95def2081c0268ef936deec421a8cc9b23f7c0f0d6e6ba86d2e2e",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/REPORT.md": "62df200dcac58f863908a99986b225a9833a0643a98e48b5ac449e8e941b1f72",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/checks.json": "1832cadc0d08f559cb814a17e1af14e5002d33fab2f66e5eeb2f780be8e84990",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-guard-replay/model-runner-sources.json": "7b35e5abdfda9325b29a9038356315fded80282d5b77ea08cf25beef9ca55784",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/REPORT.md": "e029e964dc09b0dd378ed5d8b414fdbb482b0b581b0e7df431eaf0640f9e7c89",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/checks.json": "bf85d7097acd214480fdd40d59f8d92211274e211219c980c3934330b6330590",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-quant-release-guard/model-runner-sources.json": "8672721012310d5cd301e8591d4daa75fc14dd52a6534de5dab9076f022f9a45",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/REPORT.md": "d8222fccafa115fe4aab79da597c1a3baefdcacd0d52b3c4cd037628398f1d02",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/checks.json": "0918aa2e4d1136fd8e906e1708f6196a8a52a64d22747ed9e39927afde536eab",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-retirement-counters/wave-evidence.json": "478f8379c7bea408dc86fc8daece9540d14f7c1ef7e52b90eac44f5c5844127d",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-slot-boundary/REPORT.md": "b9e36bcee0a59d0f51cdf2dc715bda710d3cf4d93014f72a6c536f84319fca04",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-slot-boundary/trace-boundaries.json": "e8d47c5121b26aef873bc49bae4a177603e9a5350fbd21e0ecbd857a820366aa",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tail-base-promotion/REPORT.md": "fc74cb432515553387a553c505dbf13c8e6baed0a6f34842157b444212f7a0f0",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tail-base-promotion/checks.json": "890a84e9b696fd12994a9fe9590a744510c3ca113232611d9bac5844cb3c1def",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/EXTERNAL_INPUT.md": "3c69cf6a21de6b908aefbf3812f243ec559d0b45e9edc459440acdae91df3a3a",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/REPORT.md": "b30109a49575b43462a23d53d313d5ebb6a130ecd747254a9e8410e483631c07",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/check.py": "a4a7f2c24c7d6fcc95e4b8fdd333d6a0a802ea05aabd935d1e032c2055003e34",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/checks.json": "47b39bfeee338599e39bbc1e0d20bbcc44d6f0a5677adc1929c5a9c5aebb0493",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/external-config-issue-check.json": "45719bf636852b64b0095cc74813f7ea670d76f4a07273ab1132c254dfd7c745",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/external-config-sources.json": "2f3866a8bb0fc562cb97736568b9f7a4491eb939f0c1f969ee0e210a15a0819f",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/overlap-comparison.json": "eea1d8ac8490a3156170c38eeb08a47ab718e47df610bbc460db8763d29c205d",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-tile-overlap-023443/stimulus.json": "9daeedf31e099f28066edc2bd3bba11b8d27f26556b0c3dbddeec97b22cd5370",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/REPORT.md": "f7e2e834b3486efe59fff3235057047697e59613660fb8ccebe4ef0c690f9e53",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/check.py": "fa60e3d0e0808854f092242d9dc16afa15f028af5cc824aede40357e82e75772",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/checks.json": "06f9071515319e2045713b15f3a6d5c86d16b9ba6c1c04aa356f857a36cc542f",
+    "baseline/Tile_eval/rev4/docs/audit/20261115-y-input-timing/sources.json": "7412fe08c1cf84f2c818eb375009ab8dab22305f9749b11ac281031f074c9825",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/REPORT.md": "9eae743da4bd26655c7653f5b0f552f58c8e5c2a119faa05284a1424037d10c8",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/check.py": "fdbc66cca454691cbd6e5c57d390fc97414bd7c611edc77d0a9fb4289a10f59b",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/checks.json": "7549d8493f7f2f205f947848d0bf9c477eee936ab886797ada38987d211000c7",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-admission-h/model-sources.json": "d111b0bddc135f3312dab809cd4424147f72c5043479b92722a09f0eb9a525d4",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-alarm-control/REPORT.md": "3c197d510af8d837d04c2c952a58252ac5831d9cb65a49148dcbd88a4e2afe1e",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-alarm-control/sources.json": "7031db07527b70e65e5e2e7fc65aceb23e4cc31c37340f8eba3b629cc7f8be46",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-hup/REPORT.md": "63269a11a1ed30f7f238b47884b0071ec10a90d0500b436bfeafc415284df486",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-hup/sources.json": "42ace11e7f5673f9652304b662c69b75623edaf02bc22e3b969da1980cce62a3",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-output/REPORT.md": "c42848685bca213a123baf9d487b69ea421f2c16151931cb05de5fc149582308",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-continuous-output/sources.json": "005727710241563bf49aa150401b00e7f2f498fe15f2671ef4dca084a47f899a",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-control-output/REPORT.md": "6f21ec22be96c758c55589f093ca4ef8d3731881e788a74949a5a36a2ee87826",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-control-output/sources.json": "6382e2da829ee2c189abf9075f4be0345ae3e7c1564e39c953307b08a373a560",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/REPORT.md": "9549dbba2700b968de7ecaf09aaaf12e2def4653b757156c8d702d58829a0a7b",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/check.py": "a79b895d3bc698066f5eca3afcff61ca34688213877e136ed0bce5abfa329ac9",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/checks.json": "1aef95c9f8ba95dcfe442de6ab5cffe1f15e6c5b1d0136e5a1f5853dd1882726",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-d-commit-inputs/sources.json": "ce20091dcc877ad99c3f5244b238c8725ef596e23201b865c39b555da89455b9",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/REPORT.md": "c70317913f9d264b041ebcfb280623ba921f8e7ccb8ce42dd5f336ce3862b94d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/check.py": "f4a6afd231928df191640009aeddafff8b9ffb41203dc0c653b1a86c5b5395ae",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/checks.json": "d246a8adb9a6a6d150330574e038cf6014824f103320c42882afdc7023d0c76b",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-drain-inputs/sources.json": "b80b626c5862e85620d609b6842275aeacecc835de9220229dfced3fc39922a4",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/REPORT.md": "06c24bd59c2a818d6ecd4d245d1b97ee53daa312d610de01ca9a9171585fafe9",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/check.py": "d2869a4f350594350934701c199cd2e3f2a6fac45fd8b43907a2be70e1d5cead",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-first-gu-numeric/checks.json": "4955b894270e9b5fcceddd9a9a7b1aa80ecc9b869ce5207b30d0151e95d3c4e2",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/REPORT.md": "e4442d201a2c805d363a4dd140e882be0cc0dce4738952c0374c8fc7421f824d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/check.py": "8a8ccb228c428fad2d18cac5951b4ac3476d4a75f8608ee45bcc3711cd205cfc",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/checks.json": "35427cc19d987a4845ddc3009dd0866952c1f241d79efc71f4b4e46d2a7c2470",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-capture-inputs/sources.json": "1f9fa89a13acbdb11bc434c1a11d650f5ecaa95c96224c001982e452cfea050f",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/REPORT.md": "30b242510279c4931c1540d6f64007e8cee40037a3466b2a0f78f8ce7fc389c7",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/checks.json": "e931168a245586d8e7ffda4a97ca5fc75474366c2fc9b1a7314d78301fd2cde7",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-gu-operand-data/sources.json": "b5eb2b64d73400b498198500b2c1437fba00b7cc5cdb0168810b5ec368e32566",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/REPORT.md": "2791a8dadf32cc3c357da64b5b00d2827a08631ac03f6211790089d6652b5f63",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/check.py": "bee74ce9badfdb71e3a9aa5291fb55970582904365391e53095cf74e6ff48bb6",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/checks.json": "b86f16a96a329bf9d0b31f2612f2ab4ed2136c5e6d9c512bfd42306f0f1e8486",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/model-sources.json": "cc3e04c91189f885821adc3dd71a1faa6555f642951625cb6aa2f974a997e42b",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-h-path-composed/phase-sources.json": "5fc7831c3cc27242b1bc83958620c16d6d749935eeaa861c9c6515e75cfe7720",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/check.py": "5a1c3ccbbb1e5a7f00e7eceebc4c5d1ff9ba1c43aabb1e33ddbdf77591e57604",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/checks.json": "0f56423bb682fd4532be603f276078dea93fe94fbbb8f730778bec3b376b8e9b",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-admission/model-sources.json": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/REPORT.md": "6ec3439ab03cf785339da799ae6841825c8d07e0c72f9d18f91ac16ffa63bb68",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/check.py": "233240ca71ef9a181dfbc7bcf596e2ecf90088c76e06cb00862e1b8b1853100f",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/checks.json": "1f66afea5213a05e66b794310593ca9dae3807bf598cd2fb23410a8cfbf17a6d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-received/model-sources.json": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/check.py": "9ce71e6648c7266a186d9955ba8d7046c47b02edbd520d1f906ebcb8d087fd1e",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/checks.json": "a467a46c63a44feac77036351ddd428f18967a04001def25d04fdbfb2db7331c",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-normal-overlap-retirement/model-sources.json": "cc6b22a1df6f12e0278b55e995427160e277855d83a11c17d2c47f2f746a445d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-numeric-candidate-timing/check.py": "7f500dfacea39cb4d54670ed8c5aa9134ab6778a381cf107de9961857a9a822f",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-numeric-candidate-timing/checks.json": "9899e831998e389b70b88ebf94e9bb824acee9df31130679ee60aff72f9e377f",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/REPORT.md": "8f54b2b6ae87dc0f540d5c787349c8400be5559c61092be4037b931b41629355",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/checks.json": "2a7786081c0bd824cb95758f0873fce500148afc5b60b3ad8d26190782d32f95",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-output-arbitration-coverage/sources.json": "82834f05fcb4b3d497be30bedcd3a564f6f4bae38c47aae2e9fe3c8515a8045a",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/REPORT.md": "8e9ad4fbf33e39db46f7d9e181afa4268013947198a559c97bca07f3a30a8fff",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/check.py": "44b3b3108a0f06487946c81371b293a77227c9f8c65c586957a91ef4628bafa9",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/checks.json": "0d72e50475b65c26183c7ebe638e187a86cafe43642ec40c6f3e6022f4990cd0",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-overlap-throughput/sources.json": "09fb40ff7298f31b01ce3f7d548f9a7a8dadc48244c1c0850ab44809dcd4e6fe",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-classification/REPORT.md": "eca10731d193537b2ea828c3b644553fae066eb126b52d893f84e64454ae4869",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-classification/sources.json": "efe7bc0461de37b50081c97b0a7458e3ea7bddac443fa21991a68f11d94bc8a7",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-pipeline/REPORT.md": "667f61ace7af31f65aa9ba91442451b59162e8f7ceecc1e7c9da9a4b0bdd9094",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-pe-error-pipeline/sources.json": "681ce9ddc7ddc6b12fbbb0445e731f2a749c5ab063e196ab7dfaaf5d0ad24d93",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/REPORT.md": "b328e314e85c34a65b3861f7f6bdae8529f528526ea99c11c111567bddd7a83d",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/check.py": "30245d41ba85ccad0f0ad09c349f4657e8187a599d9b58835dd4f7e14b6908ce",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/checks.json": "dbb8717e3fe73ef44a11c2c7ac5cb1949a591b8fb9358b0281acf1a5a76d94c7",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/sources.json": "90e25cd913b74bb57c1174ac99ede489dad93db41a023212b37e8be3f95da4ce",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-hy-output/status-gap.json": "ac642596e69a6f8e83297efcb787acdc541c2ddd696c322d288be240ccf508b5",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/REPORT.md": "23822fdd57bf8e4517fde35818c642fec110c75907fb760ca3d3983bfd169201",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/check.py": "c7d4fc576b0c42dfeabdd905950e2aa273357fbea0e000653a3dea897f6b6ee8",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/checks.json": "986c67baf5a1c1e3c1e64498ca5349246d2c462ddf817a36763086b1efcaa909",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/prediction-source.json": "72e5200968a1fd4240f384ba534b7be78d8d9c766cedb781322c925887d09f12",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-predicted-y-output/sources.json": "ce20091dcc877ad99c3f5244b238c8725ef596e23201b865c39b555da89455b9",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/REPORT.md": "d7ac0a5c340ab65ef98cccfe500ec3785c672125bc1465663c7ce823567e52e4",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/checks.json": "158f83865920c3fc71ed55d78e2feb5e922f645f25dd8d7751395676d7a90e50",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset-final/model-runner-sources.json": "0292c81f83be54cf1b9ec09871ec47f9cfc232409575c53df4fc804ffe227548",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-quant-routing-reset/checks.json": "9cfa52775f4d42fdc0f8fbe974fd6c8e147cd7280b7f5fbf0c4cfb5e2add6107",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/REPORT.md": "a98bf25388be04b28047b60ecc03505a1b0eaf52931925a7308279b85fc2c27c",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/check.py": "ae522c6d1d94079b93b7535b226c596f503de8251fe51b817b2700f93f8cb90e",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-received-runs/checks.json": "b8ca2394a6dc2dfac9bff6bdc0658df3a353d120cfd8453d06342b5aa816df62",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-retirement-inputs/check.py": "ddaab00826ddc930f5fb401738f46e13fde163f482903c06b1b0283e9a53e874",
+    "baseline/Tile_eval/rev4/docs/audit/20261116-retirement-inputs/checks.json": "ec67854329903c6da9704c3ecfbd29c2a29b135d0c943f090e929fc72ed383d7",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-delivery-compile/REPORT.md": "456afd36428ee2d0213efb181bada7ed32cf46f138b7a8c62f3f66f260762b14",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-delivery-compile/checks.json": "6021ecdd20f90fc9449306469451538b9e69a8e016bd7936c050d4ff14aaefa8",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-runner-gate/REPORT.md": "bb91012f1e226cb54449099165449a06cadd4b4269546681a60a2e7420e20069",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-runner-gate/sources.json": "3c4671963998ebfd6a312cdfcace47b796514c1ea3026013a8c9e09a2ae0e6d8",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/REPORT.md": "17b4e1b3f29756d54fe175c6b8750ba42ab26397b4a98ee8a32d4ea80f265fb1",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/checks.json": "502f04925d4858fa2412e853dea6c95e16ec0cf7f1e5a3f0135e864a9d099519",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-compile/replay-sources.json": "1591630f8217b5f965f1a9471505d4049728dc6c7897b960bb80f5ca2fa0c2dd",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/REPORT.md": "b0ba9bd08aea29327baee1eeda04f2f28f2939c71a1156871114116096ce2524",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/checks.json": "714bc073783c3759d327f1b2824bdf3be0172fb7c516bfab5e775edcc76e3773",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal-fixed/replay-sources.json": "1b60647e077dd635e8fa5b2b413a11a9fc43d458c308e3eed49586a9d1e81e71",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-trace-terminal/checks.json": "f1e62f41e3f490379f6876f8382475305167412a3785c011fa25d86ab3919eb8",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/REPORT.md": "e9ecf63dd4cd679a01760bcd24068dfa592edc6931bd958942ede8c78e8cbb08",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/checks.json": "2237d190bb21aab7be8b606295d56359eca8aacece58902eedb1870ea0b8ac54",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-alarm-waveform/sources.json": "16d3800d657c6fa1865e1f44feb0ef38aa3b1ba644fe185fc4df50958298c32d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/REPORT.md": "14b96e0fd1f680fb3f560155c6bc5e4fe4e9407b0cc3497a53f21eff2989da3e",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/check.py": "8397df23285b35a8742539a1569846f896c8855ee7807b047f8e63fd6dd69f0b",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/checks.json": "202c535e179c95b790d6bb0f7db3d8607c76af3c921c1738b5496617a0c14e79",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-events/sources.json": "1db588e1ace9afd303a913b55a8e4de4d9c8d7eae4cbbdf28858b1168461f39b",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/REPORT.md": "93bf4dd4e2f1e98778630d1fc09264d07f9ab50982470c1d5ff810cebfe60463",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/check.py": "288cc982a3ab6f0e7ff25c32b2dd044bd0e7496c6a9e49067aed328ae61a8811",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/checks.json": "554d18cc75d198a6f8c2288df27bb111225af5da8506b6029aedc096796ede4d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-command-error-output/sources.json": "6166037a1e647a37ec5b6e684aa86dc364f3c541721ecaf4d5292cbe9f889165",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/REPORT.md": "43e2ba5954b8994582fb4179f50b91102285c3fac6c850a0ab7e4290020610d4",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/check.py": "9088fe7457bee1419b1526040d820b97db4256f550dd0f4be85ef8ace9bd62e3",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/checks.json": "92c4cb6aaef75f071091d128a0a1b1d9688d95a5f17c4a1ed14be64a250aed10",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/negative-checks.json": "3993e5b40f5b7df04fdc502d8775436f765dda7c2ee6c5d54bcc973c34054414",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/negative-zero-h.py": "7304e8e5b8980ff2e68bf4c9dad0584ee20a91ecb4010be2464a0aa4d37482f1",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-d-payload/sources.json": "317994fd738afff35fcdb77cb70849812b14db124b6976c43ec04647ea7ea5f9",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/REPORT.md": "adc0b058158a314314aa799ffb25b687dd026c96dcca3f46ff86e1719eb7ab20",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/check.py": "74060e843f4046b67b03187731054ad4f5481bcb14680f95aea10d17ff5bded0",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/checks.json": "d56079008c1f52e7ed1b4331c9ef4c1746a3ff9ed35dcd1dfeeef89cfc15edfa",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-first-gu-payload/sources.json": "0079aeeec1eb293cbe0c1797208537087b35fe48aadea232c11e24c7fe2b4a13",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/REPORT.md": "e8dff74f670c8f9d6a4b21f4a6411b1f2723ec44035578b064028083dfd730dd",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/check.py": "e8136c8f57b5c230b4b39e51722199639cfa1a32f91e266eebb1b7d8dc5a9d77",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/checks.json": "2d76910b3161ae90d36bebe3c1b4ebf1e3b8ea9d4655256174bb9d8336b5bd2f",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/final-checks.json": "4b903d77f243560076d3bf5c7b9b2d7e276410f23320d06869a2f5e0c4d47816",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/progress.json": "f844a425f1e63cb41fb277f5d4d413d17d404359fa5bf5e1151a3c34e255a982",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/recheck_metadata.py": "987f6bf587aa7c316fa2d51903fcc74afee80cf3756a0bd11db73983c6dd403e",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-full-numeric-payload/sources.json": "5e25f903e1f8084b13bf91fb21429842a446d7c6b4343ec157f406f61abff122",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/REPORT.md": "5f834c1fedcd1af869ba0b3c44ab697e9cfd9c6ab699c2daca571c6dd1e76b15",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/checks.json": "ff1a9b694bd891fe2198f750f71c34d86982f31c232d424b51884311d9adeeea",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-numeric-output-contention/sources.json": "43d8fffca056e36a37ed6e7fa834e17db54a8857d992d6b3448e4d3c84ee246b",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/REPORT.md": "f1b49fe4dc3b84fe13d9379b27972ababaa0093262cf3235163950c9c605b124",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/checks.json": "aefe92f9d94e165d915263730c3abd73fb107314462d1d10fd5cf63296709da1",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention-rtl/runner-sources.json": "b0e664e5cdf3e980d45d283d444dc2490153dd1488932c683807fc59754d17fc",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/REPORT.md": "ccf9fe868e45f5c79258b7e3c911cde06093f4c66fce448d7add17daa95c5c8d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/check.py": "975c8c65de4f5a4919dc340f833d88972f3f32ecf2415b0ae46c1213eb493973",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/checks.json": "08ee5adbc83f54bd1706fe04009c68a3aaf1b09809f4e021396966a700db3ef9",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-output-contention/sources.json": "8f35d022cec9eedc3b452d2c7eea40c892760ab4f5dc1dea9cf39a7cc2988caf",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/REPORT.md": "f5a57ca7387706fad8db115fdbd4bba5d8658f0a4832cc87a95bbb07d84e8f52",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/check.py": "e8cc8d369a7810692ae218e2e030fdfde9158a1c97d2ac3b194e651a455635df",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/checks.json": "30e0777a0c094cb3700fa28edf0d09854b88aed5c1898e24e47b20d3d7fd4224",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/coverage-assessment.json": "caa5b0767c02c817f71b9024f1d815be08395c190ed09174f07588c0a852dcdb",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-error-output/sources.json": "3b9cf888dae4bb1dee5072e66bf737a62602549c79cea5b3a3243b3fe37b0c9c",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/REPORT.md": "bc59a129eaeb522a2f9c98e1748ea2d35ba7edeb87e9dfdc58f8ac0ac79c6225",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/checks.json": "3c0acfbc08c28a86335bba6c4832a94bd247c0ce4be05b191220c20f9cf6bca2",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-protocol-vcs-014645/sources.json": "37f15de50b3de73d5b4301f0e5abaafdd04984820ef4a51caac3c22f9a5b7d51",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-raw-alarm-output/REPORT.md": "ff80a37df227fdb7f634ae6de2796cb5779629ec80e413f8f7682420035b5518",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-raw-alarm-output/sources.json": "cf78bf7518813fffceb508200d111c56dc24dd0ab298094d2e79dd3b93bbdaf9",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/REPORT.md": "4805b336271189050b09f6e0f419db9a1ff386d71f9a9cba84b713c59f363f28",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/check.py": "5c9802bada41edad830d6b8531cc7283aa6642c0502cc8d0c473ea3b73ae8abb",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/checks.json": "88bd878a5665cdbdb26aea9285cd067f9238bf19ae376cfed0d903f92a522784",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/control-scope.json": "cb4ecb57bb8867b4815e258104c64ed4207eb8435916c2034ccbe05300686fa3",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-real-credit-output/sources.json": "0f903ae7c00d49e895ef3197ebd607df6dc4a66fc45284a58f8a54353869ae23",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/REPORT.md": "b7785b7d6c80e41c11e4dd0e6fcd865b9bbe11327c7ed1ac5d09fa413a09c712",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/check.py": "e26507c7a3751eaf46cdabac8cbe95bc9b17b3932735d693726a46811d765724",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/checks.json": "4b1c9090e15b9fe7c29231e54aa7ff6c11a0cccff71d65a494358195606f409e",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-h-payload/sources.json": "88f8d7b3243b15c70f318433edecd5c818770834fd99d2a07395190de8e2b457",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/REPORT.md": "ba59c18e7110525174edf1ea31d41d224ad8706699025b7279e669b5052ce09f",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/check.py": "46646ee149e5fdb36a9363f8c584355c5b58de8277d5c6f0706f24d39a5fe829",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/checks.json": "6fcdae8e492e02f04cd0ee36bb9f792bd84376fc873c0e0df18dca874bf3e972",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-streamed-hy-payload/sources.json": "d2327120332ace6e470e42f92119da9b57a6e1a1679498e320ccf2fb817d9a4c",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/REPORT.md": "60d4bc0412f0c4c5a6db3cdf4af51da416acdd515623ad8bd283487a05c46d06",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/checks.json": "baf0491855ab06cb5fb4fc5ecde9e904c46aa6e3cfb6de85474a0676bd77d511",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-drain-payload/sources.json": "feb98b1de839dc3fa8f87f7f1fa49746a290192c8c8eb946461ca9ce70660c6d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/REPORT.md": "7af1bb373e9de3824306a88fe91326b22d3a7abbc20e962e8dff98cea0af19db",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/checks.json": "0c721ee6a082eb8910f136fa1e57cd4fecf2bd43b66f0012e7fdbabb754665d9",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/historical-waveform-check.json": "9a113cd95a74df18717f7ff45f9f274a1f0845a982f87b97e1ad6aef0d7ffcff",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-external-replay/sources.json": "fb787a2004cd8de73b6a0147c4ae8bd2abf90898d363b6a07a26d001df4134bc",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/REPORT.md": "0b98e4b3a70b460222841ce6422fb36b2602ec490ada685dfb7796d078e2df8d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/checks.json": "dd250340290aae8832adfcc8d858f70d891bf7049818107ba4a84d25ba6d2e4d",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/reset-compile/checks.json": "5ca1cb942f880e4a208e13db64a5db6588753b58d2372f9170c40a76567fd449",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/sources.json": "b65a11e4c9a7813ae7191bd4484ccd7fc724658a88acde8b1c6bfa6f41ee0115",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-math/waveform.json": "6e5ab651d66e1e8c4f3a7ebafa641c904a75fef18d43533ed0346a720bd05ddc",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/REPORT.md": "ef2cae2547f76ad7f4776fac145160f76b4af394f9abe4289aa256d50a40d6d1",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/checks.json": "5ce91afc1e15df5407b227e9935e0ffbbbcbf8945afb83faa8b565015019461a",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-memory-integration/sources.json": "c5695e6bd54bd3c0b2ba5655b37f55bebba0ed5cebb4113e413190b64aceeede",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/REPORT.md": "842939a22092918aba90868b06be67f5ad4d29f250e74876571e67f15b148198",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/checks.json": "f07a7a12cbc62e005fb0aa327275cd4090bb7bb993f3aba296fb7bc18bd71282",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/compile/checks.json": "cb0418aa9ab481ca90b561caf1ca05fbd027103e1b186165a12b792b461a5e58",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-composition/sources.json": "54e94fe51420785c1dbd3f463622c4e43f10db91b2316595d20d1991bbb61b9e",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/REPORT.md": "c4dd61b32d68f448c8fb93789fd25a330fd8fe976e4da54e2bf24a8d830dfe9e",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/checks.json": "d1f7de65af27329ea6e1c654d99b477c1c75c64cbb251ada3947fb2bff22ded2",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-numeric-matrix/sources.json": "eb4cc224b181aaa4fc6b27fdff346686bd9a99927640b6aa54f96ffed85966ed",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/REPORT.md": "ee1cb128db0babbe348b8e8de0d225325c285aaf48995062135ffb4c183bb1aa",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/check.py": "278c1708c06ef1e6bd8e3a80ce34c863ca6864fee71b04db975077e25b7023b3",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/checks.json": "624e875e235c0a72538a000e928eecc2683b1633628c9cf7e7cee545bf7c2285",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-read-port/sources.json": "1c4a15683ed400c049a0459125c477a10cd2a30236575d7a8814386fe55a8763",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/REPORT.md": "460cacb6b9455651938046aada0910f5fa9a87832ce212ddc6061b22df4f57ce",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/check.py": "46646ee149e5fdb36a9363f8c584355c5b58de8277d5c6f0706f24d39a5fe829",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/checks.json": "6fcdae8e492e02f04cd0ee36bb9f792bd84376fc873c0e0df18dca874bf3e972",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-foundation/sources.json": "53ce778fa57d7037fb8ac2efa65dbbe3d1b5353184849a09a846551ab2f4d097",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/REPORT.md": "d1871bca240e2074e7c419af65998b0259b4179630d20e7e2e18565083a079bc",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/check.py": "ab90aa1bbfd0c6877070db8d7d7d20624bdc6d30f1a5434607fd0d72afe188bf",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/checks.json": "7dede04aef9869a734bdd92cd1ce0e38d145c0e999bb3181286210d9755c1953",
+    "baseline/Tile_eval/rev4/docs/audit/20261117-y-sram-waveform/sources.json": "af429694a7aa1e2fc51161053312d00b8b196a5c502907c5d9b5a4d555f2319a",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/REPORT.md": "8b1bc469fd7c77953dd2e5e1d9d01655c134860aecbddc68b7743bc380275feb",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/checks.json": "e9365a706e975440e5b5c5758f6d1aa32357b4246db3549745d4b96a466b6d21",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-binding/sources.json": "15c8097b79bf272c54289812471da4263f73f500a1bef7f79bfcfeabf3513781",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/REPORT.md": "c4ee1f386d431763df0f47858d566888906569b90b9aee2599ea644d158f3335",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/checks.json": "d7afab6085eb85681a0f02aa4e1f9eb0b92e75d7db9b1fde7e8e869304e9ed2b",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-direct-replay/sources.json": "ec6e672ba74e73adde51a5d10b23b1e43b4c48a957ccef29aeea35fa25ad6cd1",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/REPORT.md": "5ef44cfbea4075caa7ef60c8f261937438f74b318a06d42afc08324be6d92b8f",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/checks.json": "7b84c0e339699c59dfa25d3835ecd505a533444d72ac3096726621632fd1b94b",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-protocol-timing/sources.json": "102d49bc5ad89dac97a761065c3ed1f290d4219f5da4ceaffa5e88fd25f9682a",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/REPORT.md": "70ac150b632caa3d446489aac3520a79f905c1a8cc1d022af854ac92a458dd16",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/checks.json": "2b4b4ac46229c0c611426a840a4657fab56821a36d8c7449e8b95d8c95dfb47b",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-experiment/sources.json": "7017d0c691ce22d963312ffe470a13dc498c80ed8eb657928562c20c16f8ca1f",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/REPORT.md": "bd8f83e491f96a5a23b9ce5e9fe0066fbfdce4bbfaa0a77b394f7a3f3a95b6f8",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/baseline/checks.json": "888b9a7ae30648059f0debac9201f6fe8d800e147d60af76707f0610dbf7c5eb",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/checks.json": "20918f540cb3ac9279bfbb667197e1d6c7fa3e1cf583d424ad11de0dfd3e0211",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/direct/checks.json": "c92412f619da0ae0b3b38a7d2ac73aa9a7effcfeb10c138cc3a6b8aa7672dd0c",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/sources.json": "e8f97ffdab153593ce559b719b4044476dde1331c56e3e995223416e03b7242d",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-direct-rtl/tile/checks.json": "14edad4f82770852bef9ecc2ab5b0c4623cba47097dc7e13e96308e7d84cf0e0",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/REPORT.md": "e7c91b098d60ab0a4488d265908021424e2692cffa584cd5a7c8e20ba1bdae43",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/checks.json": "55f51c3e5dbcdfe7729642bf355a29cd046f9a767f282475eaaf0d74db5f0c01",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-drain/sources.json": "700d910595c69ed9889590c182c09a12a9d3abac6020d4276cc2171ed7bf2c9a",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/REPORT.md": "b82e6d7f2a16bf55aee28ed40c6d831ab2d097785aa13a548a42d1c53d47cb53",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/checks.json": "4190e8ca3395d802555aa0cebb2bed48623de828ade06fa3b05347076d70406d",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/compile/checks.json": "e49f1dad17baa625a42dca540c1a424c12b9a379ecb50950ee9d7277be29edbc",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-invalid-rtl/sources.json": "a6e0927bb36c229a4b6b4c1fa4a36ff3d07d9109f28090e1d83a392a5dd35412",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/REPORT.md": "98ae89f09a5eda3ccdf8e772656bb81027e662e77f5d04bf4d3033962b4f3928",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/historical-rejection/checks.json": "abd3333e972d1ccca410d81a6d3e8a83fda20c15a74b0c9c9f55665ccaa54a28",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-run-binding/sources.json": "e74c7f3422537784acf38df4011de62630a819059e75221fb44a372588772676",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/REPORT.md": "83ab3d028ea5b53d3894442bba6231d1324034cf0df92bae9308e3982d4e0072",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/checks.json": "9306281ab324f9da960848f0bce2561f3354489a7b7afae9b99177ac8fb896b0",
+    "baseline/Tile_eval/rev4/docs/audit/20261118-y-synthesis-variants/sources.json": "bf1757af3408a2d15157873b64ef1cc5eb48da30d1b45d826021f459b319a82e",
+    "baseline/Tile_eval/rev4/docs/baseline.json": "4c0c738129819d31c8a5874efe9a1716c0c9cd5a7f8481ef91835564bc113eb7",
+    "baseline/Tile_eval/rev4/docs/control-id-fix-20261108.md": "5d3bb5f23cd0e75ed77e77a79a1ef9152f6b626cd333dd1eac115e81075fe317",
+    "baseline/Tile_eval/rev4/docs/probes-20261108/README.md": "2051540e06a2ad0c9c16ace41917995522d577d7e9f2eb48234dc308d39f3eac",
+    "baseline/Tile_eval/rev4/docs/probes-20261108/local_validation.json": "ffbb7b8cd50d720b436f4c2663aade32954b70a3ea98d42869fcec8e09668cc5",
+    "baseline/Tile_eval/rev4/docs/probes-20261108/probe_matrix.json": "54607fe0c235e62b1c71b79ad266c24cd4a73e3ee1c953c3b072c92e227cd049",
+    "baseline/Tile_eval/rev4/docs/\u591a\u7cbe\u5ea6Tensor Core.md": "7359fa96ecffa101983c58bd82628103016bf04f492957d93fd75b4ca1ebf6b4",
+    "baseline/Tile_eval/rev4/model/calibration_compare.py": "ab9c502b286d92fcd4daa9188cdf5bbe51d421e070bb61917ce46672d38b2209",
+    "baseline/Tile_eval/rev4/model/calibration_stimulus.py": "816c24d6fd0f49eff166867caa06a635f1411dd32422c3a1e9084e8a7fb1d92f",
+    "baseline/Tile_eval/rev4/model/compute_trace.py": "3cad6563c1925440216a328fc696c45e1c0cf4b20ff92bb5b3cbb126eb29c5b6",
+    "baseline/Tile_eval/rev4/model/probe_reference.py": "4d47129f3f1390eb17c041c55a4ecf8f29f20f25ad9912e49bbfcbe0e49bb4bd",
+    "baseline/Tile_eval/rev4/model/test_act_launch_source.py": "136d0690b8aa6764aa09cd103bfad5a80fa56f9df575aaf15a621319ab6c113d",
+    "baseline/Tile_eval/rev4/model/test_alarm_vectors.py": "eea75f1c703e490602a8f8e70ba2d3338e08092cd6a3e1087ead1c8fb8014763",
+    "baseline/Tile_eval/rev4/model/test_calibration_compare.py": "ea04d69fdf49ccd00f215ee58ab59b41c482d46a58f62852b30ae5477f45ef4a",
+    "baseline/Tile_eval/rev4/model/test_calibration_stimulus.py": "c7653ba0ee1cf339ab8114ee78cd2f55e2a977de910f5335f5b212dff0227588",
+    "baseline/Tile_eval/rev4/model/test_calibration_trace_source.py": "987cdfd6148ced5fbb8e66184ccd9684d17d4f231f5ad0dc387a77a0eea550ea",
+    "baseline/Tile_eval/rev4/model/test_check_sv.py": "f20b8fb6821af475c8c994ff30aa7552374ed019145fdc31d81c3d75d74494f6",
+    "baseline/Tile_eval/rev4/model/test_context_format_source.py": "f0a98c907f75b5aa171fef621939faf2a26c82c2695ab3275284830d137c528e",
+    "baseline/Tile_eval/rev4/model/test_control_id_source.py": "98b7548ab470c1240855944a295db345b1ede6402de0ff9748dfec958dd006e7",
+    "baseline/Tile_eval/rev4/model/test_drain_alarm_source.py": "68975b0b8895d47c0e5cb91e6fd397f3709767aaef638d6ab3109455b7b73c88",
+    "baseline/Tile_eval/rev4/model/test_drain_interval_evidence.py": "42c332e52e06558b57bb10b40e42c69ab7ce8d589c794119fd32ee07e454d9cb",
+    "baseline/Tile_eval/rev4/model/test_final_drain_source.py": "d0cae784a2bd53eb844fd17c3fb987cf39d1ffd80154be21591feaa1ef502521",
+    "baseline/Tile_eval/rev4/model/test_memory_reset_source.py": "9e669b0cdaf1e1dc85517d4eb964199ca2828c97b2e973339639c6e27184c3b3",
+    "baseline/Tile_eval/rev4/model/test_multitoken_source.py": "111c0d802b8c94ef0a3a471e3c268f7009db24153ad27488415668643fc51485",
+    "baseline/Tile_eval/rev4/model/test_numeric_event.py": "de432963abd4d104275469c83c9db23c4164443f62ded0a4a11246ba9eac6bdd",
+    "baseline/Tile_eval/rev4/model/test_probe_infrastructure.py": "f255593c561522d91153277c9da31c4a7c84e4ca0a3eb97531fa933e3e3e4bfa",
+    "baseline/Tile_eval/rev4/model/test_probes.py": "c0e219ac1261b11763c05eb8eba717453db7ca2d5da577da264129deb63fba09",
+    "baseline/Tile_eval/rev4/model/test_protocol_waves.py": "11874086ee4aed8021cc5ca0425454279989595a879d5ea96334534e6925750a",
+    "baseline/Tile_eval/rev4/model/test_return_alignment_source.py": "a528d02e801a46edf6af14ae5bb299d4b2d0c727e0dd423b23068ae8aee2e9bb",
+    "baseline/Tile_eval/rev4/model/test_rq_identity_source.py": "8063190ec5a55822b6c34bfa52fa4c5e37d0c97e072a5fbe5695a646da596c1d",
+    "baseline/Tile_eval/rev4/model/test_run_diagnostics.py": "809da3e054ffea0864df60617f771fa94fe63bf02efb33fb0a27541093d331a8",
+    "baseline/Tile_eval/rev4/model/test_scheduler_events_source.py": "934ac71225d235fc4ef1a2e6008bc245bff955c641611ee543d495128e768558",
+    "baseline/Tile_eval/rev4/model/test_tile_cycles.py": "ac837eb61b2b3bd30dfb2899f7e711a2dcc61eb209710755585bb2413b793383",
+    "baseline/Tile_eval/rev4/model/test_tile_reference.py": "a2b946a8e25851652c677ee9ff318422bc8c1851a9e14522af46196bdea7d0ce",
+    "baseline/Tile_eval/rev4/model/test_tile_trace_source.py": "e17913a623302ed48b8a15a6e89887ff2538c1746ab7cad7bc2d84ea25aba326",
+    "baseline/Tile_eval/rev4/model/test_up_protocol_source.py": "fb99a06f36392465c0f63be5a58b12927e86ba2971b9788245b2c20bab2051a9",
+    "baseline/Tile_eval/rev4/model/test_vcs_90222_source.py": "a43ef61a3ee74e09cd75119f8b9724de5a87330b73d194febc767715439ae668",
+    "baseline/Tile_eval/rev4/model/test_yacc_timing.py": "5aff4d160f340c01707a574c3e2bdd238b2299b8b5572d65cb174c55fd5bf3d0",
+    "baseline/Tile_eval/rev4/model/test_yacc_watchdog_source.py": "5bc84ba16f286a0acefeba8aeb525494187ebc411d5ef06e1aac910c3cd93b14",
+    "baseline/Tile_eval/rev4/model/tile_cycles.py": "617d6acf449683bf90547ebcd0d4bf3973b3e03097d5b33fa9efdc4485fe30e1",
+    "baseline/Tile_eval/rev4/model/tile_reference.py": "22690dbb9983049088c534f0bee0fbcd14a1840c8a652487d4b3b9869b40d7c0",
+    "baseline/Tile_eval/rev4/model/trace_compare.py": "ef31ff2fab1fb7b1ebbabe0b6679066b75d4bc3bf9aa081b238726a55adb1aff",
+    "baseline/Tile_eval/rev4/model/vector_check.py": "f4adb704291c4d7eb37ecd318b4bb6cdbafeddd86b1a799584617b139e8b2a4b",
+    "baseline/Tile_eval/rev4/model/vectors.py": "a49f10661f04706f116d7eecc2b73c5c38765b72ea779e32c8a241c039d1c4dd",
+    "baseline/Tile_eval/rev4/model/yacc_wave_timing.py": "b0fa19a43274140fdb4dcec5e7d22a042821f780f6091175d65cea18dae44eb4",
+    "baseline/Tile_eval/rev4/rtl/pe4_act.sv": "2e203ec73b0a3237f27b23dc8d3c773428db25bd2185e402fc4b18be74ac9d61",
+    "baseline/Tile_eval/rev4/rtl/pe4_blackbox.sv": "5cf795b76ab46f5a444d40769ca62a900745077dc1978729aba811232c362bc6",
+    "baseline/Tile_eval/rev4/rtl/pe4_bus.sv": "4bb1f2cf489ecbe3e4289cc242b50197643166f441e0adf140784f9ac6546b8e",
+    "baseline/Tile_eval/rev4/rtl/pe4_fmul.sv": "b4c4758a90373c87a3ade463827cf3d21244e0906bc9264dac753f4b54095ee2",
+    "baseline/Tile_eval/rev4/rtl/pe4_hbuf.sv": "e00d0788be10c2092f7bf1a2ee97e59b27c36ca517ffc374e14d1d4b1d9f3b99",
+    "baseline/Tile_eval/rev4/rtl/pe4_pkg.sv": "3b140987785364a96a92642d8d9f7369c4836a6375846a82d798ce9c12c720bb",
+    "baseline/Tile_eval/rev4/rtl/pe4_probes.sv": "7c0006ced83573df62fb137e1457795c4a0145e8697aa8be9e3a483aa97e3d36",
+    "baseline/Tile_eval/rev4/rtl/pe4_quant.sv": "19739881155a0775b82442a808b3de93cead5118852e72c3d7f8eed2c9bd8be4",
+    "baseline/Tile_eval/rev4/rtl/pe4_sched.sv": "6323b08248e66acb4d679f533eac1e8b6bd768caabcfdd69c0b563b23e026cf6",
+    "baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex": "b041becb8f31067459f0f9d9935d10af7cbe036817dc010a6624b41b89c6692c",
+    "baseline/Tile_eval/rev4/rtl/pe4_sram.sv": "5f3fa94b574cdd06c635ca0c51b41f375ee4dde2f1c4ab5e16bc635729d48b53",
+    "baseline/Tile_eval/rev4/rtl/pe4_staging.sv": "64b0738bfbb3a10cd884a409887bb4da627821ddc942d14351a115a2d43204cd",
+    "baseline/Tile_eval/rev4/rtl/pe4_yacc.sv": "e8d38acabed2b7d654c0c7ffb66f9e350c8e6e41c882868b530ad861a03ada61",
+    "baseline/Tile_eval/rev4/rtl/pe4_yacc_variants.sv": "0835f01cd7c91738181d723945eb77a94d46b8999d029dc80c1a6df1b338b3b5",
+    "baseline/Tile_eval/rev4/rtl/tile_ffn_v4.sv": "1f4951da9a774770980082df1c2ee4857c0b86ab8479229fd80c3bf69de96b16",
+    "baseline/Tile_eval/rev4/scripts/check_sv.py": "efe44d3994b5879bc6a7d76db560f12d4e97c7373cf243b0dad2300517cdab20",
+    "baseline/Tile_eval/rev4/scripts/compare_y_dc.py": "2c4f52a6294b46ccc1198e2ce524175b8266a28ec464bdcd9c9af1806d2a2456",
+    "baseline/Tile_eval/rev4/scripts/gen_sigmoid_rom.py": "eed96638d9451a62f75202f112f52d4f1511298e5f96b7f3ee3c72ae64af98c0",
+    "baseline/Tile_eval/rev4/scripts/rtl.f": "0eaa9d0da502d3d79acfbce91a826e28ec037c4400d209260a5e88bd6e0d607c",
+    "baseline/Tile_eval/rev4/scripts/run.py": "51d145ff7442ec65aa6e4b908e476946245d925cb37de292b1aa352d83239548",
+    "baseline/Tile_eval/rev4/scripts/run_probe_matrix.sh": "e815e1e6f845c9a646504bd30234cf7fb3d9cdb62458c5a50531951c86047b91",
+    "baseline/Tile_eval/rev4/scripts/run_remaining_full.sh": "aed74b9dab02589e403fe356effce5e066f3578be82786baafaa39f753e19a65",
+    "baseline/Tile_eval/rev4/scripts/run_vcs.sh": "24b2bae4e6c9087825f3926d751c5268453943c6c987f6d2bacecc072a8f0021",
+    "baseline/Tile_eval/rev4/scripts/scan_decls.py": "926f7e6d982b3b588f6949d3ec908529a87e980fbcc4fd659e2c60fa0c83090e",
+    "baseline/Tile_eval/rev4/scripts/summarize_dc.py": "8ab67afc3cd25dd3003d69b805f6e98a8baa5f8ad24f5e72d4cf72fa98c5984b",
+    "baseline/Tile_eval/rev4/syn/constraints.tcl": "b8ab2d30c477ef6654aea033905402521dd251eab7aafabce80ed8c12a24ad3f",
+    "baseline/Tile_eval/rev4/syn/run_dc.sh": "17b69967c67f330dd384da0ada1ad09b3efc3e413d0e5e0056e0e98e5520ef49",
+    "baseline/Tile_eval/rev4/syn/run_dc.tcl": "46ab2f03b601b35c5cf39a55cae72dd99a579a39df161f8c808fe58fc3d7f4c7",
+    "baseline/Tile_eval/rev4/syn/run_spyglass.sh": "52904a9fdb17a9f0c019113aec3f9935c785f9791cd00925b34ad0ec6de7fa6c",
+    "baseline/Tile_eval/rev4/tb/tb_cells_v4.sv": "ae31820d0ad5b77e06bd6e313e7283b72ba74db9bd3dadaa4a4cdf2ab16494f9",
+    "baseline/Tile_eval/rev4/tb/tb_compute_v4.sv": "3024bcc50042828b639965cc135efb82014fca03d4089668f6182035e6008f7c",
+    "baseline/Tile_eval/rev4/tb/tb_control_v4.sv": "c046719e1bf398f7c6f011cb2432b10c9e179184e732e37d9c5892bd58bd900c",
+    "baseline/Tile_eval/rev4/tb/tb_math_v4.sv": "0e2f9d15c519a1e3508adfa3c92020cd351c124971be3cb42e146d7dc4c4f8ee",
+    "baseline/Tile_eval/rev4/tb/tb_memory_v4.sv": "79db62c4a4d644ca166074d84d3a9f47c56bd117e93d0c8e5fe3ec5a241799e2",
+    "baseline/Tile_eval/rev4/tb/tb_promotion_v4.sv": "4b301a1754fbd3ec7bdaa20c5a304ba3f4bdd99f6cdab662dc94062c838e725a",
+    "baseline/Tile_eval/rev4/tb/tb_protocol_v4.sv": "7e83a6e516701e176a5633cec7cbf021ca71882d57af95b2d68ed7112e769d91",
+    "baseline/Tile_eval/rev4/tb/tb_rf8_candidate.sv": "5a49f8c810acd27cd0642237253254438c49323a3a8e662f2c4004f610f23253",
+    "baseline/Tile_eval/rev4/tb/tb_tile_v4.sv": "3eec1428ddbfe2a2ed682f3b49402cd37ec735b2e779b740fc764b5181c1c1ce",
+    "baseline/Tile_eval/rev4/tb/tb_yacc_direct_v4.sv": "71e2ae3666957227834e589d6000f6ff2c6cfcf05f2f68a93394ebc152077603",
+    "baseline/Tile_eval/rev4/tb/tb_yacc_v4.sv": "188b4c8c5e0449d1b95976d106d426d6afdeb41e73597a8896d3e23d9e4f0f64",
+    "baseline/extension/model/upgrade.py": "61f12c01f09cbeedec3f3465d8cf3831dc62781eedbe66a465e9235e71124bfa",
+    "baseline/extension/rtl/arch_upgrade_pkg.sv": "e60577c2a44e23dcbb73a8c08a8b4241c47c23bc2335ce3db94a46daf42b144c",
+    "baseline/extension/rtl/pe4_param_reader.sv": "f907ccc304c8fa180d55272bc86f262d28664290300a09de8172599b34ae0870",
+    "baseline/extension/rtl/pe4_vec_add.sv": "2f722be313544a386968a20ec1eb2713ce78f92ee0a9b3cf3bae8eec8e09dfe0",
+    "baseline/extension/rtl/pe4_vec_bank_port.sv": "aaebfacd7dc0fbd031a54c6dd306067bacf0109c8adb79f5eadffd2348c65508",
+    "baseline/extension/rtl/pe4_vec_codec.sv": "b1b367630d055684d2f69c5af815e7d94155058ff22ebc5b82c3ef16e6fa3413",
+    "baseline/extension/rtl/pe4_yacc_upgrade.sv": "4264da8af57ecb291e453654923543701e095eb739084e70d532e03fe1cef0c4",
+    "baseline/extension/tests/test_upgrade.py": "8edd612657fda77924ca452c5a046f6a66f6ecd6ed1fd1c9e7618fd5a9ea9833",
+    "baseline/extension/tools/check_rtl.py": "5bf108296ee6b15d1c19f87cbfd20540731acdf00fb3f7c2133fbe319831e41d",
+    "baseline/extension/tools/derive_yacc.py": "51d073c368fbb80107d1da7a5eec91ac311099ed1201f76f437383bd4a00e7ae",
+    "baseline/extension/tools/verify.py": "8f679ca1b8bb2784ef8960b78d2504584310fffe50340c540551acc359142220",
+    "docs/ACTIVATION.md": "6a6f716fb6f82d39bb227729ebe2903d91ac2ccc4599668c0fbbeb97de8a6bc3",
+    "docs/CYCLE_MODEL.md": "948619eddff9af8f224000ca50818adf454a08185a744a9114ebca0d9403353c",
+    "docs/tanh-rom.json": "326a78fb80e7cd7c10b678bab7c3cba49fdc45b4bd3116e61d2bac08395820cf",
+    "model/activation.py": "690a2b00a0d99301224596641893a06fb8a202515ec67478285ffd0b0f4289d8",
+    "model/hdma.py": "cff6cbbd49cb2269f826379ec7cf4f7ebab53de909f90ecb4305ad91a9bdafe3",
+    "model/hub.py": "7a95268c43a4f0dc4c67b284607b710a5b69a75627bd83f7b8c3df3132fe3a17",
+    "model/integration.py": "2dc27d6bdfbe649bba926f58475b796ff9628ce48bd63c823480e2599547a6b6",
+    "model/protocol.py": "1dbddb7a18cbe7f5c67dd2d71151462c0c25f14692b867bdf4ac1d551597c2cb",
+    "model/reference.py": "a0c13c03e11695354062e159cd684b4a43049ba28760c8aa5417ee0e1cba359b",
+    "model/tile_cycles.py": "c43fb00115915a0d02b9909853324739a8d7903db4f5c18f337c5d36dfdf7d60",
+    "requirements.txt": "4a8a8e4326be7a6f480ddd6d97474771659a9ae25eb9d6b71f0d8b15be3afef3",
+    "rtl/pe5_act.sv": "abe4593aecd388f66b0766dad2c77164330d77a4e971ec0783954d53b639c073",
+    "rtl/pe5_bus.sv": "f2dddf46c826438482ee46936bca91afc2f2120978d6e4d977a1db5e7c334919",
+    "rtl/pe5_fdiv.sv": "1a5d078a4e8f09c42263d2d04410c608945b0005f35f4b9a855b7a1a815d9bbc",
+    "rtl/pe5_norm.sv": "24331d73cfc8c9933d48abed2d13461784d74d5378789aa14ebf92a951d3a47d",
+    "rtl/pe5_param_reader.sv": "95a21ec335adf632e600b25c4e8f26f4936d920a8ff3c8c49e578182ce20955c",
+    "rtl/pe5_pkg.sv": "f9a8a37393830f27b9afad577b2fc89ec8cc48a44bade939392bfa0e66980325",
+    "rtl/pe5_sched.sv": "7d5b7ed1381b911bfe6e8d0425a11bbca721439367f88f2e358926c6b3e8f152",
+    "rtl/pe5_tanh_rom.hex": "f6e21a3505d5d6f553f226bd15794865c22a31ea052a88cb42db6a1362eb2a55",
+    "rtl/pe5_tanh_rom.sv": "f2906c736108d41712e0345f0143a2fff196193dada41a73037ecec13c52fbf5",
+    "rtl/pe5_vec_bank_port.sv": "d22db26afdd3070f706f03df6ecb1573d61eb196c7afc96c251480e77cc8eff6",
+    "rtl/pe5_vec_codec.sv": "b0b66a65fb959deb2ce127bab43f486b488e28be2672fe63989d1379c3a9343d",
+    "rtl/pe5_vec_link.sv": "cd3f1b2c1cf151823f7490c4efde141e60e48c538e0491354bef1b3b7e1353e5",
+    "rtl/pe5_yacc.sv": "cea8ff4b2782ece98dbbdd58e0fb778fed7767530e7316727effbc4952997a80",
+    "rtl/tile_ffn_v5.sv": "7416d7ee76142367a9f3c0b580fdb153b82d468ebded27e32edee058b91367f2",
+    "scripts/launch_vcs.csh": "ec5829b9fa68deabd915b94650cc282c5a4ba1372a06ffccb0f19db1f15242e5",
+    "scripts/profile_cycles.py": "b64f360a1b14574d645d34c9539ba1f8c5664f71c7c01c0ccdfb765d7ef35e76",
+    "scripts/run_timing.py": "b239058500a8c5693ac7762f1582e4153c19466953c623803334c432e1ad3b80",
+    "scripts/run_vcs.py": "ccbdabdde064465d91f13455119c1668fbb884b90b2fcd6fd86293fed12bd673",
+    "scripts/run_verilator.py": "3fe0844d0018670fb895fb9bc82adbd1c97c2d10df62a3d9770a9777ea001064",
+    "scripts/vcs_worker.csh": "d3a5fc00ab59ffbc1623959419111e72289e7aa9d86d7ea0e765c67e2cc71135",
+    "scripts/verify.py": "2268051740755680472085acf6f84ce9cd062d778e90f44f4586d1401e187020",
+    "source_manifest.json": "1860c5c428884174d33d0a3923a05a9664dc239b2df5c91a6b17d22fd1c11088",
+    "tb/pe5_timing_monitor.sv": "e351c5d077b6fc94e0ee4ec09c589367094f78b00493ad4ba92819355aef6074",
+    "tb/tb_activation_tile_v5.sv": "2c01f821eb06fcee9695667e6c01909b66dd389dc679ba253b4fd51a06f920d6",
+    "tb/tb_activation_v5.sv": "26988545151307dbc5ea0ad4cf25235cf1a0d30894afdc9296bd6f2d7da2370e",
+    "tb/tb_step_v5.sv": "4ed8450887d3a1a68b6744db046a62760612b95fd5ddd6534fb066d28ca6a0a9",
+    "tb/tb_timing_ports_v5.sv": "041476bedc69370e2644d5b5a158962789b84329174704de63fda6f825902be3",
+    "tb/tb_vec_v5.sv": "afc5ed87c0cfe1900a4d660ce97effce25f8888d78ce847f357159a36539eb61",
+    "tests/activation_tile_vectors/checks.txt": "b6de978da1f00a62c1c909c59fcce7e1c4c633607452d13b2a33452fd1302d40",
+    "tests/activation_tile_vectors/expect.txt": "9d504b3d74638aad6150c0420fea4afbc013fc97bf59fc5e71954edace0711bf",
+    "tests/activation_tile_vectors/flits.txt": "d8a20e8cda26582b39d58132b0fe43ccca68a9861d70e0d5dd1536c85bfdb074",
+    "tests/activation_tile_vectors/manifest.json": "eba41f1388fc0c649fc2b6a3c80a979a9c5e9ed2e076c73ff833d4116abaaaf8",
+    "tests/activation_tile_vectors/rram.hex": "011cf6e3c95ab614466ce6c05b0b2a3d52fcd0b3bb3d611c150799a11e6e53f1",
+    "tests/activation_vectors/act.txt": "7bd2cb3366d9695b54480775dcd9712b58144ea024b2b757ad8164cb63da44b3",
+    "tests/activation_vectors/div.txt": "50094f3e528c4c9794fec0bc763cf4887fa29caadc6911690d4d9e88074b6eba",
+    "tests/activation_vectors/manifest.json": "c504063eadd5b6bd0dac8dca550261d6811d124f1311c9f558f4a93eb8611b43",
+    "tests/activation_vectors/tanh.txt": "6dd3fc449e0bb0a41e65ab57010efda919e13fdfd76caf805534112358dc6381",
+    "tests/cycle_environment.json": "ace1cb951e69caeac0290c78a6c05c2aecfb781cb3d513b9cd07e14de4cc289f",
+    "tests/test_activation.py": "c7f7d9a2fac1cacb944ea074efe484daab4f516abd5393ac43e9571ec171de6a",
+    "tests/test_csh_launcher.py": "09f8a2c77747925e0dac1b498db43e23e2431cfa3644b2468f4481eadeab8f52",
+    "tests/test_cycle_cli.py": "01bf5b46c30f0ac1697b40cdd5307645c7602c01b107711610979054acf49630",
+    "tests/test_frozen_inputs.py": "02c29c10f09c45206e4d4a7ad94f1c0d3d868cb6b5d0b73bd9398e2b2adfc8c7",
+    "tests/test_rev5.py": "14354e945268de0383955e9033b153e9f5f43e23d6fa9276efd165d5bee8a35c",
+    "tests/test_tile_cycles.py": "567f076aa07074195d1475922f3046efa5d13788fa282a00f1eda47e26d7e4a6",
+    "tests/test_timing_analysis.py": "92c70ed6ed2c1a8da636923b874c079b70d034fdc9c6c48a79464af2ef51eb27",
+    "tools/activation_control.sv.inc": "16d31815107d54b1a1023e7857797fc33309beb77e3124697ca38274bf8f6c70",
+    "tools/analyze_timing.py": "0a26efbcef2565308009948902890e96bdf196c3d4baa137d1a80adb3857e090",
+    "tools/bootstrap.py": "56ef4acdc99c9388c06847750e17a019f1d3b8c8c1b07db595f155c0ee70fcf0",
+    "tools/check_rtl.py": "af510cc3dbded5b2668e1bea352b34a972da8bddb271a59700f4542bb25a65ec",
+    "tools/check_structure.py": "5ddb7c477fb619d2ecdeb112249799888d4a66da83e21fd6eb9a21ca9a1840ed",
+    "tools/derive_reference.py": "2a36bc3012e5f41e5831b044963f91f5bdbfcb228cad1b7ed71348ff1eb3d34b",
+    "tools/derive_sv.py": "485850debd73b20aa3db74fc601167750dfdff76f284088ed080884b3b628d64",
+    "tools/evaluate_activation_precision.py": "b1e90d9372baeb91fd97d0b188df2735e1fd20b61ed850bdc583f647d7670faf",
+    "tools/freeze_activation_inputs.py": "8b302915d70447e5e78fc1ed1ff3e98891909207591b6c6797047489a0e4e2b8",
+    "tools/frozen_inputs.py": "861f1cc82530c8ee2861f05c60d0c7b9e0ba612e675be145fe2e392fb27f94a6",
+    "tools/gen_activation_bench.py": "8f303d32f5b13efc2494d3883bb2e633c5bdbf036d07dc0c746491e2abdaf506",
+    "tools/gen_activation_tile.py": "e8d83f9f2e725d3118db9d0a44df9ec1602b389e9458b4c5bd18e809c7aa5d75",
+    "tools/gen_activation_vectors.py": "247aff0d4de434d6d63e95d5cfbca32d87452b5fb39d2e02d51f10a11f9d7000",
+    "tools/gen_legacy_bench.py": "56d15f40a569c3f8bc90e2706a013a49aa4513a2bd5291e524851dd1942d6891",
+    "tools/gen_tanh_rom.py": "289cf7041b6b159b0e9fe2f92e26061ad17a6ac410036b8a2932cc6f6b4ae70a",
+    "tools/gen_vectors.py": "a4ed5edc9191259caa1140c7d54b7dacf49ca6a8e66aaf9af0d386f8ea9393e6",
+    "tools/reanalyze_timing.py": "5a756bd7e8445eb284de260ed1b8c7d4ae50ba02234efe8831885d52b029a9cf",
+    "tools/timing_probe.sv.inc": "994557dce6dcdeaf141683e14962b802e7d59c12a101074644fab0cc5f68c6f1",
+    "tools/top_vector.sv.inc": "c629cfae4f741a819b78c45738114d136e1ca76c82d5bf51fac89c8d87335f2a"
+  },
+  "whole_tile_model_calibration": "not_calibrated",
+  "VCS": "not_run",
+  "chip_rtl": "not_run",
+  "synthesis": "not_run"
+}

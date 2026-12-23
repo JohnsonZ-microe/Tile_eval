@@ -4,6 +4,14 @@
 
 **交付状态：固定 ROM 激活 RTL、参考模型和接入规范已实现；模型与静态检查通过，VCS 动态验收尚未完成。** 本轮补充 Verilator 已通过 ACT 单元、完整 Tile 激活、三个 vector Tile 和全矩阵 Rev4 逐周期对照，逐项结果见 [验证状态](docs/VALIDATION.md)。冻结源码保持不变；不能据此宣称 STEP 周期一致、64 Tile 芯片 RTL 已验证或综合/时序已收敛。
 
+## 周期性能模型
+
+新增 Rev4 同级的单 Tile STEP/ACT/ADD/RMSNorm/LayerNorm 周期性能模型，入口为
+`model/tile_cycles.py` 和 `scripts/profile_cycles.py`。外部等待缺失时保留未定项，
+不输出伪精确总周期；原 Rev4 的时序近似仍明确列出。
+使用、延迟表和服务器 `timing` 采集步骤见 [周期模型说明](docs/CYCLE_MODEL.md)。
+组件实测、整 Tile 模型精度和 VCS 动态验收分别记录。
+
 ## 入口
 
 - [设计约束](docs/SPEC.md)

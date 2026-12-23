@@ -20,7 +20,7 @@ def main():
     exe=shutil.which('verilator')
     if not exe:raise RuntimeError('Verilator unavailable')
     result['version']=subprocess.check_output([exe,'--version'],text=True).strip()
-    paths=source_files();sig=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex';tanh=ROOT/'rtl/pe5_tanh_rom.hex'
+    paths=source_files()+[ROOT/'tb/pe5_timing_monitor.sv'];sig=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex';tanh=ROOT/'rtl/pe5_tanh_rom.hex'
     suites=[]
     if a.suite in ('activation','all'):suites.append(('activation','tb_activation_v5',['+ACT_VECTORS='+str(ROOT/'tests/activation_vectors')],[],'REV5_ACTIVATION_PASS'))
     if a.suite in ('activation-tile','all'):suites.append(('activation-tile','tb_activation_tile_v5',['+VECTORS='+str(ROOT/'tests/activation_tile_vectors'),'+CRED_PERIOD=13'],[],'REV5_ACTIVATION_TILE_PASS'))

@@ -2,20 +2,21 @@
 # Run from csh/tcsh; no Bash syntax and no caller-owned REV5_RUN/REV5_LOG.
 set rev5_action = "start"
 if ($#argv > 1) then
-    echo "Usage: csh -f scripts/launch_vcs.csh [start|status|help]"
+    echo "Usage: csh -f scripts/launch_vcs.csh [start|timing|status|help]"
     exit 2
 endif
 if ($#argv == 1) then
     set rev5_action = "$argv[1]"
 endif
 if ("$rev5_action" == "help") then
-    echo "Usage: csh -f scripts/launch_vcs.csh [start|status]"
+    echo "Usage: csh -f scripts/launch_vcs.csh [start|timing|status]"
     echo "start: snapshot local Git HEAD under Products and start full frozen-vector VCS replay"
+    echo "timing: capture port/ACT/Tile latency CSV and analyze measured contracts"
     echo "status: report the last launch using files, independent of shell job tables"
     echo "Optional environment: PRODUCTS_DIR, LOGS_DIR, REV5_PYTHON, REV5_CSH, VCS"
     exit 0
 endif
-if ("$rev5_action" != "start" && "$rev5_action" != "status") then
+if ("$rev5_action" != "start" && "$rev5_action" != "timing" && "$rev5_action" != "status") then
     echo "ERROR: unknown action $rev5_action"
     exit 2
 endif
@@ -46,7 +47,7 @@ if ("$rev5_action" == "status") then
         set rev5_rc = `cat "$rev5_log/exit_code.txt"`
         echo "EXIT_CODE: $rev5_rc"
         if ("$rev5_rc" == "0") then
-            echo "FINISHED: check this run's manifest and all six PASS logs."
+            echo "FINISHED: check this run's manifest and required suite PASS logs."
             exit 0
         endif
         if (-f "$rev5_log/launcher.log") tail -n 30 "$rev5_log/launcher.log"
@@ -141,6 +142,7 @@ if ($status != 0) exit 2
 echo "$rev5_log" >! "$rev5_products/rev5-latest-log.txt"
 echo "$rev5_run" >! "$rev5_products/rev5-latest-run.txt"
 echo "PREPARING" >! "$rev5_log/state.txt"
+echo "$rev5_action" >! "$rev5_log/run-mode.txt"
 echo "RUN: $rev5_run"
 echo "LOG: $rev5_log/launcher.log"
 
@@ -172,7 +174,7 @@ endif
 echo "PREPARED" >! "$rev5_log/state.txt"
 
 # Pass resolved directories as arguments; do not depend on parent shell variables.
-nohup "$rev5_csh" -f "$rev5_root/scripts/vcs_worker.csh" "$rev5_run" "$rev5_log" "$rev5_products/.rev5-vcs.lock" "$rev5_python" < /dev/null >&! "$rev5_log/launcher.log" &
+nohup "$rev5_csh" -f "$rev5_root/scripts/vcs_worker.csh" "$rev5_run" "$rev5_log" "$rev5_products/.rev5-vcs.lock" "$rev5_python" "$rev5_action" < /dev/null >&! "$rev5_log/launcher.log" &
 set rev5_pid = $!
 echo "$rev5_pid" >! "$rev5_log/launcher.pid"
 echo "WORKER_PID: $rev5_pid"
