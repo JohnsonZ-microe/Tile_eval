@@ -1,0 +1,143 @@
+{
+  "schema": "DSV41-TPOT-TRAFFIC-001",
+  "scope": "analysis accounting, no new hardware/GPU/PCIe measurements",
+  "generated_from_worktree": true,
+  "source_parent_commit": "677f909a9ceaf245c11bdd0d4b4d3fbc4408aa36",
+  "runs": [
+    {
+      "report_directory": "D:\\Documents\\ChatGPT\\AF分离数字近存加速器架构设计\\dsv41-tpot-traffic-20261224\\final",
+      "frequency_mhz": 1000,
+      "local_F_ms": 12.728658,
+      "migration_known_cost_ms": 63.948317940894185,
+      "conditional_constant_ms": 74.30798207015981,
+      "Host_F_bytes": 25731984.0,
+      "both_PCIe_legs_bytes": 34126808.0,
+      "full_TPOT_ms": null,
+      "measured_PCIe_bytes": null,
+      "outputs_manifest_sha256": "93b93c8aa83ca7625c824a511151a12a9f501b34399ba730c336153387b3f3ba",
+      "inputs_manifest_sha256": "9c1d1c22532e089c5028e3a8f6daa533ea9bb232a7ceb6ee7a4acc3795c29eb8"
+    },
+    {
+      "report_directory": "D:\\Documents\\ChatGPT\\AF分离数字近存加速器架构设计\\dsv41-tpot-traffic-20261224\\sensitivity-800mhz",
+      "frequency_mhz": 800.0,
+      "local_F_ms": 15.9108225,
+      "migration_known_cost_ms": 67.13048244089418,
+      "conditional_constant_ms": 77.6758865701598,
+      "Host_F_bytes": 25731984.0,
+      "both_PCIe_legs_bytes": 34126808.0,
+      "full_TPOT_ms": null,
+      "measured_PCIe_bytes": null,
+      "outputs_manifest_sha256": "f29401430fc4e7db6e2485addf02642ab2da4966d70d982a8483209d8f8a25a6",
+      "inputs_manifest_sha256": "4481bdcc813245a7dd86fb6d2151f9153ebfa353d4b100a567c0852a53df7ad5"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "checks": [
+      {
+        "check": "accounting",
+        "exit_code": 0,
+        "command": [
+          "C:\\ProgramData\\miniconda3\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic",
+          "-p",
+          "test_analysis.py",
+          "-v"
+        ],
+        "log_sha256": "d07114795fe46f99d80acb31c608f9bb8ae1e84ee5fca9a23be64017623a33c5"
+      },
+      {
+        "check": "gu-mapping",
+        "exit_code": 0,
+        "command": [
+          "C:\\ProgramData\\miniconda3\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "studies/gu_linear_mapping",
+          "-p",
+          "test_mapping.py",
+          "-v"
+        ],
+        "log_sha256": "51c72d9271275f68420b7814a9aee6aef817bdcb79f759bd0f74b42433abffcd"
+      },
+      {
+        "check": "raw-export",
+        "exit_code": 0,
+        "command": [
+          "C:\\ProgramData\\miniconda3\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_gu_export.py",
+          "-v"
+        ],
+        "log_sha256": "f5fcd9af1e092df6d24d9f6989337826af9055da772c24badc84daed5731862c"
+      },
+      {
+        "check": "cycle-model",
+        "exit_code": 0,
+        "command": [
+          "C:\\ProgramData\\miniconda3\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_tile_cycles.py",
+          "-v"
+        ],
+        "log_sha256": "60ccf74c6754218330f8dcf2380f0e6656d53626fed12b95ea4d564efd43722a"
+      },
+      {
+        "check": "frozen-inputs",
+        "exit_code": 0,
+        "command": [
+          "C:\\ProgramData\\miniconda3\\python.exe",
+          "-B",
+          "tools/frozen_inputs.py"
+        ],
+        "log_sha256": "4d353e2b5e4a394d113bd97e587ee7bb3b6334d9fc3f257d7ab5d189a9298bdd"
+      }
+    ],
+    "tests": {
+      "accounting": 12,
+      "mapping": 12,
+      "raw": 8,
+      "cycle": 12,
+      "total": 44
+    },
+    "reports": [
+      "D:\\Documents\\ChatGPT\\AF分离数字近存加速器架构设计\\dsv41-tpot-traffic-20261224\\final",
+      "D:\\Documents\\ChatGPT\\AF分离数字近存加速器架构设计\\dsv41-tpot-traffic-20261224\\sensitivity-800mhz"
+    ],
+    "input_output_hashes": "all_match",
+    "frequency_scaling": "passed",
+    "measured_TPOT": null,
+    "VCS_this_study": "not_run",
+    "whole_chip": "not_run",
+    "weight_quality": "not_run",
+    "scope": "accounting invariants and existing component regression; no new RTL/GPU/PCIe measurements"
+  },
+  "source_hashes": {
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\analyze.py": "dbc0dcc491bfb97400d266d55e0313a798cf4b3ee0a9b784db6ef7150dbb6fee",
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\plot.py": "f57aa8cda568b297d505399aa0259b65145af1b39e96631f993181d907583995",
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\README.md": "39c2c83f1ecbf6c57d93bf2d2c74e6c3b1120a803f621890edc0e201487574f7",
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\report.py": "3e140d8e395c2d6a39a0e2842884361ef27a86da0946f8c7f9930f1774d6ecfc",
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\test_analysis.py": "a8193c86cefdb8e5814cc8c1cf5c4a4481677044b2851bbc648bd6755c47b1ff",
+    "Arch_UPGRADE\\rev5\\studies\\dsv41_tpot_traffic\\verify.py": "6c65a37ec44a2e320ecd4ba47b34efb5cd8cdfbadf4842206f7af7e9f4e9b791"
+  }
+}
