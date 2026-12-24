@@ -55,6 +55,7 @@ module pe5_bus #(parameter logic [6:0] TILE_ID = 7'd16) (
     output logic [23:0] up_sideband,
     output logic up_credit_err,
     output logic credit_stall,
+    input  logic hup_fp32,
     input  logic hup_valid,
     output logic hup_ready,
     input  logic [127:0] hup_payload,
@@ -219,7 +220,7 @@ module pe5_bus #(parameter logic [6:0] TILE_ID = 7'd16) (
                         up_payload <= hup_payload;
                         // UP_SB (LSB-first): type@1:0 src@8:2 tag@16:9
                         // last@17 nphit@19:18 rsvd@23:20
-                        up_sideband <= {4'b0, 2'd0, hup_last,
+                        up_sideband <= {3'b0, hup_fp32, 2'd0, hup_last,
                                         hup_tag, hup_src[6:0], 2'(UP_H)};
                         pay_q <= hup_payload;
                         hup_last_q <= hup_last;

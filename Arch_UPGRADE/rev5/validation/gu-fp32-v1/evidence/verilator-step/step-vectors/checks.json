@@ -1,0 +1,30 @@
+{
+ "errors": [
+  "NUMERIC",
+  "RPGM",
+  "UNSUPPORTED",
+  "CMD_ILLEGAL"
+ ],
+ "sync1_gu": 24,
+ "sync1_d": 24,
+ "expected_err_status": 917508,
+ "flits": 9818,
+ "beats": 877,
+ "scenarios": 24,
+ "y_packets": 60,
+ "suite": "full",
+ "formats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "tokens": [
+  1,
+  2,
+  3,
+  4
+ ]
+}

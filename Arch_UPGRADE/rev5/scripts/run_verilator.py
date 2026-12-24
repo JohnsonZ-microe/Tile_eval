@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools'))
 from check_rtl import source_files
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['activation','activation-tile','vector','step','all'],default='activation')
+    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['activation','activation-tile','vector','step','gu-export','all'],default='activation')
     ap.add_argument('--step-suite',choices=['smoke','legacy','full'],default='full')
     ap.add_argument('--outdir',type=Path,required=True);a=ap.parse_args();out=a.outdir.resolve();out.mkdir(parents=True,exist_ok=False)
     result={'tool':'Verilator','scope':'supplementary single-Tile RTL','status':'running','VCS':'not_run','commands':[],'checks':{},'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
@@ -22,6 +22,9 @@ def main():
     result['version']=subprocess.check_output([exe,'--version'],text=True).strip()
     paths=source_files()+[ROOT/'tb/pe5_timing_monitor.sv'];sig=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex';tanh=ROOT/'rtl/pe5_tanh_rom.hex'
     suites=[]
+    if a.suite in ('gu-export','all'):
+        run([sys.executable,'-B',ROOT/'tools/gen_gu_export.py','--outdir',out/'gu-vectors'],'generate-gu-export')
+        suites.append(('gu-export','tb_gu_export_v5',['+VECTORS='+str(out/'gu-vectors')],[],'REV5_GU_EXPORT_PASS'))
     if a.suite in ('activation','all'):suites.append(('activation','tb_activation_v5',['+ACT_VECTORS='+str(ROOT/'tests/activation_vectors')],[],'REV5_ACTIVATION_PASS'))
     if a.suite in ('activation-tile','all'):suites.append(('activation-tile','tb_activation_tile_v5',['+VECTORS='+str(ROOT/'tests/activation_tile_vectors'),'+CRED_PERIOD=13'],[],'REV5_ACTIVATION_TILE_PASS'))
     if a.suite in ('vector','all'):

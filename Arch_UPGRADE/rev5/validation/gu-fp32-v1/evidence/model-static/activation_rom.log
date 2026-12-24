@@ -1,0 +1,1 @@
+{"contract": "ACT-FIXED-ROM-1", "entries": 2048, "width_bits": 32, "first_bf16": "3980", "last_bf16": "417f", "reference_decimal_digits": 100, "logical_bytes_per_copy": 8192, "tile_copies": 8, "sha256": "f6e21a3505d5d6f553f226bd15794865c22a31ea052a88cb42db6a1362eb2a55"}

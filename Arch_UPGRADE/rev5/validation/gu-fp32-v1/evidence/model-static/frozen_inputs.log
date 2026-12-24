@@ -1,0 +1,17 @@
+{
+  "mode": "frozen_vectors",
+  "ledger": "validation/gu-fp32-v1/inputs.json",
+  "ledger_sha256": "171db4bc07cd4bd5e01bbca0c26476628f5eb3d40f04f7c350502bca909c109b",
+  "numeric_cases": 1191,
+  "fault_scenarios": 7,
+  "source_files_verified": 506,
+  "activation_cases": {
+    "division": 151374,
+    "tanh": 65536,
+    "activation_transactions": 5120,
+    "activation_lanes": 20480,
+    "configurations": 20
+  },
+  "model_and_static_checks": "existing local evidence; not rerun by this path",
+  "dynamic_rtl": "not_implied"
+}

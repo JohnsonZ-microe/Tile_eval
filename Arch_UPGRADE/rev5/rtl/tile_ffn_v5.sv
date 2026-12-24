@@ -91,7 +91,7 @@ module tile_ffn_v5 #(
     logic [31:0] act_g [0:3], act_u [0:3], act_w [0:3];
     logic [15:0] act_gb, act_ub;
     logic [15:0] act_h [0:3];
-    logic hup_valid, hup_last;
+    logic hup_valid, hup_last, hup_fp32;
     logic [127:0] hup_payload;
     logic [7:0] hup_tag;
     logic yacc_load_valid, yacc_commit_trigger, yacc_busy;
@@ -238,7 +238,7 @@ module tile_ffn_v5 #(
         .up_credit(up_credit), .up_valid(up_valid), .up_payload(up_payload),
         .up_sideband(up_sideband), .up_credit_err(up_credit_err),
         .credit_stall(up_crd_stall),
-        .hup_valid(hup_valid), .hup_ready(hup_ready),
+        .hup_fp32(hup_fp32), .hup_valid(hup_valid), .hup_ready(hup_ready),
         .hup_payload(hup_payload), .hup_last(hup_last),
         .hup_src(SRC_ID[7:0]), .hup_tag(hup_tag),
         .ysrc_valid(yb_valid), .ysrc_ready(ysrc_ready),
@@ -351,7 +351,7 @@ module tile_ffn_v5 #(
         .act_cfg(act_cfg), .act_in_valid(act_in_valid), .act_g(act_g), .act_u(act_u),
         .act_w(act_w), .act_out_valid(act_out_valid), .act_h(act_h),
         .act_gb(act_gb), .act_ub(act_ub),
-        .hup_valid(hup_valid), .hup_ready(hup_ready),
+        .hup_fp32(hup_fp32), .hup_valid(hup_valid), .hup_ready(hup_ready),
         .hup_payload(hup_payload), .hup_last(hup_last), .hup_tag(hup_tag),
         .yacc_load_valid(yacc_load_valid), .yacc_load_cen(yacc_load_cen),
         .yacc_load_base(yacc_load_base), .yacc_load_data(yacc_load_data),

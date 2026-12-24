@@ -1,6 +1,7 @@
 """Reproducible Rev5 sharing and top integration. Frozen inputs never edited."""
 from pathlib import Path
 import argparse
+from gu_fp32_sv import extend_sched, extend_bus, extend_top
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'baseline/Tile_eval/rev4/rtl'
 EXT=ROOT/'baseline/extension/rtl'
@@ -104,7 +105,7 @@ def bus():
             end
             // capture source addresses'''
     assert anchor in t
-    return t.replace(anchor,replacement,1)
+    return extend_bus(t.replace(anchor,replacement,1))
 
 def sched():
     t=(BASE/'pe4_sched.sv').read_text(encoding='utf-8').replace('module pe4_sched','module pe5_sched',1)
@@ -162,7 +163,7 @@ def top():
     return t
 
 def derive_all():
-    files={'pe5_sched.sv':sched(),'pe5_yacc.sv':yacc(),'pe5_bus.sv':bus(),'tile_ffn_v5.sv':top()}
+    files={'pe5_sched.sv':extend_sched(sched()),'pe5_yacc.sv':yacc(),'pe5_bus.sv':bus(),'tile_ffn_v5.sv':extend_top(top())}
     for old,new in [('pe4_vec_bank_port','pe5_vec_bank_port'),('pe4_param_reader','pe5_param_reader'),('pe4_vec_codec','pe5_vec_codec')]:
         files[new+'.sv']=(EXT/(old+'.sv')).read_text(encoding='utf-8').replace('pe4_vec_unpack','pe5_vec_unpack').replace('pe4_vec_pack','pe5_vec_pack').replace(old,new)
     return files

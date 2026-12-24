@@ -94,6 +94,7 @@ module pe5_sched #(
     output logic [15:0] act_ub,           // per-column up bias (BF16)
     input  logic act_out_valid,
     input  logic [15:0] act_h [0:3],
+    output logic hup_fp32, // UP_H sideband bit 20
     output logic hup_valid,
     input  logic hup_ready,
     output logic [127:0] hup_payload,
@@ -207,6 +208,9 @@ module pe5_sched #(
                   (w[2][7] == 1'b0) && (w[2][8] == 1'b0) &&
                   (mode[0] == 1'b0) && (mode[1] == 1'b0) &&
                   (r.sblk128 == (r.fmt == 2 || r.fmt == 3));
+        // Mode bit 2 exports the unbiased UP snapshot in FP32. It is not
+        // an FP32 input/weight format and cannot apply affine bias per K chunk.
+        r.legal = r.legal && mode[31:3] == 0 && (!mode[2] || !r.bias_en);
         if (r.fmt == 5) r.legal = r.legal && w[2][4:3] == 2'd3;
         else if (r.fmt == 2) r.legal = r.legal && w[2][4:3] == 2'd2;
         else if (r.fmt == 3 || r.fmt == 4) r.legal = r.legal && w[2][4:3] == 2'd1;
@@ -289,7 +293,11 @@ module pe5_sched #(
     typedef enum logic [2:0] {P_IDLE, P_RUN, P_ACT, P_ACTW, P_HUP, P_DCOMMIT} pstate_t;
     pstate_t pstate;
     logic [5:0] act_c, act_cout;
-    logic [4:0] hup_beat, hup_beats;
+    logic [5:0] hup_beat, hup_beats; // raw mode: up to 36 phits
+    logic [1:0] raw_lane;
+    logic [5:0] raw_col;
+    wire raw_gu = slot[0].valid && ctx_mode[slot[0].ctx_sel][2];
+    assign hup_fp32 = raw_gu;
     logic [31:0] last_hup_pass;
     wire head_retire = (pstate == P_HUP && hup_ready && hup_beat == hup_beats - 1) ||
                        (pstate == P_DCOMMIT && !yacc_busy);
@@ -445,8 +453,13 @@ module pe5_sched #(
     // H_UP payload from the slot
     always_comb begin
         hup_payload = '0;
-        for (int e = 0; e < 8; e++)
-            hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+        if (raw_gu) begin
+            for (int e = 0; e < 4; e++)
+                hup_payload[32*e +: 32] = gu_snap[36+int'(raw_col)+e][raw_lane];
+        end else begin
+            for (int e = 0; e < 8; e++)
+                hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+        end
     end
     assign hup_last = (hup_beat == hup_beats - 1);
     assign hup_tag = last_hup_pass[7:0];
@@ -518,7 +531,7 @@ module pe5_sched #(
             for (int e = 0; e < 144; e++) hup_slot[e] <= 0;
             pstate <= P_IDLE;
             act_c <= 0; act_cout <= 0; hup_beat <= 0; hup_beats <= 0;
-            last_hup_pass <= 0;
+            last_hup_pass <= 0; raw_lane <= 0; raw_col <= 0;
             sync1 <= 0;
             yacc_commit_trigger <= 0;
             hbuf_take <= 0; hbuf_release <= 0;
@@ -729,7 +742,14 @@ module pe5_sched #(
                     cap_tail <= cap_tail + 1;
                     if (kind[0]) begin
                         if (!kind[1]) begin
-                            if (slot[0].bias_en && !bias_gu_valid)
+                            if (raw_gu) begin
+                                // All snapshot NBAs land before the first bus
+                                // handshake. No ACT, H lease or D retirement.
+                                pstate <= P_HUP;
+                                hup_beats <= 6'(slot[0].n_tok) * 6'd9;
+                                hup_beat <= 0; raw_lane <= 0; raw_col <= 0;
+                                last_hup_pass <= slot[0].pass_id;
+                            end else if (slot[0].bias_en && !bias_gu_valid)
                                 pend_act <= 1;    // wait for GU bias ctx
                             else begin
                                 pstate <= P_ACT;
@@ -781,6 +801,10 @@ module pe5_sched #(
                     end
                 end
                 P_HUP: if (hup_ready) begin
+                    if (raw_gu) begin
+                        if (raw_col == 32) begin raw_col <= 0; raw_lane <= raw_lane + 1; end
+                        else raw_col <= raw_col + 4;
+                    end
                     if (hup_beat == hup_beats - 1) begin
                         sync1 <= 1;                       // GU phase DONE
                         slot[0] <= slot[1];
@@ -832,6 +856,15 @@ module pe5_sched #(
                 cbad = (cphase == 2'd2) || (cphase == 2'd3) || (cclass == 2'd3) ||
                        (cntok == 0) || (cntok > 4) || (pl[19:12] != 8'd0) ||
                        (pl[20] != 1'b1) || (pl[21] != 1'b1) || !cp[cctx].legal;
+                // Serialized raw export protects the one GU snapshot and
+                // the shared staging state. No next-phase prefetch is allowed.
+                if (raw_gu || (slot[1].valid && ctx_mode[slot[1].ctx_sel][2])) cbad = 1;
+                if (ctx_mode[cctx][2]) begin
+                    if (cphase != 0 || run_active_any || (|hbuf_owner_valid) || yacc_busy)
+                        cbad = 1;
+                    for (int l=0;l<4;l++)
+                        if (l < cntok && pl[102+40*l +: 32] != 32'h3f800000) cbad = 1;
+                end
                 if (cphase == 2'd2) ev_unsupported <= 1;         // SCAN
                 else if (cbad) ev_cmd_illegal <= 1;
                 else if (slot[0].valid && slot[1].valid) ev_cmd_illegal <= 1;
@@ -900,7 +933,7 @@ module pe5_sched #(
                         exp_idx <= 0;
                     end
                     if (cphase == 1'd0) begin
-                        hbuf_take <= 1;                  // GU owns its h bank
+                        hbuf_take <= !ctx_mode[cctx][2]; // raw GU has no H/D consumer
                         hbuf_bank <= pl[47];
                         hbuf_pass <= cmd_in_pass;
                         hbuf_ntok <= cntok;
@@ -1176,6 +1209,7 @@ module pe5_sched #(
             12'h004: reg_rd_data_c = {24'b0, tile_status_level};
             12'h008: reg_rd_data_c = {10'b0, err_q};
             12'h00c: reg_rd_data_c = {10'b0, alarm_mask_q};
+            12'h014: reg_rd_data_c = 32'h47554631; // GUF1 capability signature
             12'h010: reg_rd_data_c = {24'b0, err_first_bit, err_first_pass};
             default: ;
         endcase

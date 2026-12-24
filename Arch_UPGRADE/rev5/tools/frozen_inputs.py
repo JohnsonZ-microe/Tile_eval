@@ -10,8 +10,8 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 AREAS = ('rtl', 'model', 'tb', 'baseline', 'tools', 'scripts', 'tests')
-EXTRAS = ('source_manifest.json', 'requirements.txt', 'docs/ACTIVATION.md', 'docs/tanh-rom.json', 'docs/CYCLE_MODEL.md')
-LEDGER = 'validation/cycle-model-v2/inputs.json'
+EXTRAS = ('source_manifest.json', 'requirements.txt', 'docs/ACTIVATION.md', 'docs/tanh-rom.json', 'docs/CYCLE_MODEL.md', 'docs/GU_FP32_EXPORT.md', 'docs/SPEC.md')
+LEDGER = 'validation/gu-fp32-v1/inputs.json'
 VECTOR_FILES = ('manifest.json', 'tile0.txt', 'tile1.txt', 'tile63.txt')
 
 

@@ -1,0 +1,75 @@
+                         Chronologic VCS (TM)
+         Version V-2023.12_Full64 -- Wed Dec 23 20:58:49 2026
+
+                    Copyright (c) 1991 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_pkg.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_pkg.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_pkg.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_cpa.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_dot32.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_float.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_probes.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/pe3_round.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev3/rtl/tile_pe_v3.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_act.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_blackbox.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_bus.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_fmul.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_hbuf.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_probes.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_quant.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_sched.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_sram.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_staging.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_yacc.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/pe4_yacc_variants.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/baseline/Tile_eval/rev4/rtl/tile_ffn_v4.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_act.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_bus.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_fdiv.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_norm.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_param_reader.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_sched.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_tanh_rom.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_vec_bank_port.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_vec_codec.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_vec_link.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/pe5_yacc.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/rtl/tile_ffn_v5.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/tb/pe5_timing_monitor.sv'
+Parsing design file '/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/tb/tb_timing_ports_v5.sv'
+Top Level Modules:
+       tb_timing_ports_v5
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+8 modules and 0 UDP read.
+recompiling package pe3_pkg
+recompiling package pe4_pkg
+recompiling package pe5_pkg
+recompiling module pe3_add
+recompiling module pe4_fmul
+recompiling module pe5_yacc
+recompiling module pe5_timing_monitor
+recompiling module tb_timing_ports_v5
+All of 8 modules done
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x /dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/results/vcs-timing-20261223-125846-626737/simv-ports ]; then chmod a-x /dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/results/vcs-timing-20261223-125846-626737/simv-ports; fi
+g++  -o /dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/results/vcs-timing-20261223-125846-626737/simv-ports      -rdynamic  -Wl,-rpath='$ORIGIN'/simv-ports.daidir -Wl,-rpath=./simv-ports.daidir -Wl,-rpath=/usr/eelocal/synopsys/vcs-vv2023.12/linux64/lib -L/usr/eelocal/synopsys/vcs-vv2023.12/linux64/lib  -Wl,-rpath-link=./   objs/amcQw_d.o   _42072_archive_1.so   SIM_l.o       rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lnuma -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/eelocal/synopsys/vcs-vv2023.12/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /usr/eelocal/synopsys/vcs-vv2023.12/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/results/vcs-timing-20261223-125846-626737/simv-ports up to date
+CPU time: .604 seconds to compile + .274 seconds to elab + .126 seconds to link

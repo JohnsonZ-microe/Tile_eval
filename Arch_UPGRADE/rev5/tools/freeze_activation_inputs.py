@@ -13,9 +13,9 @@ def main():
         raise ValueError('ledger must be a new JSON path under validation')
     if p.exists():raise FileExistsError('immutable ledger already exists: '+str(p))
     names=source_paths(ROOT)|{'results/vectors/'+n for n in VECTOR_FILES}
-    record={'contract':'ACT-FIXED-ROM-1','version':2,'snapshot':'REV5-CYCLE-PERFORMANCE-1',
+    record={'contract':'ACT-FIXED-ROM-1','version':3,'snapshot':'GU-RAW-FP32-1',
             'dynamic_rtl':'not_implied',
-            'predecessor':'validation/cycle-model-v1/inputs.json',
+            'predecessor':'validation/cycle-model-v2/inputs.json',
             'files':{n:sha(ROOT/n) for n in sorted(names)}}
     p.parent.mkdir(parents=True,exist_ok=True)
     with p.open('x',encoding='utf-8') as f:json.dump(record,f,indent=2);f.write('\n')

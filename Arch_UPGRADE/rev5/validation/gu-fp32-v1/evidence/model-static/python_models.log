@@ -1,0 +1,71 @@
+test_compressed_tanh_all_codes (test_activation.ActivationTests.test_compressed_tanh_all_codes) ... ok
+test_configuration_boundaries (test_activation.ActivationTests.test_configuration_boundaries) ... ok
+test_division_independent_numpy (test_activation.ActivationTests.test_division_independent_numpy) ... ok
+test_exact_division_midpoints (test_activation.ActivationTests.test_exact_division_midpoints) ... ok
+test_oai_offset_and_situ_sigmoid_order (test_activation.ActivationTests.test_oai_offset_and_situ_sigmoid_order) ... ok
+test_zero_bypass_and_special_values (test_activation.ActivationTests.test_zero_bypass_and_special_values) ... ok
+test_failed_frozen_check_has_completion_and_no_worker (test_csh_launcher.CshLauncherTests.test_failed_frozen_check_has_completion_and_no_worker) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_incomplete_run_is_not_reported_as_success (test_csh_launcher.CshLauncherTests.test_incomplete_run_is_not_reported_as_success) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_lock_rejects_duplicate_before_snapshot (test_csh_launcher.CshLauncherTests.test_lock_rejects_duplicate_before_snapshot) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_missing_vcs_is_explicit_and_does_not_start (test_csh_launcher.CshLauncherTests.test_missing_vcs_is_explicit_and_does_not_start) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_runner_failure_preserves_exit_code_and_logs (test_csh_launcher.CshLauncherTests.test_runner_failure_preserves_exit_code_and_logs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_running_status_and_live_lock (test_csh_launcher.CshLauncherTests.test_running_status_and_live_lock) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_status_without_history_or_vcs (test_csh_launcher.CshLauncherTests.test_status_without_history_or_vcs) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_success_snapshot_and_collected_logs_with_spaces (test_csh_launcher.CshLauncherTests.test_success_snapshot_and_collected_logs_with_spaces) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_timing_mode_passes_frozen_flag_and_records_mode (test_csh_launcher.CshLauncherTests.test_timing_mode_passes_frozen_flag_and_records_mode) ... skipped 'requires Linux and REV5_TEST_CSH'
+test_incomplete_evidence_is_rejected (test_cycle_cli.CycleCliTests.test_incomplete_evidence_is_rejected) ... ok
+test_no_environment_and_explicit_sweep (test_cycle_cli.CycleCliTests.test_no_environment_and_explicit_sweep) ... ok
+test_changed_activation_stimulus_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_activation_stimulus_rejected) ... ok
+test_changed_rtl_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_rtl_rejected) ... ok
+test_changed_stimulus_rejected (test_frozen_inputs.FrozenInputsTests.test_changed_stimulus_rejected) ... ok
+test_new_rtl_module_rejected (test_frozen_inputs.FrozenInputsTests.test_new_rtl_module_rejected) ... ok
+test_real_snapshot_and_staging (test_frozen_inputs.FrozenInputsTests.test_real_snapshot_and_staging) ... ok
+test_add_against_exact_integer_reference (test_gu_export.GuExportTests.test_add_against_exact_integer_reference) ... ok
+test_bad_numeric_and_shape (test_gu_export.GuExportTests.test_bad_numeric_and_shape) ... ok
+test_cycles_require_environment_and_count_export (test_gu_export.GuExportTests.test_cycles_require_environment_and_count_export) ... ok
+test_mapping_boundaries_and_bytes (test_gu_export.GuExportTests.test_mapping_boundaries_and_bytes) ... ok
+test_preserved_cancellation_and_single_final_round (test_gu_export.GuExportTests.test_preserved_cancellation_and_single_final_round) ... ok
+test_reject_bad_packet (test_gu_export.GuExportTests.test_reject_bad_packet) ... ok
+test_reject_unimplemented_commands (test_gu_export.GuExportTests.test_reject_unimplemented_commands) ... ok
+test_transport_all_tokens_and_bits (test_gu_export.GuExportTests.test_transport_all_tokens_and_bits) ... ok
+test_bad_descriptor_waits_behind_prior_work (test_rev5.Dma.test_bad_descriptor_waits_behind_prior_work) ... ok
+test_completion_order_capacity_and_write_fence (test_rev5.Dma.test_completion_order_capacity_and_write_fence) ... ok
+test_header_alias_overflow_and_epoch_reset (test_rev5.Dma.test_header_alias_overflow_and_epoch_reset) ... ok
+test_ring_blocked_until_completion_consumed (test_rev5.Dma.test_ring_blocked_until_completion_consumed) ... ok
+test_ring_wrap_and_legacy_dispatch (test_rev5.Dma.test_ring_wrap_and_legacy_dispatch) ... ok
+test_64_tile_statistics_reordering_and_rounded_scalar (test_rev5.Network.test_64_tile_statistics_reordering_and_rounded_scalar) ... ok
+test_credits_and_barrier (test_rev5.Network.test_credits_and_barrier) ... ok
+test_full_protocol_model_replay (test_rev5.Network.test_full_protocol_model_replay) ... ok
+test_identity_stage_empty_overflow (test_rev5.Network.test_identity_stage_empty_overflow) ... ok
+test_parameter_identity_and_rram_manifest (test_rev5.Network.test_parameter_identity_and_rram_manifest) ... ok
+test_wire_offsets_and_up (test_rev5.Network.test_wire_offsets_and_up) ... ok
+test_aggregation_and_quiescence (test_rev5.Numerics.test_aggregation_and_quiescence) ... ok
+test_banks_lifetime_identity_reset (test_rev5.Numerics.test_banks_lifetime_identity_reset) ... ok
+test_dimension_dtype_opcode_matrix (test_rev5.Numerics.test_dimension_dtype_opcode_matrix) ... ok
+test_independent_norm_constants_and_near_constants (test_rev5.Numerics.test_independent_norm_constants_and_near_constants) ... ok
+test_numerical_errors_invalidate (test_rev5.Numerics.test_numerical_errors_invalidate) ... ok
+test_parameters_padding_and_boundaries (test_rev5.Numerics.test_parameters_padding_and_boundaries) ... ok
+test_subnormal_retained (test_rev5.Numerics.test_subnormal_retained) ... ok
+test_preserved_sources (test_rev5.Provenance.test_preserved_sources) ... ok
+test_act_tuple_selects_latency_and_drives_phase_timeline (test_tile_cycles.StepTimingTests.test_act_tuple_selects_latency_and_drives_phase_timeline) ... ok
+test_all_formats_tokens_and_bias_match_frozen_baseline (test_tile_cycles.StepTimingTests.test_all_formats_tokens_and_bias_match_frozen_baseline) ... ok
+test_slow_inputs_credits_and_multiple_passes (test_tile_cycles.StepTimingTests.test_slow_inputs_credits_and_multiple_passes) ... ok
+test_unknown_environment_has_no_absolute_finish (test_tile_cycles.StepTimingTests.test_unknown_environment_has_no_absolute_finish) ... ok
+test_add_has_no_parameter_or_statistic_work (test_tile_cycles.VectorTimingTests.test_add_has_no_parameter_or_statistic_work) ... ok
+test_all_dtypes_change_only_export_packet_length_without_stalls (test_tile_cycles.VectorTimingTests.test_all_dtypes_change_only_export_packet_length_without_stalls) ... ok
+test_empty_tile_participates_but_never_accesses_ports (test_tile_cycles.VectorTimingTests.test_empty_tile_participates_but_never_accesses_ports) ... ok
+test_ln_and_fusion_use_shared_ports (test_tile_cycles.VectorTimingTests.test_ln_and_fusion_use_shared_ports) ... ok
+test_rms_counts_and_parameter_boundary (test_tile_cycles.VectorTimingTests.test_rms_counts_and_parameter_boundary) ... ok
+test_unknowns_and_release_have_separate_boundaries (test_tile_cycles.VectorTimingTests.test_unknowns_and_release_have_separate_boundaries) ... ok
+test_validation_and_no_mutation_of_caller_environment (test_tile_cycles.VectorTimingTests.test_validation_and_no_mutation_of_caller_environment) ... ok
+test_waits_and_credit_pause_resume (test_tile_cycles.VectorTimingTests.test_waits_and_credit_pause_resume) ... ok
+test_explicit_reset_cancels_only_old_epoch (test_timing_analysis.TimingAnalysisTests.test_explicit_reset_cancels_only_old_epoch) ... ok
+test_microbench_requires_exact_intervals_and_coverage (test_timing_analysis.TimingAnalysisTests.test_microbench_requires_exact_intervals_and_coverage) ... ok
+test_registered_packet_boundaries_and_external_wait (test_timing_analysis.TimingAnalysisTests.test_registered_packet_boundaries_and_external_wait) ... ok
+test_valid_and_backpressure (test_timing_analysis.TimingAnalysisTests.test_valid_and_backpressure) ... ok
+test_wrong_latency_duplicate_missing_and_empty_fail (test_timing_analysis.TimingAnalysisTests.test_wrong_latency_duplicate_missing_and_empty_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 66 tests in 41.428s
+
+OK (skipped=9)

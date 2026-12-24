@@ -1,0 +1,16 @@
+[Rev5] Starting timing capture and component checks.
+compile-ports
+run-ports
+compile-vec0
+run-vec0
+compile-vec1
+run-vec1
+compile-vec63
+run-vec63
+compile-activation-tile
+run-activation-tile
+generate-step
+compile-step
+run-step
+/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/results/vcs-timing-20261223-125846-626737
+[Rev5] EXIT_CODE: 0

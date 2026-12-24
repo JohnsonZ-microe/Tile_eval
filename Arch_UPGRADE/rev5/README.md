@@ -2,7 +2,9 @@
 
 本目录是新的开发入口，顶层为 `tile_ffn_v5`，新增模块采用 `pe5_` 前缀。Rev4 源码、冻结依赖、上一版扩展及其历史结果不作修改。
 
-**交付状态：固定 ROM 激活 RTL、参考模型和接入规范已实现；模型与静态检查通过，VCS 动态验收尚未完成。** 本轮补充 Verilator 已通过 ACT 单元、完整 Tile 激活、三个 vector Tile 和全矩阵 Rev4 逐周期对照，逐项结果见 [验证状态](docs/VALIDATION.md)。冻结源码保持不变；不能据此宣称 STEP 周期一致、64 Tile 芯片 RTL 已验证或综合/时序已收敛。
+**本轮增量：**[GU 原始 FP32 部分和导出](docs/GU_FP32_EXPORT.md) 增加 mode=4；不新增 FP32 MAC，官方 FP32 算子及默认块间合并留 A。新分支资格见 `validation/gu-fp32-v1/qualification.json`，VCS 待执行；下文已通过的 VCS 仅适用于原提交。
+
+**交付状态：固定 ROM 激活 RTL、参考模型和周期性能模型已实现；单 Tile VCS 功能回归及六组时序采集已通过。** 499 个源码/契约和回传 CSV 已在本地复核；594 个向量场景的模型边沿与实测一致。完整 STEP 周期性能模型仍有继承近似，整体保持 `not_calibrated`。逐项证据和范围见 [验证状态](docs/VALIDATION.md)；64 Tile 芯片、实际外部环境延迟及综合/时序尚未验证。
 
 ## 周期性能模型
 
@@ -18,7 +20,8 @@
 - [Norm、HUB、统计网络与 HDMA 接口](docs/INTERFACES.md)
 - [bank 生命周期、资源复用与有限缓冲](docs/BANKS.md)
 - [验证结果与待完成项](docs/VALIDATION.md)
-- [本轮验证证据](validation/activation-v1/evidence/qualification.json)
+- [当前 VCS 回传证据](validation/cycle-model-v2/evidence/vcs-20261223/qualification.json)
+- [激活建设期历史证据](validation/activation-v1/evidence/qualification.json)
 - [迁移前的机器可读历史记录](results/verification.json)
 - [Rev4 来源及冻结哈希](source_manifest.json)
 
@@ -28,12 +31,12 @@
 |---|---|---|
 | 激活 | `pe5_act`、`pe5_fdiv`、`pe5_tanh_rom`、派生 `pe5_sched` | 四 lane II=1，24/64 周期，1.0625 MiB 固定 ROM，无新增 ACT 表 SRAM |
 | 算术共享 | `pe5_yacc` 将原 YACC 加乘输入复用给向量请求，跟踪在途结果 | 展开得到 8 个 FP32 乘法器、16 个 FP32 加法器、2 个 y-bank；额外向量阵列为 0 |
-| 向量控制器 | `pe5_norm`：ADD、两扫描 RMSNorm、三扫描 LayerNorm、参数读取、结果/残差导出 | RTL 与 testbench 静态展开通过；VCS 待测 |
+| 向量控制器 | `pe5_norm`：ADD、两扫描 RMSNorm、三扫描 LayerNorm、参数读取、结果/残差导出 | VCS 三个单 Tile：1191 数值场景、7 个故障场景通过 |
 | Tile 接入 | `pe5_vec_link`、`pe5_bus`、`tile_ffn_v5`；原树物理宽度不变 | 单 Tile 接口和编解码已实现，树节点 RTL 未改造 |
 | 数值基准 | `model/reference.py`、独立标量参考测试 | 逐步 FP32 舍入；保留 subnormal；有限输入契约 |
 | HUB / 统计 | `model/hub.py`、`model/integration.py` | 64 槽、位图、身份与阶段检查、固定归约、协议重放模型测试 |
 | HDMA | `model/hdma.py` | 64 B ING、版本化 128 B 向量头、32 B EGR、完成顺序与写回检查模型 |
-| STEP 回归 | `tb/tb_step_v5.sv` | 复用原 Rev4 bench，加入 Rev4 shadow 逐周期对照；**未运行 VCS** |
+| STEP 回归 | `tb/tb_step_v5.sv` | VCS 六格式 × 1–4 token、48 phase 的 Rev4 shadow 逐周期对照通过 |
 
 两块 bank 均由向量操作独占。首版每 Tile 一次一个 token/group、一行一个算术请求，不做 STEP/Norm 重叠，也不将旧 STEP 的矩阵形状扩展为通用 Linear。
 

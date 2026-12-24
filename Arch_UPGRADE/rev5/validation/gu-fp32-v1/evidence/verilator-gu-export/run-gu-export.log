@@ -1,0 +1,5 @@
+REV5_GU_EXPORT_PASS beats=180 probes=7 stalls=2352
+- /tmp/rev5-gu-clean-ztgvi_m6/repo/tb/tb_gu_export_v5.sv:137: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 725us; walltime 90.631 s; speed 8.006 us/s
+- Verilator: cpu 90.560 s on 1 threads; alloced 147 MB

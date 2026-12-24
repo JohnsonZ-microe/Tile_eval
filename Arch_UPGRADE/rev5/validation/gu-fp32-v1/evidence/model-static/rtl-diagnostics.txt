@@ -1,0 +1,1899 @@
+baseline\Tile_eval\rev3\rtl\pe3_pkg.sv:40:17: warning: 'case' missing 'default' label [-Wcase-default]
+                case (code[2:0])
+                ^~~~
+baseline\Tile_eval\rev3\rtl\pe3_pkg.sv:54:26: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+                    if ((magnitude >> index) != 0) leading = index;
+                         ^~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_pkg.sv:64:30: warning: logical right shift of signed type 'integer' may have been intended to be an arithmetic shift [-Wsigned-logical-shift]
+                        if ((magnitude >> index) != 0) leading = index;
+                             ^~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_pkg.sv:92:49: warning: arithmetic between operands of different types ('logic[24:0]' and 'logic') [-Warith-op-mismatch]
+            rounded = {1'b0, significand[26:3]} +
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+  in 51 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.sum_adder
+baseline\Tile_eval\rev3\rtl\pe3_cpa.sv:23:40: warning: generate block is unnamed [-Wunnamed-generate]
+            if (origin == block_index) assign terms[origin]=generate_reg[origin];
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 51 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.sum_adder
+baseline\Tile_eval\rev3\rtl\pe3_cpa.sv:24:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign terms[origin]=generate_reg[origin] && (&propagate_reg[block_index:origin+1]);
+                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_dot32.sv:63:67: warning: arithmetic between operands of different types ('logic[7:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+                products[element] <= special ? 12'b0 : weight_sig * activation_sig;
+                                                       ~~~~~~~~~~ ^ ~~~~~~~~~~~~~~
+  in 2 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot
+baseline\Tile_eval\rev3\rtl\pe3_dot32.sv:99:33: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .result(partial_value),.commit_value());
+                                ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit
+baseline\Tile_eval\rev3\rtl\pe3_float.sv:19:102: warning: arithmetic between operands of different types ('logic signed[11:0]' and 'logic signed[10:0]') [-Warith-op-mismatch]
+                exponent_reg<=(value[30:23] == 0 ? -12'sd149 : $signed({4'b0,value[30:23]})-12'sd150)+amount;
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit
+baseline\Tile_eval\rev3\rtl\pe3_float.sv:28:100: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(special_reg),.exceptional(exceptional_reg),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                                   ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u.columns[0].lanes[0].scale_unit.multiply_unit
+baseline\Tile_eval\rev3\rtl\pe3_float.sv:87:108: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(special_pipe[3]),.exceptional(exceptional_pipe[3]),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                                           ^~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_probes.sv:9:88: warning: output port 'exact_sum' is explicitly connected to nothing [-Wempty-output-connection]
+        .activations(activations),.out_valid(out_valid),.partial_value(partial_value),.exact_sum(),.exact_valid());
+                                                                                       ^~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_probes.sv:9:101: warning: output port 'exact_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .activations(activations),.out_valid(out_valid),.partial_value(partial_value),.exact_sum(),.exact_valid());
+                                                                                                    ^~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_probes.sv:21:83: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+        .special(1'b0),.exceptional(32'b0),.out_valid(out_valid),.result(result),.commit_value());
+                                                                                  ^~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:8:27: warning: generate block is unnamed [-Wunnamed-generate]
+        if (leaf < WIDTH) assign present[PAD+leaf] = magnitude[leaf];
+                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:9:14: warning: generate block is unnamed [-Wunnamed-generate]
+        else assign present[PAD+leaf] = 1'b0;
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:51:44: warning: arithmetic between operands of different types ('logic signed[12:0]' and 'logic signed[11:0]') [-Warith-op-mismatch]
+        top_exp=$signed({4'b0,leading_reg})+quantum_reg;
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u.columns[0].lanes[0].scale_unit.shift_unit.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:53:38: warning: useless cast from 'logic[26:0]' to the same type [-Wuseless-cast]
+        if (!right_reg) normalized=27'(extended_reg << amount_reg);
+                                   ~~^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:54:29: warning: comparison of differently signed types ('logic[12:0]' and 'int') [-Wsign-compare]
+        else if (amount_reg >= WORK_W) normalized={26'b0,|extended_reg};
+                 ~~~~~~~~~~ ^~ ~~~~~~
+  in 5 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:82:29: warning: implicit conversion changes signedness from 'logic signed[12:0]' to 'logic[12:0]' [-Wsign-conversion]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                          ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:82:46: warning: useless cast from 'logic signed[12:0]' to the same type [-Wuseless-cast]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                                           ~~^ ~~~~~~~~~
+  in 5 instances, e.g. tb_activation_tile_v5.dut.pe_u.columns[2].lanes[0].dot.rounding
+baseline\Tile_eval\rev3\rtl\pe3_round.sv:82:63: warning: useless cast from 'logic signed[12:0]' to the same type [-Wuseless-cast]
+                amount_reg<=distance < 0 ? 13'(-distance) : 13'(distance);
+                                                            ~~^ ~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:73:29: warning: generate block is unnamed [-Wunnamed-generate]
+            if (column < 4) assign code8 = {8'b0, weight_capture[(column*32+element)*8 +: 8]};
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:74:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign code8 = 0;
+                 ^~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:75:29: warning: generate block is unnamed [-Wunnamed-generate]
+            if (column < 2) assign code16 = weight_capture[(column*32+element)*16 +: 16];
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:76:18: warning: generate block is unnamed [-Wunnamed-generate]
+            else assign code16 = 0;
+                 ^~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:94:58: warning: output port 'exact_sum' is explicitly connected to nothing [-Wempty-output-connection]
+                .partial_value(partials[column][lane]), .exact_sum(), .exact_valid());
+                                                         ^~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:94:72: warning: output port 'exact_valid' is explicitly connected to nothing [-Wempty-output-connection]
+                .partial_value(partials[column][lane]), .exact_sum(), .exact_valid());
+                                                                       ^~~~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:112:44: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+                .right_value(scaled_reg), .out_valid(), .result(), .commit_value(committed[column][lane]));
+                                           ^~~~~~~~~
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:112:58: warning: output port 'result' is explicitly connected to nothing [-Wempty-output-connection]
+                .right_value(scaled_reg), .out_valid(), .result(), .commit_value(committed[column][lane]));
+                                                         ^~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:120:28: warning: comparison of differently signed types ('integer' and 'logic[3:0]') [-Wsign-compare]
+                if (column < metadata[0].ncols && (metadata[0].fmt == 0 || metadata[0].fmt == 1) &&
+                    ~~~~~~ ^ ~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:176:77: warning: implicit conversion changes signedness from 'logic signed[7:0]' to 'logic[7:0]' [-Wsign-conversion]
+                out_col_mask <= metadata[COMMIT_DELAY-1].errors[1] ? 8'b0 : 8'((1 << metadata[COMMIT_DELAY-1].ncols)-1);
+                                                                   ~        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.pe_u
+baseline\Tile_eval\rev3\rtl\tile_pe_v3.sv:180:75: warning: comparison of differently signed types ('integer' and 'logic[3:0]') [-Wsign-compare]
+                        if (!metadata[COMMIT_DELAY-1].errors[1] && column < metadata[COMMIT_DELAY-1].ncols && metadata[COMMIT_DELAY-1].mask[lane]) begin
+                                                                   ~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_act.sv:59:57: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addg_v[t]), .result(addg_r[t]), .commit_value());
+                                                        ^~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_act.sv:62:57: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addu_v[t]), .result(addu_r[t]), .commit_value());
+                                                        ^~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_act.sv:77:39: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(g2_d2[t]), .b(sq[t]), .out_valid(), .result(m1[t]));
+                                      ^~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_act.sv:79:40: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(m1[t]), .b(u2p[5][t]), .out_valid(), .result(m2[t]));
+                                       ^~~~~~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:100:42: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+    wire fifo_we = xfifo_push && (fcount != XFIFO_DEPTH);
+                                  ~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:129:38: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+            if (xfifo_push && fcount == XFIFO_DEPTH) begin
+                              ~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:164:23: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+            credit <= 3'(int'(credit) - int'(beat_fire) +
+                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:213:65: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        hup_tag, hup_src[6:0], 2'(UP_H)};
+                                                               ~^ ~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:225:42: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        2'(UP_Y)};
+                                        ~^ ~~~~
+  in instance: tb_step_v5.golden.bus_u
+baseline\Tile_eval\rev4\rtl\pe4_bus.sv:235:63: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        st_tag, st_src[6:0], 2'(UP_STATUS)};
+                                                             ~^ ~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:57:43: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                prod <= (ra[30:23] == 0 ? {1'b0, ra[22:0]} : {1'b1, ra[22:0]}) *
+                     ~~                   ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:57:62: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                prod <= (ra[30:23] == 0 ? {1'b0, ra[22:0]} : {1'b1, ra[22:0]}) *
+                     ~~                                      ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:58:43: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                        (rb[30:23] == 0 ? {1'b0, rb[22:0]} : {1'b1, rb[22:0]});
+                                          ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:58:62: warning: implicit conversion expands from 24 to 48 bits [-Wwidth-expand]
+                        (rb[30:23] == 0 ? {1'b0, rb[22:0]} : {1'b1, rb[22:0]});
+                                                             ^~~~~~~~~~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:93:18: warning: implicit conversion truncates from 32 to 13 bits [-Wwidth-trunc]
+            te = ev + msb;  // int + signed[12:0]; msb is 0..47, fits in 13b
+               ~ ^~~~~~~~
+  in instance: pe4_act_probe.dut.roms[0].mul1
+baseline\Tile_eval\rev4\rtl\pe4_fmul.sv:93:21: warning: arithmetic between operands of different types ('logic signed[12:0]' and 'int') [-Warith-op-mismatch]
+            te = ev + msb;  // int + signed[12:0]; msb is 0..47, fits in 13b
+                 ~~ ^ ~~~
+  in instance: tb_activation_tile_v5.dut.hbuf_u
+baseline\Tile_eval\rev4\rtl\pe4_hbuf.sv:71:17: warning: arithmetic between operands of different types ('int' and 'logic[2:0]') [-Warith-op-mismatch]
+        wbe_c[32*wr_lane +: 32] = ~32'b0;
+              ~~^~~~~~~~
+  in instance: tb_activation_tile_v5.dut.hbuf_u
+baseline\Tile_eval\rev4\rtl\pe4_hbuf.sv:73:20: warning: arithmetic between operands of different types ('int' and 'logic[2:0]') [-Warith-op-mismatch]
+        wdata_c[256*wr_lane +: 256] = wr_q;
+                ~~~^~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:21:36: warning: generate block is unnamed [-Wunnamed-generate]
+    for (genvar t = 0; t < 4; t++) begin
+                                   ^~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:43:42: warning: output port 'out_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_q(out_q), .out_se(out_se), .out_tag(), .err_nonfinite(err_nonfinite));
+                                         ^~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:56:36: warning: generate block is unnamed [-Wunnamed-generate]
+    for (genvar l = 0; l < 4; l++) begin
+                                   ^~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:66:37: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_busy(commit_busy), .commit_rd_active(), .commit_bank_id(),
+                                    ^~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:66:58: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_busy(commit_busy), .commit_rd_active(), .commit_bank_id(),
+                                                         ^~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:67:10: warning: output port 'drain_yield' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_yield(),
+         ^~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:70:33: warning: output port 'drain_illegal' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_last_seg(1'b0), .drain_illegal(), .v0_drain(),
+                                ^~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:70:51: warning: output port 'v0_drain' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_last_seg(1'b0), .drain_illegal(), .v0_drain(),
+                                                  ^~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:71:10: warning: output port 'yb_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+         ^~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:71:40: warning: output port 'yb_payload' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+                                       ^~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:71:55: warning: output port 'yb_last' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_valid(), .yb_ready(1'b0), .yb_payload(), .yb_last(),
+                                                      ^~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:72:10: warning: output port 'yb_segment' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_segment(), .yb_tag());
+         ^~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_probes.sv:72:25: warning: output port 'yb_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .yb_segment(), .yb_tag());
+                        ^~~~~~
+  in instance: pe4_quant_probe.dut
+baseline\Tile_eval\rev4\rtl\pe4_quant.sv:103:45: warning: implicit conversion changes signedness from 'logic signed[7:0]' to 'logic[7:0]' [-Wsign-conversion]
+                scale_s1 <= nf_q ? 8'd247 : 8'(e_sel_q + 12'sd127);
+                                 ~          ^~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:179:19: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.ncols = 4'(nc);
+                ~ ^~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:181:17: warning: implicit conversion changes signedness from 'logic signed[16:0]' to 'logic[16:0]' [-Wsign-conversion]
+        r.nkb = 17'(nkb);
+              ~ ^~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:182:21: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+        r.ngroups = 6'((COLS_GU + nc - 1) / nc);
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:184:20: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+        r.period = 3'(per);
+                 ~ ^~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:188:16: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.sw = 4'(swd);
+             ~ ^~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:191:22: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.gu_words = 16'(guw);
+                   ~ ^~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:192:21: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.d_words = 16'(dwv);
+                  ~ ^~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:201:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:201:61: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                                                ~~~~~~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:202:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:202:63: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                                                  ~~~~~~~~~~~ ^~ ~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:368:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[0] + iss[0].off)) :
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:370:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[1] + iss[1].off));
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:389:63: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~^~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:389:75: warning: arithmetic between operands of different types ('logic[5:0]' and 'int') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:389:77: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                                          ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:392:36: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+    assign pe_col_base = 7'(head.g * head.ncols);
+                            ~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:395:21: warning: implicit conversion expands from 27 to 32 bits [-Wwidth-expand]
+    assign pe_tag = {slot[head.slot].pass_id, head.phase, head.kb, head.g, 4'b0};
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:445:59: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                               ~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:445:61: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                                          ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:469:27: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                ~~~~~~~~~ ^ ~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:469:47: warning: arithmetic between operands of different types ('logic[3:0]' and 'bit signed[3:0]') [-Warith-op-mismatch]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                                        ~~~~~ ^ ~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:472:25: warning: comparison of differently signed types ('logic[31:0]' and 'bit signed[5:0]') [-Wsign-compare]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                ~~~~~~~ ^ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:472:50: warning: arithmetic between operands of different types ('logic[5:0]' and 'bit signed[5:0]') [-Warith-op-mismatch]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                                             ~~~ ^ ~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:475:29: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.kb = s.kb + 17'(1);
+                       ~~~~ ^ ~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:476:36: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                             ~~~~  ^ ~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:476:38: warning: implicit conversion changes signedness from 'bit signed[16:0]' to 'logic[31:0]' [-Wsign-conversion]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                                     ^~~~~~~~~~~  ~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:480:23: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+        s.off = s.off + 17'(1);
+                ~~~~~ ^ ~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:562:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[0].phase;
+                                       ~~ ^~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:570:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups0);
+                                         ~~ ^~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:588:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[1].phase;
+                                       ~~ ^~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:596:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups1);
+                                         ~~ ^~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:654:45: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~^~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:654:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                            ~^~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:654:51: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:654:53: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                                  ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:654:55: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~~~~~ ^ ~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:656:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:656:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:656:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:656:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:661:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:661:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:661:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:661:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:664:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:664:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:664:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:664:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:713:61: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                            ~~~~~~~~~~~~~~~ ^ ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:713:63: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                                            ~ ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:735:50: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                                last_hup_pass <= slot[0].pass_id;
+                                              ~~ ^~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:753:34: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                last_hup_pass <= slot[0].pass_id;
+                              ~~ ^~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:771:42: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ^    ~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:771:47: warning: arithmetic between operands of different types ('int' and 'logic[5:0]') [-Warith-op-mismatch]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ~~~~ ^ ~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:773:42: warning: implicit conversion truncates from 32 to 5 bits [-Wwidth-trunc]
+                            hup_beats <= (6'(slot[0].n_tok) * 36 + 7) / 8;
+                                      ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:919:55: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+                        (xfifo_out_idx == (exp_kind ? {7'b0, exp_grp}
+                                       ~~             ^~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:920:55: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+                                                    : exp_idx_full)) &&
+                                                      ^~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1003:42: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~             ^~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1003:60: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~                               ^~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1004:53: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+    wire xs_writable = (exp_grp <= 1) || (gu_iss_kb >= 17'(64*(int'(exp_grp)-1)));
+                                          ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1006:34: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+                      (gu_iss_kb >= 17'(2*int'(exp_out_idx) - 2));
+                       ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1011:31: warning: useless cast from 'logic[10:0]' to the same type [-Wuseless-cast]
+    wire [10:0] quant_tag = 11'({hsel, quant_lane, quant_idx});
+                            ~~^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1096:39: warning: implicit conversion changes signedness from 'logic signed[4:0]' to 'logic[4:0]' [-Wsign-conversion]
+                    err_first_bit_n = 5'(b);
+                                    ~ ^~~~~
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1169:31: warning: if statement has empty body (put the semicolon on a separate line to silence this warning) [-Wempty-body]
+        if (reg_wr_addr == 0) ;   // no-op guard
+                              ^
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1175:38: warning: implicit conversion truncates from 37 to 32 bits [-Wwidth-trunc]
+            12'h010: reg_rd_data_c = {24'b0, err_first_bit, err_first_pass};
+                                   ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1179:42: warning: implicit conversion changes signedness from 'bit signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+            if (reg_rd_addr == 12'h020 + 12'(4*i)) reg_rd_data_c = cnt[i];
+                            ~~           ^~~~~~~~
+  in instance: tb_step_v5.golden.sched_u
+baseline\Tile_eval\rev4\rtl\pe4_sched.sv:1190:32: warning: implicit conversion truncates from 9 to 8 bits [-Wwidth-trunc]
+    assign tile_status_level = {run_active_any, xfifo_empty, pstate[2:0],
+                             ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.rram_u
+baseline\Tile_eval\rev4\rtl\pe4_sram.sv:107:36: warning: comparison of differently signed types ('logic[1:0]' and 'bit signed[1:0]') [-Wsign-compare]
+    assign rd_ready = (outstanding < 2'(RRAM_CREDITS));
+                       ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.rram_u
+baseline\Tile_eval\rev4\rtl\pe4_sram.sv:121:35: warning: comparison of differently signed types ('logic[20:0]' and 'int') [-Wsign-compare]
+                else if (sim_addr < WORDS) mem[sim_addr] <= sim_data;
+                         ~~~~~~~~ ^ ~~~~~
+  in 5 instances, e.g. tile_ffn_probe.dut.rram_u
+baseline\Tile_eval\rev4\rtl\pe4_sram.sv:134:28: warning: implicit conversion changes signedness from 'logic signed[1:0]' to 'logic[1:0]' [-Wsign-conversion]
+            outstanding <= 2'(int'(outstanding) + delta);
+                        ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.stg_u
+baseline\Tile_eval\rev4\rtl\pe4_staging.sv:29:42: warning: comparison of differently signed types ('logic signed[2:0]' and 'logic[2:0]') [-Wsign-compare]
+            .clk(clk), .we(wr_x && 3'(t) == wr_lane), .wbe('1),
+                                   ~~~~~ ^~ ~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.stg_u
+baseline\Tile_eval\rev4\rtl\pe4_staging.sv:32:40: warning: output port 'rvalid' is explicitly connected to nothing [-Wempty-output-connection]
+            .rdata(xq[512*t +: 512]), .rvalid());
+                                       ^~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.stg_u
+baseline\Tile_eval\rev4\rtl\pe4_staging.sv:36:43: warning: comparison of differently signed types ('logic signed[2:0]' and 'logic[2:0]') [-Wsign-compare]
+            .clk(clk), .we(wr_xs && 3'(t) == wr_lane), .wbe('1),
+                                    ~~~~~ ^~ ~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.stg_u
+baseline\Tile_eval\rev4\rtl\pe4_staging.sv:39:41: warning: output port 'rvalid' is explicitly connected to nothing [-Wempty-output-connection]
+            .rdata(xsq[512*t +: 512]), .rvalid());
+                                        ^~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.stg_u
+baseline\Tile_eval\rev4\rtl\pe4_staging.sv:56:52: warning: arithmetic between operands of different types ('integer' and 'logic[31:0]') [-Warith-op-mismatch]
+            assign xs_data[8*mt +: 8] = xsq[512*mt + 8*kb_qq[5:0] +: 8];
+                                            ~~~~~~ ^ ~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:84:42: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(mul_a[c]), .b(mul_b[c]), .out_valid(), .result(mul_r[c]));
+                                         ^~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:88:58: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addb_vo[c]), .result(addb_r[c]), .commit_value());
+                                                         ^~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:92:56: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(add_vo[c]), .result(add_r[c]), .commit_value());
+                                                       ^~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:125:57: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                              ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:125:59: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                                        ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:127:43: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:127:45: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                          ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:159:50: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                    if (load_cen[c] && load_base + c < 80)
+                                       ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:159:52: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (load_cen[c] && load_base + c < 80)
+                                                 ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:161:44: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                 ~~~~~~~~~ ^ ~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:161:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                           ~ ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:162:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (cstate)
+            ^~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:181:31: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                    craddr <= 10'(10 * int'(cur_slot) + int'(row_sel));
+                           ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:200:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr1 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:205:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr0 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:248:12: warning: implicit net 'yield_stall' created [-Wimplicit-net]
+    assign yield_stall = drain_yield;
+           ^
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:264:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (dstate)
+            ^~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:278:38: warning: implicit conversion truncates from 32 to 7 bits [-Wwidth-trunc]
+                        drow_last <= (drain_col_start + drain_count - 1) >> 3;
+                                  ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:291:35: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                        draddr <= 10'(10 * int'(dslot) + int'(drow));
+                               ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in 2 instances, e.g. pe4_yacc_direct.core
+baseline\Tile_eval\rev4\rtl\pe4_yacc.sv:300:35: warning: implicit conversion truncates from 10 to 8 bits [-Wwidth-trunc]
+                            col = {drow, 3'(c)};
+                                ~ ^~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:192:10: warning: output port 'busy' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+         ^~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:192:45: warning: output port 'out_done' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                            ^~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:192:58: warning: output port 'out_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                                         ^~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:193:10: warning: output port 'out_token_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+         ^~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:193:29: warning: output port 'out_col_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+                            ^~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:194:40: warning: output port 'out_error' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_results(pe_out_results), .out_error(), .error_sticky(pe_err_sticky),
+                                       ^~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:195:41: warning: output port 'rd_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                        ^~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:195:54: warning: output port 'rd_data' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                                     ^~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:208:10: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+         ^~~~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:208:31: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+                              ^~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:220:10: warning: output port 'err_pulse' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+         ^~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:220:24: warning: output port 'err_idx' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+                       ^~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:274:25: warning: output port 'run_active_any' is explicitly connected to nothing [-Wempty-output-connection]
+        .sync1(sync1), .run_active_any(),
+                        ^~~~~~~~~~~~~~
+baseline\Tile_eval\rev4\rtl\tile_ffn_v4.sv:275:37: warning: output port 'tile_status_level' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_status(err_status_q), .tile_status_level(),
+                                    ^~~~~~~~~~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:32:92: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .left_value(gr[t]),.right_value({gbr,16'b0}),.out_valid(av[t]),.result(ag[t]),.commit_value());
+                                                                                           ^~~~~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:34:92: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .left_value(ur[t]),.right_value({ubr,16'b0}),.out_valid(uv[t]),.result(au[t]),.commit_value());
+                                                                                           ^~~~~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:36:37: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(qg[t]),.b(cfg_q[0]),.out_valid(),.result(ar[t]));
+                                    ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:38:37: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(qg[t]),.b(cfg_q[6]),.out_valid(),.result(dg[t]));
+                                    ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:40:37: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(qu[t]),.b(cfg_q[7]),.out_valid(),.result(du[t]));
+                                    ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:45:37: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(tg[t]),.b(cfg_q[6]),.out_valid(),.result(gs[t]));
+                                    ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:47:37: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(tu[t]),.b(cfg_q[7]),.out_valid(),.result(us[t]));
+                                    ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:50:14: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(),.result(up_offset[t]),.commit_value());
+             ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:50:49: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(),.result(up_offset[t]),.commit_value());
+                                                ^~~~~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:52:72: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(legacy?gd[1][t]:gsd[6][t]),.b(legacy?sig[t]:sd[35][t]),.out_valid(),.result(m1[t]));
+                                                                       ^~~~~~~~~
+  in 4 instances, e.g. tb_activation_tile_v5.dut.act_i
+rtl\pe5_act.sv:54:53: warning: output port 'out_valid' is explicitly connected to nothing [-Wempty-output-connection]
+            .a(m1[t]),.b(legacy?ud[5][t]:bd[3][t]),.out_valid(),.result(m2[t]));
+                                                    ^~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:107:42: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+    wire fifo_we = xfifo_push && (fcount != XFIFO_DEPTH);
+                                  ~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:136:38: warning: comparison of differently signed types ('logic[7:0]' and 'int') [-Wsign-compare]
+            if (xfifo_push && fcount == XFIFO_DEPTH) begin
+                              ~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:171:23: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+            credit <= 3'(int'(credit) - int'(beat_fire) +
+                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:224:65: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        hup_tag, hup_src[6:0], 2'(UP_H)};
+                                                               ~^ ~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:236:42: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        2'(UP_Y)};
+                                        ~^ ~~~~
+  in instance: tb_activation_tile_v5.dut.bus_u
+rtl\pe5_bus.sv:246:63: warning: useless cast from 'logic[1:0]' to the same type [-Wuseless-cast]
+                                        st_tag, st_src[6:0], 2'(UP_STATUS)};
+                                                             ~^ ~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:87:36: warning: arithmetic between operands of different types ('logic[31:0]' and 'bit signed[31:0]') [-Warith-op-mismatch]
+    assign offset_calc = width_calc*32'(TILE_INDEX);
+                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:87:39: warning: useless cast from 'int' to the same type [-Wuseless-cast]
+    assign offset_calc = width_calc*32'(TILE_INDEX);
+                                    ~~^ ~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:94:29: warning: comparison of differently signed types ('logic[7:0]' and 'bit signed[7:0]') [-Wsign-compare]
+        header_ok = cmd.tile==8'(TILE_INDEX) && cmd.d>0 && cmd.d<=327680 &&
+                    ~~~~~~~~^~~~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:102:28: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+            cmd.param_limit<=RRAM_WORDS && cmd.param_limit<=32'h200000 &&
+            ~~~~~~~~~~~~~~~^~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:111:64: warning: arithmetic between operands of different types ('logic[15:0]' and 'logic[12:0]') [-Warith-op-mismatch]
+    assign lanes = cfg.count>offset+13'd8 ? 4'd8 : 4'(cfg.count-offset);
+                                                      ~~~~~~~~~^~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:118:18: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+            if (i<lanes) begin
+                ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:145:36: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+        for (int i=0;i<8;i++) if (i<lanes) bank_req_be[4*i +: 4]=4'hf;
+                                  ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:154:50: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+                A_CENTER_SCAN,A_CENTER_OUT: if (i<lanes) begin math_req_a[32*i +: 32]=row_value[32*i +: 32]; math_req_b[32*i +: 32]={~mean_value[31],mean_value[30:0]}; end
+                                                ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:160:30: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+                A_SCALE: if(i<lanes) begin math_req_op=0; math_req_a[32*i +: 32]=row_value[32*i +: 32]; math_req_b[32*i +: 32]=scale_value; end
+                            ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:161:30: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+                A_GAMMA: if(i<lanes) begin math_req_op=0; math_req_a[32*i +: 32]=row_value[32*i +: 32]; math_req_b[32*i +: 32]=gamma_word[32*(int'(offset[4:0])+i) +: 32]; end
+                            ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:162:29: warning: comparison of differently signed types ('int' and 'logic[3:0]') [-Wsign-compare]
+                A_BETA: if(i<lanes) begin math_req_a[32*i +: 32]=row_value[32*i +: 32]; math_req_b[32*i +: 32]=beta_word[32*(int'(offset[4:0])+i) +: 32]; end
+                           ~^~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:169:30: warning: arithmetic between operands of different types ('logic[15:0]' and 'logic[12:0]') [-Warith-op-mismatch]
+        param_count=cfg.count-offset>=32 ? 13'd32 : 13'(cfg.count-offset);
+                    ~~~~~~~~~^~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut.norm_u
+rtl\pe5_norm.sv:169:66: warning: arithmetic between operands of different types ('logic[15:0]' and 'logic[12:0]') [-Warith-op-mismatch]
+        param_count=cfg.count-offset>=32 ? 13'd32 : 13'(cfg.count-offset);
+                                                        ~~~~~~~~~^~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:183:19: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.ncols = 4'(nc);
+                ~ ^~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:185:17: warning: implicit conversion changes signedness from 'logic signed[16:0]' to 'logic[16:0]' [-Wsign-conversion]
+        r.nkb = 17'(nkb);
+              ~ ^~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:186:21: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+        r.ngroups = 6'((COLS_GU + nc - 1) / nc);
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:188:20: warning: implicit conversion changes signedness from 'logic signed[2:0]' to 'logic[2:0]' [-Wsign-conversion]
+        r.period = 3'(per);
+                 ~ ^~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:192:16: warning: implicit conversion changes signedness from 'logic signed[3:0]' to 'logic[3:0]' [-Wsign-conversion]
+        r.sw = 4'(swd);
+             ~ ^~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:195:22: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.gu_words = 16'(guw);
+                   ~ ^~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:196:21: warning: implicit conversion changes signedness from 'logic signed[15:0]' to 'logic[15:0]' [-Wsign-conversion]
+        r.d_words = 16'(dwv);
+                  ~ ^~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:205:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:205:61: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[0][15:0] == 16'(K_GU)) && (w[0][31:16] == 16'(NKB_GU)) &&
+                                                ~~~~~~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:206:31: warning: comparison of differently signed types ('logic[15:0]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                   ~~~~~~~~~~ ^~ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:206:63: warning: comparison of differently signed types ('logic[31:16]' and 'bit signed[15:0]') [-Wsign-compare]
+                  (w[1][15:0] == 16'(H_COLS)) && (w[1][31:16] == 16'(K_D)) &&
+                                                  ~~~~~~~~~~~ ^~ ~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:379:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[0] + iss[0].off)) :
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:381:39: warning: arithmetic between operands of different types ('logic[20:0]' and 'logic[16:0]') [-Warith-op-mismatch]
+                     : (phase_base[1] + iss[1].off));
+                        ~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:400:63: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~^~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:400:75: warning: arithmetic between operands of different types ('logic[5:0]' and 'int') [-Warith-op-mismatch]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                        ~~~~~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:400:77: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                pe_wscales[32*i +: 32] = wsh[head.slot][head.g*head.ncols + i];
+                                                                          ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:403:36: warning: arithmetic between operands of different types ('logic[5:0]' and 'logic[3:0]') [-Warith-op-mismatch]
+    assign pe_col_base = 7'(head.g * head.ncols);
+                            ~~~~~~ ^ ~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:406:21: warning: implicit conversion expands from 27 to 32 bits [-Wwidth-expand]
+    assign pe_tag = {slot[head.slot].pass_id, head.phase, head.kb, head.g, 4'b0};
+                  ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+rtl\pe5_sched.sv:434:5: warning: generate block is unnamed [-Wunnamed-generate]
+    for (genvar k=0;k<8;k++) assign act_cfg[k]=ctx_word[slot[0].ctx_sel][8+k];
+    ^~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:461:63: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                                   ~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:461:65: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                hup_payload[16*e +: 16] = hup_slot[8*hup_beat + e];
+                                                              ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:486:27: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                ~~~~~~~~~ ^ ~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:486:47: warning: arithmetic between operands of different types ('logic[3:0]' and 'bit signed[3:0]') [-Warith-op-mismatch]
+            if (s.swi + 1 < sw) s.swi = s.swi + 4'(1);
+                                        ~~~~~ ^ ~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:489:25: warning: comparison of differently signed types ('logic[31:0]' and 'bit signed[5:0]') [-Wsign-compare]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                ~~~~~~~ ^ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:489:50: warning: arithmetic between operands of different types ('logic[5:0]' and 'bit signed[5:0]') [-Warith-op-mismatch]
+            if (s.g + 1 < 6'(ngroups)) s.g = s.g + 6'(1);
+                                             ~~~ ^ ~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:492:29: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.kb = s.kb + 17'(1);
+                       ~~~~ ^ ~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:493:36: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                             ~~~~  ^ ~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:493:38: warning: implicit conversion changes signedness from 'bit signed[16:0]' to 'logic[31:0]' [-Wsign-conversion]
+                s.scale = (((s.kb) % 17'(period)) == 0) && (sw > 0);
+                                     ^~~~~~~~~~~  ~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:497:23: warning: arithmetic between operands of different types ('logic[16:0]' and 'bit signed[16:0]') [-Warith-op-mismatch]
+        s.off = s.off + 17'(1);
+                ~~~~~ ^ ~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:579:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[0].phase;
+                                       ~~ ^~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:587:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups0);
+                                         ~~ ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:605:43: warning: implicit conversion truncates from 2 to 1 bits [-Wwidth-trunc]
+                rq[rq_push[1:0]].phase <= slot[1].phase;
+                                       ~~ ^~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:613:45: warning: implicit conversion changes signedness from 'logic signed[5:0]' to 'logic[5:0]' [-Wsign-conversion]
+                rq[rq_push[1:0]].ngroups <= 6'(ngroups1);
+                                         ~~ ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:671:45: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~^~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:671:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                            ~^~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:671:51: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:671:53: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                                  ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:671:55: warning: comparison of differently signed types ('logic[31:0]' and 'int') [-Wsign-compare]
+                    if (i < eper && head.swi*eper + i < cols_ph) begin
+                                    ~~~~~~~~~~~~~~~~~ ^ ~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:673:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:673:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:673:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:673:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:678:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:678:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:678:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:678:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:681:73: warning: arithmetic between operands of different types ('logic[3:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~^~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:681:74: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                        ~^~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:681:79: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                ~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:681:81: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            wsh[head_retire ? 1'b0 : head.slot][head.swi*eper + i] <=
+                                                                              ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:730:61: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                            ~~~~~~~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:730:63: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                    gu_snap[pe_out_col_base + c][l] <=
+                                                            ~ ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:751:50: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                                last_hup_pass <= slot[0].pass_id;
+                                              ~~ ^~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:759:50: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                                last_hup_pass <= slot[0].pass_id;
+                                              ~~ ^~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:777:34: warning: implicit conversion expands from 8 to 32 bits [-Wwidth-expand]
+                last_hup_pass <= slot[0].pass_id;
+                              ~~ ^~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:795:42: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ^    ~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:795:47: warning: arithmetic between operands of different types ('int' and 'logic[5:0]') [-Warith-op-mismatch]
+                                hup_slot[l*36 + act_cout] <= act_h[l];
+                                         ~~~~ ^ ~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:866:31: warning: comparison of differently signed types ('int' and 'logic[2:0]') [-Wsign-compare]
+                        if (l < cntok && pl[102+40*l +: 32] != 32'h3f800000) cbad = 1;
+                            ~ ^ ~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:956:55: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+                        (xfifo_out_idx == (exp_kind ? {7'b0, exp_grp}
+                                       ~~             ^~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:957:55: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+                                                    : exp_idx_full)) &&
+                                                      ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1040:42: warning: implicit conversion expands from 9 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~             ^~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1040:60: warning: implicit conversion expands from 7 to 10 bits [-Wwidth-expand]
+    wire [9:0] exp_out_idx = exp_is_xs ? {7'b0, exp_grp} : exp_idx_full;
+                           ~                               ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1041:53: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+    wire xs_writable = (exp_grp <= 1) || (gu_iss_kb >= 17'(64*(int'(exp_grp)-1)));
+                                          ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1043:34: warning: comparison of differently signed types ('logic[16:0]' and 'bit signed[16:0]') [-Wsign-compare]
+                      (gu_iss_kb >= 17'(2*int'(exp_out_idx) - 2));
+                       ~~~~~~~~~ ^~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1048:31: warning: useless cast from 'logic[10:0]' to the same type [-Wuseless-cast]
+    wire [10:0] quant_tag = 11'({hsel, quant_lane, quant_idx});
+                            ~~^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1133:39: warning: implicit conversion changes signedness from 'logic signed[4:0]' to 'logic[4:0]' [-Wsign-conversion]
+                    err_first_bit_n = 5'(b);
+                                    ~ ^~~~~
+rtl\pe5_sched.sv:1206:31: warning: if statement has empty body (put the semicolon on a separate line to silence this warning) [-Wempty-body]
+        if (reg_wr_addr == 0) ;   // no-op guard
+                              ^
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1213:38: warning: implicit conversion truncates from 37 to 32 bits [-Wwidth-trunc]
+            12'h010: reg_rd_data_c = {24'b0, err_first_bit, err_first_pass};
+                                   ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1217:42: warning: implicit conversion changes signedness from 'bit signed[11:0]' to 'logic[11:0]' [-Wsign-conversion]
+            if (reg_rd_addr == 12'h020 + 12'(4*i)) reg_rd_data_c = cnt[i];
+                            ~~           ^~~~~~~~
+  in instance: tb_activation_tile_v5.dut.sched_u
+rtl\pe5_sched.sv:1228:32: warning: implicit conversion truncates from 9 to 8 bits [-Wwidth-trunc]
+    assign tile_status_level = {run_active_any, xfifo_empty, pstate[2:0],
+                             ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.vec_link_u
+rtl\pe5_vec_link.sv:51:38: warning: comparison of differently signed types ('int' and 'logic[7:0]') [-Wsign-compare]
+            for(int i=0;i<8;i++) if(i<event_count)
+                                    ~^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.vec_link_u
+rtl\pe5_vec_link.sv:57:33: warning: arithmetic between operands of different types ('int' and 'logic[1:0]') [-Warith-op-mismatch]
+    assign up_payload=packet[128*tx_index +: 128];
+                             ~~~^~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.vec_link_u
+rtl\pe5_vec_link.sv:73:70: warning: comparison of differently signed types ('logic[215:208]' and 'bit signed[7:0]') [-Wsign-compare]
+            if(dn_valid && dn_sideband[2:0]==6 && dn_payload[215:208]==8'(TILE_INDEX)) begin
+                                                  ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.vec_link_u
+rtl\pe5_vec_link.sv:101:68: warning: comparison of differently signed types ('logic[23:16]' and 'bit signed[7:0]') [-Wsign-compare]
+            if(dn_valid && dn_sideband[2:0]==7 && dn_payload[23:16]==8'(TILE_INDEX)) begin
+                                                  ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+rtl\pe5_yacc.sv:164:58: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(addb_vo[c]), .result(addb_r[c]), .commit_value());
+                                                         ^~~~~~~~~~~~
+rtl\pe5_yacc.sv:169:56: warning: output port 'commit_value' is explicitly connected to nothing [-Wempty-output-connection]
+            .out_valid(add_vo[c]), .result(add_r[c]), .commit_value());
+                                                       ^~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:202:57: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                              ~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:202:59: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            mul_b[c] = {bias_lat ? db_lat[16*(8*row_sel + c) +: 16]
+                                                        ~ ^
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:204:43: warning: arithmetic between operands of different types ('logic[31:0]' and 'int') [-Warith-op-mismatch]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                ~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:204:45: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+            addb_left[c] = dbuf[8*row_sel + c][lane_sel];
+                                          ~ ^
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:236:50: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                    if (load_cen[c] && load_base + c < 80)
+                                       ~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:236:52: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                    if (load_cen[c] && load_base + c < 80)
+                                                 ~ ^
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:238:44: warning: arithmetic between operands of different types ('logic[6:0]' and 'int') [-Warith-op-mismatch]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                 ~~~~~~~~~ ^ ~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:238:46: warning: implicit conversion changes signedness from 'int' to 'logic[31:0]' [-Wsign-conversion]
+                            dbuf[load_base + c][l] <= load_data[(c*4+l)*32 +: 32];
+                                           ~ ^
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:239:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (cstate)
+            ^~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:258:31: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                    craddr <= 10'(10 * int'(cur_slot) + int'(row_sel));
+                           ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:277:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr1 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:282:39: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                            waddr0 <= 10'(10 * int'(cur_slot) +
+                                   ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:342:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case (dstate)
+            ^~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:356:38: warning: implicit conversion truncates from 32 to 7 bits [-Wwidth-trunc]
+                        drow_last <= (drain_col_start + drain_count - 1) >> 3;
+                                  ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:369:35: warning: implicit conversion changes signedness from 'logic signed[9:0]' to 'logic[9:0]' [-Wsign-conversion]
+                        draddr <= 10'(10 * int'(dslot) + int'(drow));
+                               ~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.dut.yacc_u
+rtl\pe5_yacc.sv:378:35: warning: implicit conversion truncates from 10 to 8 bits [-Wwidth-trunc]
+                            col = {drow, 3'(c)};
+                                ~ ^~~~~~~~~~~~~
+  in 3 instances, e.g. tb_step_v5.dut
+rtl\tile_ffn_v5.sv:8:39: warning: useless cast from 'int' to the same type [-Wuseless-cast]
+    parameter logic [31:0] SRC_ID = 32'(16+TILE_INDEX)
+                                    ~~^ ~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:214:28: warning: output port 'done' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(param_busy),.done(),.error(param_error),.rr_req(param_rr_req),
+                           ^~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:217:10: warning: output port 'out_count' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_count(),.out_offset(),.out_last());
+         ^~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:217:23: warning: output port 'out_offset' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_count(),.out_offset(),.out_last());
+                      ^~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:217:37: warning: output port 'out_last' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_count(),.out_offset(),.out_last());
+                                    ^~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:280:52: warning: output port 'out_done' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(pe_busy), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                                   ^~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:280:65: warning: output port 'out_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .busy(pe_busy), .out_valid(pe_out_valid), .out_done(), .out_tag(),
+                                                                ^~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:281:10: warning: output port 'out_token_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+         ^~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:281:29: warning: output port 'out_col_mask' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_token_mask(), .out_col_mask(), .out_col_base(pe_out_col_base),
+                            ^~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:282:40: warning: output port 'out_error' is explicitly connected to nothing [-Wempty-output-connection]
+        .out_results(pe_out_results), .out_error(), .error_sticky(pe_err_sticky),
+                                       ^~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:283:41: warning: output port 'rd_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                        ^~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:283:54: warning: output port 'rd_data' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_col(7'd0), .rd_lane(2'd0), .rd_valid(), .rd_data());
+                                                     ^~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:304:10: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+         ^~~~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:304:31: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_rd_active(), .commit_bank_id(),
+                              ^~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:316:10: warning: output port 'err_pulse' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+         ^~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:316:24: warning: output port 'err_idx' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_pulse(), .err_idx(),
+                       ^~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:370:25: warning: output port 'run_active_any' is explicitly connected to nothing [-Wempty-output-connection]
+        .sync1(sync1), .run_active_any(),
+                        ^~~~~~~~~~~~~~
+  in 3 instances, e.g. tb_vec_v5.dut
+rtl\tile_ffn_v5.sv:371:37: warning: output port 'tile_status_level' is explicitly connected to nothing [-Wempty-output-connection]
+        .err_status(err_status_q), .tile_status_level(),
+                                    ^~~~~~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:43:30: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+    always @(posedge clk) if(fd) begin
+                             ^~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:57:59: warning: implicit conversion changes signedness from 'longint unsigned' to 'longint' [-Wsign-conversion]
+                    record("pre",{channel(p),"_rsp_fire"},pending_id[p],saved_op[p],saved_stage[p],saved_row[p],saved_detail[p]);
+                                                          ^~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:64:54: warning: implicit conversion changes signedness from 'longint unsigned' to 'longint' [-Wsign-conversion]
+                    record("pre",{channel(p),"_req"},pending_id[p],saved_op[p],saved_stage[p],saved_row[p],saved_detail[p]);
+                                                     ^~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:73:40: warning: implicit conversion changes signedness from 'longint unsigned' to 'longint' [-Wsign-conversion]
+                record("pre","act_req",act_seq,int'(operation),-1,-1,act_legacy ? 24 : 64);act_seq++;
+                                       ^~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:77:59: warning: implicit conversion changes signedness from 'longint unsigned' to 'longint' [-Wsign-conversion]
+                record("post",{channel(p),"_rsp_visible"},pending_id[p],saved_op[p],saved_stage[p],saved_row[p],saved_detail[p]);
+                                                          ^~~~~~~~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:87:49: warning: implicit conversion changes signedness from 'longint unsigned' to 'longint' [-Wsign-conversion]
+                record("post","act_rsp_visible",popped_id,int'(operation),-1,-1,popped_mode);
+                                                ^~~~~~~~~
+  in instance: tb_activation_tile_v5.timing_u
+tb\pe5_timing_monitor.sv:92:14: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+    final if(fd) begin
+             ^~
+tb\tb_activation_tile_v5.sv:39:37: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                    ^~~
+tb\tb_activation_tile_v5.sv:39:54: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                                     ^~~
+tb\tb_activation_tile_v5.sv:39:71: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                                                      ^~~
+tb\tb_activation_tile_v5.sv:42:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            if (dut.sched_u.slot[0].valid !== 1'b1 ||
+                ^~~
+tb\tb_activation_tile_v5.sv:43:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.slot[1].valid !== 1'b0 ||
+                ^~~
+tb\tb_activation_tile_v5.sv:44:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.cp[dn_payload[11]].legal !== 1'b1)
+                ^~~
+tb\tb_activation_tile_v5.sv:49:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                21'(dut.sched_u.cp[dn_payload[11]].gu_words);
+                    ^~~
+tb\tb_activation_tile_v5.sv:51:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                21'(dut.sched_u.cp[dn_payload[11]].d_words);
+                    ^~~
+tb\tb_activation_tile_v5.sv:52:28: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_fmt = dut.sched_u.cp[dn_payload[11]].fmt;
+                           ^~~
+tb\tb_activation_tile_v5.sv:53:32: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_sblk128 = dut.sched_u.cp[dn_payload[11]].sblk128;
+                               ^~~
+tb\tb_activation_tile_v5.sv:54:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_bias = dut.sched_u.cp[dn_payload[11]].bias_en;
+                            ^~~
+tb\tb_activation_tile_v5.sv:56:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.cp[dn_payload[11]].bias_first_d : 2'd0;
+                ^~~
+tb\tb_activation_tile_v5.sv:58:18: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                (dut.sched_u.cp[dn_payload[11]].sw > 0);
+                 ^~~
+tb\tb_activation_tile_v5.sv:63:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                if (dut.sched_u.slot[si].valid && dut.sched_u.slot[si].phase == 1 &&
+                    ^~~
+tb\tb_activation_tile_v5.sv:63:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                if (dut.sched_u.slot[si].valid && dut.sched_u.slot[si].phase == 1 &&
+                                                  ^~~
+tb\tb_activation_tile_v5.sv:64:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    dut.sched_u.slot[si].pass_id == expected_pass) begin
+                    ^~~
+tb\tb_activation_tile_v5.sv:66:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.iss[si].valid !== 1'b1)
+                        ^~~
+tb\tb_activation_tile_v5.sv:68:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.slot[si].base_word !== expected_payload[42:22] ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:69:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].ctx_sel !== expected_payload[11] ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:70:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].n_tok !== expected_payload[45:43] ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:71:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].ybank !== expected_payload[46] ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:72:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].hbank !== expected_payload[47] ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:73:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].fmt !== expected_fmt ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:74:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].sblk128 !== expected_sblk128 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:75:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].bias_en !== expected_bias)
+                        ^~~
+tb\tb_activation_tile_v5.sv:78:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        if (dut.sched_u.slot[si].y_slots[lane] !== expected_payload[96+40*lane +: 6] ||
+                            ^~~
+tb\tb_activation_tile_v5.sv:79:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                            dut.sched_u.slot[si].weights[lane] !== expected_payload[102+40*lane +: 32])
+                            ^~~
+tb\tb_activation_tile_v5.sv:82:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.phase_base[si] !== expected_phase_base ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:83:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.tail_base[si] !== expected_tail_base)
+                        ^~~
+tb\tb_activation_tile_v5.sv:87:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.iss[si].kb !== 17'd0 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:88:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].g !== 6'd0 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:89:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].swi !== 4'd0 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:90:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].off !== 17'd0 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:91:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].started !== 1'b0 ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:92:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bias !== expected_bias ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:93:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bidx !== expected_bidx ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:94:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bleft !== (expected_bias ? 2'd2 : 2'd0) ||
+                        ^~~
+tb\tb_activation_tile_v5.sv:95:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].scale !== expected_scale)
+                        ^~~
+tb\tb_activation_tile_v5.sv:102:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].valid, dut.sched_u.slot[0].phase,
+                       ^~~
+tb\tb_activation_tile_v5.sv:102:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].valid, dut.sched_u.slot[0].phase,
+                                                  ^~~
+tb\tb_activation_tile_v5.sv:103:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].pass_id,
+                       ^~~
+tb\tb_activation_tile_v5.sv:104:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].valid, dut.sched_u.slot[1].phase,
+                       ^~~
+tb\tb_activation_tile_v5.sv:104:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].valid, dut.sched_u.slot[1].phase,
+                                                  ^~~
+tb\tb_activation_tile_v5.sv:105:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].pass_id,
+                       ^~~
+tb\tb_activation_tile_v5.sv:106:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.iss[0].valid, dut.sched_u.iss[1].valid,
+                       ^~~
+tb\tb_activation_tile_v5.sv:106:50: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.iss[0].valid, dut.sched_u.iss[1].valid,
+                                                 ^~~
+tb\tb_activation_tile_v5.sv:107:34: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                 ^~~
+tb\tb_activation_tile_v5.sv:107:49: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                                ^~~
+tb\tb_activation_tile_v5.sv:107:64: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                                               ^~~
+tb\tb_activation_tile_v5.sv:133:22: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        end else if (trace_fd) begin
+                     ^~~~~~~~
+tb\tb_activation_tile_v5.sv:147:56: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("pe_accept", trace_accept, dut.sched_u.pe_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:147:56: warning: implicit conversion expands from 7 to 32 bits [-Wwidth-expand]
+                trace_event("pe_accept", trace_accept, dut.sched_u.pe_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:151:56: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("pe_commit", trace_commit, dut.pe_out_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:151:56: warning: implicit conversion expands from 7 to 32 bits [-Wwidth-expand]
+                trace_event("pe_commit", trace_commit, dut.pe_out_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:155:43: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("act_accept", dut.sched_u.act_c, 0);
+                                          ^~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:155:43: warning: implicit conversion expands from 6 to 32 bits [-Wwidth-expand]
+                trace_event("act_accept", dut.sched_u.act_c, 0);
+                                          ^~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:157:43: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("act_return", dut.sched_u.act_cout, 0);
+                                          ^~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:157:43: warning: implicit conversion expands from 6 to 32 bits [-Wwidth-expand]
+                trace_event("act_return", dut.sched_u.act_cout, 0);
+                                          ^~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:159:45: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("quant_accept", dut.sched_u.quant_tag, 0);
+                                            ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:159:45: warning: implicit conversion expands from 11 to 32 bits [-Wwidth-expand]
+                trace_event("quant_accept", dut.sched_u.quant_tag, 0);
+                                            ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:160:67: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+            if (dut.sched_u.quant_ov) trace_event("quant_return", dut.sched_u.quant_otag, 0);
+                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:160:67: warning: implicit conversion expands from 11 to 32 bits [-Wwidth-expand]
+            if (dut.sched_u.quant_ov) trace_event("quant_return", dut.sched_u.quant_otag, 0);
+                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:161:63: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+            if (dut.hbuf_release) trace_event("bank_release", dut.hbuf_release_bank, 0);
+                                                              ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:161:63: warning: implicit conversion expands from 1 to 32 bits [-Wwidth-expand]
+            if (dut.hbuf_release) trace_event("bank_release", dut.hbuf_release_bank, 0);
+                                                              ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:170:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.yacc_u.vbit[bank][slot_id] === 1'b1 &&
+                        ^~~
+tb\tb_activation_tile_v5.sv:173:54: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    trace_y_valid[bank*64+slot_id] = dut.yacc_u.vbit[bank][slot_id] === 1'b1;
+                                                     ^~~
+tb\tb_activation_tile_v5.sv:280:36: warning: comparison of differently signed types ('logic[2:0]' and 'logic signed[2:0]') [-Wsign-compare]
+            if (dut.sched_u.rq_cnt !== 3'(rq_probe_issued-rq_probe_consumed))
+                ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:377:52: warning: comparison between operands of different types ('pstate_t' and 'bit[2:0]') [-Wcomparison-mismatch]
+                               (dut.sched_u.pstate === 3'd1));
+                                ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~
+tb\tb_activation_tile_v5.sv:412:29: warning: comparison of differently signed types ('longint unsigned' and 'integer') [-Wsign-compare]
+            if (cycle_count >= max_cycles) diagnostic_timeout("global_cycles");
+                ~~~~~~~~~~~ ^~ ~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:414:53: warning: arithmetic between operands of different types ('longint unsigned' and 'integer') [-Warith-op-mismatch]
+                if (cycle_count != 0 && cycle_count % progress_cycles == 0)
+                                        ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:414:55: warning: implicit conversion changes signedness from 'integer' to 'logic[63:0]' [-Wsign-conversion]
+                if (cycle_count != 0 && cycle_count % progress_cycles == 0)
+                                                    ~ ^~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:649:21: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+            integer idle = 0;
+                    ^~~~
+tb\tb_activation_tile_v5.sv:650:21: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+            integer waited = 0;
+                    ^~~~~~
+tb\tb_activation_tile_v5.sv:671:32: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+        if (dut.sched_u.cnt[0] !== 32'(expected_sync/2) ||
+            ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:671:38: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+        if (dut.sched_u.cnt[0] !== 32'(expected_sync/2) ||
+                                   ~~^ ~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:672:32: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+            dut.sched_u.cnt[1] !== 32'(expected_sync/2) ||
+            ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:672:38: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+            dut.sched_u.cnt[1] !== 32'(expected_sync/2) ||
+                                   ~~^ ~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:673:33: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+            dut.sched_u.cnt[11] !== 32'(expected_sync)) begin
+            ~~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:673:39: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+            dut.sched_u.cnt[11] !== 32'(expected_sync)) begin
+                                    ~~^ ~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:732:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd && calibration_cycle != 0) begin
+            ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:735:25: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+                512'({32'(errors), dut.sched_u.alarm_payload,
+                      ~~^ ~~~~~~
+tb\tb_activation_tile_v5.sv:749:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd) begin
+            ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:873:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd && calibration_cycle != 0) calibration_epoch++;
+            ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:882:45: warning: implicit conversion changes signedness from 'logic signed[11:0]' to 'logic[22:11]' [-Wsign-conversion]
+        p=0;p[3:0]=1;p[10:4]=7'h7f;p[22:11]=12'(address);p[54:23]=data;
+                                           ~^~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:893:42: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+        for(int k=0;k<16;k++)probe_write('h100+'h80*ctx+4*k,words[k]);
+                                         ^~~~~~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:893:53: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+        for(int k=0;k<16;k++)probe_write('h100+'h80*ctx+4*k,words[k]);
+                                                   ~^~~
+tb\tb_activation_tile_v5.sv:893:59: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+        for(int k=0;k<16;k++)probe_write('h100+'h80*ctx+4*k,words[k]);
+                                                       ~  ^
+tb\tb_activation_tile_v5.sv:894:21: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+        probe_write('h140+'h80*ctx,0);
+                    ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:894:32: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+        probe_write('h140+'h80*ctx,0);
+                              ~^~~
+tb\tb_activation_tile_v5.sv:898:28: warning: implicit conversion changes signedness from 'logic signed' to 'logic' [-Wsign-conversion]
+        p=0;p[8:2]=7;p[11]=1'(ctx);p[20]=1;p[21]=1;p[42:22]=64;p[45:43]=1;p[48]=1;p[49]=1;
+                          ~^~~~~~~
+tb\tb_activation_tile_v5.sv:907:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case(bad)
+            ^~~~
+tb\tb_activation_tile_v5.sv:908:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                0:probe_write('h120+'h80*ctx,32'h7f800000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:908:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                0:probe_write('h120+'h80*ctx,32'h7f800000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:909:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                1:probe_write('h134+'h80*ctx,32'h7fc00000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:909:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                1:probe_write('h134+'h80*ctx,32'h7fc00000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:910:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                2:probe_write('h138+'h80*ctx,32'hbf800000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:910:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                2:probe_write('h138+'h80*ctx,32'hbf800000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:911:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                3:probe_write('h13c+'h80*ctx,32'h7f800000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:911:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                3:probe_write('h13c+'h80*ctx,32'h7f800000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:912:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                4:probe_write('h124+'h80*ctx,32'h7fc00000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:912:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                4:probe_write('h124+'h80*ctx,32'h7fc00000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:913:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                5:probe_write('h124+'h80*ctx,32'h41800000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:913:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                5:probe_write('h124+'h80*ctx,32'h41800000);
+                                        ~^~~
+tb\tb_activation_tile_v5.sv:914:31: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+                6:probe_write('h12c+'h80*ctx,32'h41800000);
+                              ^~~~~~~~~~~~~~
+tb\tb_activation_tile_v5.sv:914:42: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+                6:probe_write('h12c+'h80*ctx,32'h41800000);
+                                        ~^~~
+tb\tb_gu_export_v5.sv:65:45: warning: implicit conversion changes signedness from 'logic signed[11:0]' to 'logic[22:11]' [-Wsign-conversion]
+        p=0;p[3:0]=1;p[10:4]=7'h7f;p[22:11]=12'(a);p[54:23]=x;
+                                           ~^~~~~~
+tb\tb_gu_export_v5.sv:77:32: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+        for(int j=4;j<8;j++)wr('h100+4*j,0);
+                               ^~~~~~~~~
+tb\tb_gu_export_v5.sv:77:40: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+        for(int j=4;j<8;j++)wr('h100+4*j,0);
+                                    ~  ^
+tb\tb_gu_export_v5.sv:78:32: warning: implicit conversion changes signedness from 'bit[31:0]' to 'int' [-Wsign-conversion]
+        for(int j=0;j<8;j++)wr('h120+4*j,pe4_pkg::V41_ACT[j]);
+                               ^~~~~~~~~
+tb\tb_gu_export_v5.sv:78:40: warning: implicit conversion changes signedness from 'int' to 'bit[31:0]' [-Wsign-conversion]
+        for(int j=0;j<8;j++)wr('h120+4*j,pe4_pkg::V41_ACT[j]);
+                                    ~  ^
+tb\tb_gu_export_v5.sv:108:48: warning: implicit conversion changes signedness from 'logic signed[20:0]' to 'logic[20:0]' [-Wsign-conversion]
+            @(negedge clk);sim_load=1;sim_addr=21'(addr);sim_data=word_data;
+                                              ~^~~~~~~~~
+tb\tb_gu_export_v5.sv:113:15: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        while($fgets(line,fd)) begin
+              ^~~~~~~~~~~~~~~
+tb\tb_gu_export_v5.sv:126:15: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        while($fgets(line,fd)) begin
+              ^~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:38:37: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                    ^~~
+tb\tb_step_v5.sv:38:54: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                                     ^~~
+tb\tb_step_v5.sv:38:71: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            dn_payload[1:0] == 1 && dut.hup_valid && dut.hup_ready && dut.hup_last) begin
+                                                                      ^~~
+tb\tb_step_v5.sv:41:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            if (dut.sched_u.slot[0].valid !== 1'b1 ||
+                ^~~
+tb\tb_step_v5.sv:42:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.slot[1].valid !== 1'b0 ||
+                ^~~
+tb\tb_step_v5.sv:43:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.cp[dn_payload[11]].legal !== 1'b1)
+                ^~~
+tb\tb_step_v5.sv:48:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                21'(dut.sched_u.cp[dn_payload[11]].gu_words);
+                    ^~~
+tb\tb_step_v5.sv:50:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                21'(dut.sched_u.cp[dn_payload[11]].d_words);
+                    ^~~
+tb\tb_step_v5.sv:51:28: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_fmt = dut.sched_u.cp[dn_payload[11]].fmt;
+                           ^~~
+tb\tb_step_v5.sv:52:32: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_sblk128 = dut.sched_u.cp[dn_payload[11]].sblk128;
+                               ^~~
+tb\tb_step_v5.sv:53:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+            expected_bias = dut.sched_u.cp[dn_payload[11]].bias_en;
+                            ^~~
+tb\tb_step_v5.sv:55:17: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                dut.sched_u.cp[dn_payload[11]].bias_first_d : 2'd0;
+                ^~~
+tb\tb_step_v5.sv:57:18: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                (dut.sched_u.cp[dn_payload[11]].sw > 0);
+                 ^~~
+tb\tb_step_v5.sv:62:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                if (dut.sched_u.slot[si].valid && dut.sched_u.slot[si].phase == 1 &&
+                    ^~~
+tb\tb_step_v5.sv:62:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                if (dut.sched_u.slot[si].valid && dut.sched_u.slot[si].phase == 1 &&
+                                                  ^~~
+tb\tb_step_v5.sv:63:21: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    dut.sched_u.slot[si].pass_id == expected_pass) begin
+                    ^~~
+tb\tb_step_v5.sv:65:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.iss[si].valid !== 1'b1)
+                        ^~~
+tb\tb_step_v5.sv:67:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.slot[si].base_word !== expected_payload[42:22] ||
+                        ^~~
+tb\tb_step_v5.sv:68:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].ctx_sel !== expected_payload[11] ||
+                        ^~~
+tb\tb_step_v5.sv:69:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].n_tok !== expected_payload[45:43] ||
+                        ^~~
+tb\tb_step_v5.sv:70:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].ybank !== expected_payload[46] ||
+                        ^~~
+tb\tb_step_v5.sv:71:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].hbank !== expected_payload[47] ||
+                        ^~~
+tb\tb_step_v5.sv:72:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].fmt !== expected_fmt ||
+                        ^~~
+tb\tb_step_v5.sv:73:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].sblk128 !== expected_sblk128 ||
+                        ^~~
+tb\tb_step_v5.sv:74:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.slot[si].bias_en !== expected_bias)
+                        ^~~
+tb\tb_step_v5.sv:77:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        if (dut.sched_u.slot[si].y_slots[lane] !== expected_payload[96+40*lane +: 6] ||
+                            ^~~
+tb\tb_step_v5.sv:78:29: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                            dut.sched_u.slot[si].weights[lane] !== expected_payload[102+40*lane +: 32])
+                            ^~~
+tb\tb_step_v5.sv:81:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.phase_base[si] !== expected_phase_base ||
+                        ^~~
+tb\tb_step_v5.sv:82:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.tail_base[si] !== expected_tail_base)
+                        ^~~
+tb\tb_step_v5.sv:86:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.sched_u.iss[si].kb !== 17'd0 ||
+                        ^~~
+tb\tb_step_v5.sv:87:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].g !== 6'd0 ||
+                        ^~~
+tb\tb_step_v5.sv:88:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].swi !== 4'd0 ||
+                        ^~~
+tb\tb_step_v5.sv:89:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].off !== 17'd0 ||
+                        ^~~
+tb\tb_step_v5.sv:90:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].started !== 1'b0 ||
+                        ^~~
+tb\tb_step_v5.sv:91:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bias !== expected_bias ||
+                        ^~~
+tb\tb_step_v5.sv:92:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bidx !== expected_bidx ||
+                        ^~~
+tb\tb_step_v5.sv:93:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].bleft !== (expected_bias ? 2'd2 : 2'd0) ||
+                        ^~~
+tb\tb_step_v5.sv:94:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                        dut.sched_u.iss[si].scale !== expected_scale)
+                        ^~~
+tb\tb_step_v5.sv:101:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].valid, dut.sched_u.slot[0].phase,
+                       ^~~
+tb\tb_step_v5.sv:101:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].valid, dut.sched_u.slot[0].phase,
+                                                  ^~~
+tb\tb_step_v5.sv:102:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[0].pass_id,
+                       ^~~
+tb\tb_step_v5.sv:103:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].valid, dut.sched_u.slot[1].phase,
+                       ^~~
+tb\tb_step_v5.sv:103:51: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].valid, dut.sched_u.slot[1].phase,
+                                                  ^~~
+tb\tb_step_v5.sv:104:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.slot[1].pass_id,
+                       ^~~
+tb\tb_step_v5.sv:105:24: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.iss[0].valid, dut.sched_u.iss[1].valid,
+                       ^~~
+tb\tb_step_v5.sv:105:50: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dut.sched_u.iss[0].valid, dut.sched_u.iss[1].valid,
+                                                 ^~~
+tb\tb_step_v5.sv:106:34: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                 ^~~
+tb\tb_step_v5.sv:106:49: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                                ^~~
+tb\tb_step_v5.sv:106:64: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                       dn_valid, dut.hup_valid, dut.hup_ready, dut.hup_last);
+                                                               ^~~
+tb\tb_step_v5.sv:132:22: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        end else if (trace_fd) begin
+                     ^~~~~~~~
+tb\tb_step_v5.sv:146:56: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("pe_accept", trace_accept, dut.sched_u.pe_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:146:56: warning: implicit conversion expands from 7 to 32 bits [-Wwidth-expand]
+                trace_event("pe_accept", trace_accept, dut.sched_u.pe_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:150:56: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("pe_commit", trace_commit, dut.pe_out_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:150:56: warning: implicit conversion expands from 7 to 32 bits [-Wwidth-expand]
+                trace_event("pe_commit", trace_commit, dut.pe_out_col_base);
+                                                       ^~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:154:43: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("act_accept", dut.sched_u.act_c, 0);
+                                          ^~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:154:43: warning: implicit conversion expands from 6 to 32 bits [-Wwidth-expand]
+                trace_event("act_accept", dut.sched_u.act_c, 0);
+                                          ^~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:156:43: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("act_return", dut.sched_u.act_cout, 0);
+                                          ^~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:156:43: warning: implicit conversion expands from 6 to 32 bits [-Wwidth-expand]
+                trace_event("act_return", dut.sched_u.act_cout, 0);
+                                          ^~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:158:45: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+                trace_event("quant_accept", dut.sched_u.quant_tag, 0);
+                                            ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:158:45: warning: implicit conversion expands from 11 to 32 bits [-Wwidth-expand]
+                trace_event("quant_accept", dut.sched_u.quant_tag, 0);
+                                            ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:159:67: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+            if (dut.sched_u.quant_ov) trace_event("quant_return", dut.sched_u.quant_otag, 0);
+                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:159:67: warning: implicit conversion expands from 11 to 32 bits [-Wwidth-expand]
+            if (dut.sched_u.quant_ov) trace_event("quant_return", dut.sched_u.quant_otag, 0);
+                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:160:63: warning: implicit conversion changes signedness from 'logic[31:0]' to 'integer' [-Wsign-conversion]
+            if (dut.hbuf_release) trace_event("bank_release", dut.hbuf_release_bank, 0);
+                                                              ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:160:63: warning: implicit conversion expands from 1 to 32 bits [-Wwidth-expand]
+            if (dut.hbuf_release) trace_event("bank_release", dut.hbuf_release_bank, 0);
+                                                              ^~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:169:25: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    if (dut.yacc_u.vbit[bank][slot_id] === 1'b1 &&
+                        ^~~
+tb\tb_step_v5.sv:172:54: warning: 'dut' is an upward hierarchical name reference [-Wupward-name]
+                    trace_y_valid[bank*64+slot_id] = dut.yacc_u.vbit[bank][slot_id] === 1'b1;
+                                                     ^~~
+tb\tb_step_v5.sv:279:36: warning: comparison of differently signed types ('logic[2:0]' and 'logic signed[2:0]') [-Wsign-compare]
+            if (dut.sched_u.rq_cnt !== 3'(rq_probe_issued-rq_probe_consumed))
+                ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:376:52: warning: comparison between operands of different types ('pstate_t' and 'bit[2:0]') [-Wcomparison-mismatch]
+                               (dut.sched_u.pstate === 3'd1));
+                                ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~
+tb\tb_step_v5.sv:411:29: warning: comparison of differently signed types ('longint unsigned' and 'integer') [-Wsign-compare]
+            if (cycle_count >= max_cycles) diagnostic_timeout("global_cycles");
+                ~~~~~~~~~~~ ^~ ~~~~~~~~~~
+tb\tb_step_v5.sv:413:53: warning: arithmetic between operands of different types ('longint unsigned' and 'integer') [-Warith-op-mismatch]
+                if (cycle_count != 0 && cycle_count % progress_cycles == 0)
+                                        ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:413:55: warning: implicit conversion changes signedness from 'integer' to 'logic[63:0]' [-Wsign-conversion]
+                if (cycle_count != 0 && cycle_count % progress_cycles == 0)
+                                                    ~ ^~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:648:21: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+            integer idle = 0;
+                    ^~~~
+tb\tb_step_v5.sv:649:21: warning: initializing a static variable in a procedural context requires an explicit 'static' keyword [-Wexplicit-static]
+            integer waited = 0;
+                    ^~~~~~
+tb\tb_step_v5.sv:670:32: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+        if (dut.sched_u.cnt[0] !== 32'(expected_sync/2) ||
+            ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:670:38: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+        if (dut.sched_u.cnt[0] !== 32'(expected_sync/2) ||
+                                   ~~^ ~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:671:32: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+            dut.sched_u.cnt[1] !== 32'(expected_sync/2) ||
+            ~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:671:38: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+            dut.sched_u.cnt[1] !== 32'(expected_sync/2) ||
+                                   ~~^ ~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:672:33: warning: comparison of differently signed types ('logic[31:0]' and 'logic signed[31:0]') [-Wsign-compare]
+            dut.sched_u.cnt[11] !== 32'(expected_sync)) begin
+            ~~~~~~~~~~~~~~~~~~~ ^~~ ~~~~~~~~~~~~~~~~~~
+tb\tb_step_v5.sv:672:39: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+            dut.sched_u.cnt[11] !== 32'(expected_sync)) begin
+                                    ~~^ ~~~~~~~~~~~~~
+tb\tb_step_v5.sv:730:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd && calibration_cycle != 0) begin
+            ^~~~~~~~~~~~~~
+tb\tb_step_v5.sv:733:25: warning: useless cast from 'integer' to the same type [-Wuseless-cast]
+                512'({32'(errors), dut.sched_u.alarm_payload,
+                      ~~^ ~~~~~~
+tb\tb_step_v5.sv:747:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd) begin
+            ^~~~~~~~~~~~~~
+tb\tb_step_v5.sv:871:13: warning: implicit conversion from 'integer' to boolean value [-Wint-bool-conv]
+        if (calibration_fd && calibration_cycle != 0) calibration_epoch++;
+            ^~~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:14:95: warning: output port 'vec_conflict' is explicitly connected to nothing [-Wempty-output-connection]
+        .clk,.rst_n,.vec_lock_req(lock_req),.vec_resources_free(1'b1),.vec_lock_grant(grant),.vec_conflict(),
+                                                                                              ^~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:17:35: warning: output port 'vec_rsp_error' is explicitly connected to nothing [-Wempty-output-connection]
+        .vec_rsp_data(bank_data),.vec_rsp_error(),.math_req_valid(mv),.math_req_ready(mr),.math_req_op(mop),
+                                  ^~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:19:36: warning: output port 'vector_ports_idle' is explicitly connected to nothing [-Wempty-output-connection]
+        .math_rsp_data(math_data),.vector_ports_idle(),.legacy_storage_idle(),
+                                   ^~~~~~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:19:57: warning: output port 'legacy_storage_idle' is explicitly connected to nothing [-Wempty-output-connection]
+        .math_rsp_data(math_data),.vector_ports_idle(),.legacy_storage_idle(),
+                                                        ^~~~~~~~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:22:75: warning: output port 'commit_busy' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_mask(4'b0),.commit_slots(slots),.commit_weights(weights),.commit_busy(),.commit_rd_active(),
+                                                                          ^~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:22:90: warning: output port 'commit_rd_active' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_mask(4'b0),.commit_slots(slots),.commit_weights(weights),.commit_busy(),.commit_rd_active(),
+                                                                                         ^~~~~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:23:10: warning: output port 'commit_bank_id' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_bank_id(),.drain_yield(),.drain_valid(1'b0),.drain_bank(1'b0),.drain_slot(6'b0),
+         ^~~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:23:28: warning: output port 'drain_yield' is explicitly connected to nothing [-Wempty-output-connection]
+        .commit_bank_id(),.drain_yield(),.drain_valid(1'b0),.drain_bank(1'b0),.drain_slot(6'b0),
+                           ^~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:25:10: warning: output port 'drain_illegal' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+         ^~~~~~~~~~~~~
+tb\tb_timing_ports_v5.sv:25:27: warning: output port 'v0_drain' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                          ^~~~~~~~
+tb\tb_timing_ports_v5.sv:25:39: warning: output port 'yb_valid' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                                      ^~~~~~~~
+tb\tb_timing_ports_v5.sv:25:67: warning: output port 'yb_payload' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                                                                  ^~~~~~~~~~
+tb\tb_timing_ports_v5.sv:25:81: warning: output port 'yb_last' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                                                                                ^~~~~~~
+tb\tb_timing_ports_v5.sv:25:92: warning: output port 'yb_segment' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                                                                                           ^~~~~~~~~~
+tb\tb_timing_ports_v5.sv:25:106: warning: output port 'yb_tag' is explicitly connected to nothing [-Wempty-output-connection]
+        .drain_illegal(),.v0_drain(),.yb_valid(),.yb_ready(1'b0),.yb_payload(),.yb_last(),.yb_segment(),.yb_tag());
+                                                                                                         ^~~~~~
+tb\tb_timing_ports_v5.sv:30:118: warning: output port 'load_err' is explicitly connected to nothing [-Wempty-output-connection]
+        .rd_addr(rr_addr),.rd_valid(rr_valid),.rd_data(rr_data),.sim_load(1'b0),.sim_addr(21'b0),.sim_data(1024'b0),.load_err());
+                                                                                                                     ^~~~~~~~
+tb\tb_timing_ports_v5.sv:32:84: warning: output port 'busy' is explicitly connected to nothing [-Wempty-output-connection]
+        .param_word_begin(21'b0),.param_word_limit(22'd16),.element_count(13'd32),.busy(),.done(),.error(),
+                                                                                   ^~~~
+tb\tb_timing_ports_v5.sv:32:92: warning: output port 'done' is explicitly connected to nothing [-Wempty-output-connection]
+        .param_word_begin(21'b0),.param_word_limit(22'd16),.element_count(13'd32),.busy(),.done(),.error(),
+                                                                                           ^~~~
+tb\tb_timing_ports_v5.sv:32:100: warning: output port 'error' is explicitly connected to nothing [-Wempty-output-connection]
+        .param_word_begin(21'b0),.param_word_limit(22'd16),.element_count(13'd32),.busy(),.done(),.error(),
+                                                                                                   ^~~~~
+tb\tb_timing_ports_v5.sv:33:87: warning: output port 'out_data' is explicitly connected to nothing [-Wempty-output-connection]
+        .rr_req,.rr_ready,.rr_addr,.rr_valid,.rr_data,.out_valid(ps),.out_ready(psr),.out_data(),.out_count(),.out_offset(),.out_last());
+                                                                                      ^~~~~~~~
+tb\tb_timing_ports_v5.sv:33:99: warning: output port 'out_count' is explicitly connected to nothing [-Wempty-output-connection]
+        .rr_req,.rr_ready,.rr_addr,.rr_valid,.rr_data,.out_valid(ps),.out_ready(psr),.out_data(),.out_count(),.out_offset(),.out_last());
+                                                                                                  ^~~~~~~~~
+tb\tb_timing_ports_v5.sv:33:112: warning: output port 'out_offset' is explicitly connected to nothing [-Wempty-output-connection]
+        .rr_req,.rr_ready,.rr_addr,.rr_valid,.rr_data,.out_valid(ps),.out_ready(psr),.out_data(),.out_count(),.out_offset(),.out_last());
+                                                                                                               ^~~~~~~~~~
+tb\tb_timing_ports_v5.sv:33:126: warning: output port 'out_last' is explicitly connected to nothing [-Wempty-output-connection]
+        .rr_req,.rr_ready,.rr_addr,.rr_valid,.rr_data,.out_valid(ps),.out_ready(psr),.out_data(),.out_count(),.out_offset(),.out_last());
+                                                                                                                             ^~~~~~~~
+tb\tb_timing_ports_v5.sv:73:9: warning: 'case' missing 'default' label [-Wcase-default]
+        case(channel)
+        ^~~~
+tb\tb_timing_ports_v5.sv:80:13: warning: 'case' missing 'default' label [-Wcase-default]
+            case(channel)
+            ^~~~
+tb\tb_timing_ports_v5.sv:87:17: warning: 'case' missing 'default' label [-Wcase-default]
+                case(channel) 0:bv=0;1:mv=0;2:pv=0;endcase
+                ^~~~
+tb\tb_vec_v5.sv:59:41: warning: implicit conversion changes signedness from 'logic signed[20:0]' to 'logic[20:0]' [-Wsign-conversion]
+                    sim_load=1;sim_addr=21'(at);sim_data=word_data;
+                                       ~^~~~~~~

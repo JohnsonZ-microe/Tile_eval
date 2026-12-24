@@ -1,0 +1,813 @@
+{
+  "status": "passed",
+  "tile": 0,
+  "numeric_cases": 397,
+  "fast_schedules": 198,
+  "scope": "numeric request counts and observed fast-credit request/packet/lease edges; not full Tile calibration",
+  "skipped_schedules": [
+    {
+      "operation": 2,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 4,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 6,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 8,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 10,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 12,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 14,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 16,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 18,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 20,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 22,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 24,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 26,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 28,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 30,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 32,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 34,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 36,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 38,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 40,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 42,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 44,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 46,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 48,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 50,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 52,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 54,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 56,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 58,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 60,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 62,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 64,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 66,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 68,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 70,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 72,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 74,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 76,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 78,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 80,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 82,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 84,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 86,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 88,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 90,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 92,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 94,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 96,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 98,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 100,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 102,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 104,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 106,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 108,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 110,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 112,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 114,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 116,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 118,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 120,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 122,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 124,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 126,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 128,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 130,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 132,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 134,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 136,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 138,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 140,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 142,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 144,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 146,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 148,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 150,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 152,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 154,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 156,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 158,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 160,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 162,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 164,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 166,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 168,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 170,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 172,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 174,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 176,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 178,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 180,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 182,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 184,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 186,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 188,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 190,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 192,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 194,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 196,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 198,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 200,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 202,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 204,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 206,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 208,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 210,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 212,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 214,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 216,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 218,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 220,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 222,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 224,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 226,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 228,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 230,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 232,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 234,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 236,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 238,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 240,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 242,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 244,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 246,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 248,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 250,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 252,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 254,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 256,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 258,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 260,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 262,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 264,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 266,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 268,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 270,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 272,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 274,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 276,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 278,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 280,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 282,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 284,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 286,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 288,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 290,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 292,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 294,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 296,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 298,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 300,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 302,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 304,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 306,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 308,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 310,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 312,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 314,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 316,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 318,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 320,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 322,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 324,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 326,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 328,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 330,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 332,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 334,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 336,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 338,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 340,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 342,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 344,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 346,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 348,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 350,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 352,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 354,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 356,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 358,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 360,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 362,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 364,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 366,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 368,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 369,
+      "reason": "explicit 500-cycle credit pause"
+    },
+    {
+      "operation": 370,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 372,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 374,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 376,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 378,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 380,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 382,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 384,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 386,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 388,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 390,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 392,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 394,
+      "reason": "period19 uses global modulo return policy"
+    },
+    {
+      "operation": 396,
+      "reason": "period19 uses global modulo return policy"
+    }
+  ],
+  "failure_examples": [],
+  "source_hashes": {
+    "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\validation\\cycle-model-v2\\evidence\\check_vector_schedule.py": "d5a93206de1ce4a5be5dedd054a18825639e17347a92fd4e9631f3e01a74d5b1",
+    "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\logs\\vcs-rev5-20261223-205823-40839\\vcs-timing-20261223-125846-626737\\vec0-timing.csv": "453d5a441e65637650b3fa665f7445713a12081aabcf426e016427e6f86b924d",
+    "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\results\\vectors\\manifest.json": "12379ab37e10ebb75f82b9d515c9ff1abd7f769fade7197ff205e8a1f3631d0c",
+    "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\model\\tile_cycles.py": "c43fb00115915a0d02b9909853324739a8d7903db4f5c18f337c5d36dfdf7d60",
+    "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\Arch_UPGRADE\\rev5\\tools\\analyze_timing.py": "0a26efbcef2565308009948902890e96bdf196c3d4baa137d1a80adb3857e090"
+  }
+}

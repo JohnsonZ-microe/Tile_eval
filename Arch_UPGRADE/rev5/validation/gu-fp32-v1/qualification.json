@@ -1,0 +1,54 @@
+{
+  "contract": "GU-RAW-FP32-1",
+  "scope": "single Tile extension and legacy regressions",
+  "checker_sha256": "5d693c12bc6b6fead7155af6e2fbc0c4c3b5b56fdbd34a0303df4da6dcf2b1a6",
+  "VCS": "not_run_for_this_revision",
+  "whole_chip": "not_run",
+  "synthesis_timing_PPA": "not_run",
+  "model_calibration": "not_calibrated",
+  "source_ledger_sha256": "171db4bc07cd4bd5e01bbca0c26476628f5eb3d40f04f7c350502bca909c109b",
+  "source_files_verified": 506,
+  "model_static": {
+    "checks": 11,
+    "status": "passed",
+    "windows_tests_passed": 57,
+    "windows_platform_skips": 9,
+    "linux_tcsh_passed": 9,
+    "result": "validation\\gu-fp32-v1\\evidence\\model-static",
+    "manifest_sha256": "e2cf50073581e00f10b10091ba02d6e40c5f5eb3fc46c7ce8635d7027b2e18b6"
+  },
+  "supplementary_Verilator": {
+    "gu-export": {
+      "status": "passed",
+      "source_hashes_checked": 39,
+      "stimulus_hashes_checked": 4,
+      "manifest_sha256": "a2049f8ef511ed80e040ca814785ba6a361d58326626d269a3da788b73602a24"
+    },
+    "step": {
+      "status": "passed",
+      "source_hashes_checked": 39,
+      "stimulus_hashes_checked": 9,
+      "manifest_sha256": "e770743bd36c5c9a5b302271e4f5640f9fe5ebfe31cef60b737fca175085f344"
+    },
+    "activation-tile": {
+      "status": "passed",
+      "source_hashes_checked": 39,
+      "stimulus_hashes_checked": 5,
+      "manifest_sha256": "716d84065f5cd6928385de049f371649d4f1f2a5c7bf3eefcd9dd208985b0d9c"
+    },
+    "vector": {
+      "status": "passed",
+      "source_hashes_checked": 39,
+      "stimulus_hashes_checked": 3,
+      "manifest_sha256": "8bc6b9cd67f6e4ab6103c5dded69b1cb89815d686aa4ce5b71986d4ca41debe6",
+      "recovery_reason": "Previous vector runner returned zero, but its /tmp tmpfs logs were lost after WSL exit; all three cases rerun for complete evidence"
+    }
+  },
+  "raw_coverage": {
+    "matrix_cases": 8,
+    "checked_phits": 180,
+    "control_reset_probes": 7
+  },
+  "historical_VCS": "not inherited",
+  "implementation": "native FP32 operators and default K merge on A; raw FP32 transport on F; no new MAC"
+}

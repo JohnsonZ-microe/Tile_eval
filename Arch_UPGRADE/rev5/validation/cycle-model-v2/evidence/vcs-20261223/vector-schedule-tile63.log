@@ -1,0 +1,2 @@
+{"status": "passed", "tile": 63, "numeric_cases": 397, "fast_schedules": 198, "scope": "numeric request counts and observed fast-credit request/packet/lease edges; not full Tile calibration"}
+mismatches []

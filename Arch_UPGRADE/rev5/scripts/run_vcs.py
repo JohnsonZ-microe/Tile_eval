@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools'))
 from check_rtl import source_files
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['all','vector','step','activation','activation-tile'],default='all')
+    ap=argparse.ArgumentParser();ap.add_argument('--suite',choices=['all','vector','step','activation','activation-tile','gu-export'],default='all')
     ap.add_argument('--step-suite',choices=['full','legacy','smoke'],default='full')
     ap.add_argument('--frozen-vectors',action='store_true',
                     help='use hash-bound committed stimuli; Python 3.6 stdlib only, no pip')
@@ -41,6 +41,14 @@ def main():
         files=[p.relative_to(ROOT).as_posix() for p in source_files()]+['tb/pe5_timing_monitor.sv']
         rom=ROOT/'baseline/Tile_eval/rev4/rtl/pe4_sigmoid_rom.hex'
         tanh=ROOT/'rtl/pe5_tanh_rom.hex'
+        if a.suite in ('all','gu-export'):
+            run([sys.executable,'-B','tools/gen_gu_export.py','--outdir',out/'gu-vectors'],'generate-gu-export')
+            binary=out/'simv_gu_export'
+            run([exe,'-full64','-sverilog','-timescale=1ns/1ps',*files,'tb/tb_gu_export_v5.sv',
+                 '-top','tb_gu_export_v5','-Mdir='+str(out/'csrc_gu_export'),'-o',binary],'compile-gu-export')
+            run([binary,'+VECTORS='+str(out/'gu-vectors'),'+SIGMOID_HEX='+str(rom),'+TANH_HEX='+str(tanh)],'run-gu-export',timeout=7200)
+            if 'REV5_GU_EXPORT_PASS' not in (out/'run-gu-export.log').read_text(): raise RuntimeError('missing raw GU PASS')
+            result['checks']['gu-export']='passed';save()
         for suite,top,vecdir,marker in (
             ('activation','tb_activation_v5',ROOT/'tests/activation_vectors','REV5_ACTIVATION_PASS'),
             ('activation-tile','tb_activation_tile_v5',ROOT/'tests/activation_tile_vectors','REV5_ACTIVATION_TILE_PASS')):

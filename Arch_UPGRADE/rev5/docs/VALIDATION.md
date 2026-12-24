@@ -1,5 +1,51 @@
 # Rev5 验证与证据边界
 
+## GU 原始 FP32 导出扩展（2026-12-23，本轮源码）
+
+新增 [GU-RAW-FP32-1](GU_FP32_EXPORT.md)，仅为 K 分块保留矩阵部分和；官方 FP32 算子与默认块间合并留在 A。PE 输入和乘法器不扩为 FP32。
+
+本轮资格单独绑定 `validation/gu-fp32-v1/inputs.json`。**新导出分支的 VCS 尚未执行，不继承下节旧提交的 PASS。** Python、静态及补充仿真的具体结果记录在同目录 `qualification.json`；整芯片、真实树/HUB/HDMA、综合/时序仍未验证。
+
+`run_vcs.py --suite all` 已加入 GU 导出回归；独立入口为 `--suite gu-export`。历史账本、旧 VCS 数据与原研究报告保留。
+
+## VCS 回传复核：当前状态（2026-12-23）
+
+**单 Tile VCS 功能回归和六组时序采集均已通过。整个 Tile 的 Python 周期模型仍为 `not_calibrated`。**
+本节结论限定于下述原提交；新增 GU 导出扩展以本文顶部及独立账本为准。后文保留回传前的验证记录，不改写旧证据。
+
+- 最新时序运行：`vcs-rev5-20261223-205823-40839`，源码提交 `263fe9f3ce350e3b7bc26c64cdbe7128d96cf4c3`，VCS `V-2023.12_Full64`。
+- 启动器、采集器退出码均为 0；ports、vec0、vec1、vec63、activation-tile、step 六组的编译/运行日志和 PASS 标记齐全。
+- 本地重新分析全部 timing CSV，六份结果与服务器报告完全一致；499 个源码/契约、4 个冻结向量文件及 17 个实际刺激文件的哈希均匹配。
+- 审核和文件哈希见 [VCS qualification.json](../validation/cycle-model-v2/evidence/vcs-20261223/qualification.json)，复现命令见 [证据说明](../validation/cycle-model-v2/evidence/vcs-20261223/README.md)。
+
+请求接受记为 E0，visible 为 post/NBA 后可见，consume 为下游 pre 采样。36 个端口微测试事务包含连续请求和响应背压。
+
+| 端口 | visible | 最早 consume | 最小相邻请求间隔 |
+|---|---:|---:|---:|
+| bank 写 | E0 | E1 | 2 |
+| bank 读 | E2 | E3 | 4 |
+| 共享乘法 | E4 | E5 | 6 |
+| 共享加法 | E7 | E8 | 9 |
+| 参数字读取 | E4 | E5 | 6 |
+
+完整 Tile ACT 观察到 36 个旧配置事务在 E23 可见、180 个其他合法配置事务在 E63 可见；II=1。
+向量 1191 个数值场景的 bank/加乘/参数请求次数均与 Python 模型匹配；594 个快信用场景的逐请求、事件入队、物理输出及租约边沿也精确匹配。
+其余 597 个场景仍核对请求次数并通过 RTL 数值测试，但不用于周期相等断言：其测试台采用全局 cycle%19 信用返回，或显式停信用 500 拍，和该次模型配置不同。
+对照环境为 row_delay=2、up_credit_period=1、main_ready_delay=0、coef_delay_mean/scale=39、release_delay=2；这些是测试台环境，不是实际 HUB/HDMA 延迟。
+
+STEP 全矩阵覆盖六种格式 × 1–4 token、24 场景、48 phase；9818 flit / 877 phit 的 Rev4/Rev5 RTL shadow 对照通过。
+额外测得 memory issue→return 固定 3 拍（108600 事务）、PE accept→commit 可见固定 35 拍（103680 事务）、STEP staging/hbank 请求→消费固定 2 拍。
+STEP ACT accept(pre)→consume(pre) 为 24 拍，和 post E23 可见采用不同采样边界。
+自主模型 phase 跨度诊断仍有 0/4/5/13/45/324 拍差异；没有重放相同原始输入时序，不能解释为纯模型误差，也未用统一偏移消除。
+
+同批回传还包含先前完整功能运行 `vcs-rev5-20261223-170500-71482`：提交 `79a010bc42fe07552be5485e13415f74f78e5de7`、激活 v1 账本，完整六组功能回归均 PASS、退出码 0。
+其中 ACT 单元日志记录 div=151374、tanh=65536、act=3958、cancelled=1174；该单元测试属于先前提交，不计作本次 timing 入口重新执行。
+两次运行间 438 个 rtl/baseline 文件的字节相同，各自源码与账本身份分别保留。
+
+最新编译日志保留 60 条 `USVS-ACWCFC` 警告，涉及 always_comb 中嵌套包函数调用的敏感列表按函数参数计算；无编译错误。动态结果不授予综合/时序资格。
+实际 HUB/统计树/HDMA/CDC 等待、64 Tile 系统、综合/时序/PPA 仍未验证；缺失环境参数继续产生未定项。
+本次只追加证据和更新状态文档，未改模型、RTL、探针或冻结输入；继续使用 cycle-model-v2 账本。
+
 ## Rev4 同级周期性能模型（2026-12-23）
 
 模型与接口说明见 [CYCLE_MODEL.md](CYCLE_MODEL.md)。当前输入账本为

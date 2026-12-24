@@ -30,3 +30,7 @@ Padding is neither added nor counted in D. Legacy STEP retains its native
 ## Programmable ACT extension
 
 ACT-FIXED-ROM-1 extends CTX W8..W15 with fixed sigmoid/tanh ROM and FP32 arithmetic. See [ACTIVATION.md](ACTIVATION.md) for the numerical and 24/64-cycle contracts. Vector finite-input rules above do not apply to ACT.
+
+## Raw GU partial-sum export
+
+GU-RAW-FP32-1 adds CTX mode bit 2 for serialized, unbiased raw UP snapshot export, bypassing ACT and H/D ownership. It preserves FP32 partial sums for K-split BF16 Linear; native FP32 model operations and default cross-chunk merging stay on A. PE formats and fixed geometry are unchanged. See [GU_FP32_EXPORT.md](GU_FP32_EXPORT.md) for the capability signature, packet format, restrictions and separate qualification.

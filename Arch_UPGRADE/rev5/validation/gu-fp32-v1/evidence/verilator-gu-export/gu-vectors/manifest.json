@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "fmt": 2,
+      "n_tok": 1,
+      "tag": 21,
+      "ctx": 1,
+      "phits": 9
+    },
+    {
+      "fmt": 2,
+      "n_tok": 2,
+      "tag": 22,
+      "ctx": 0,
+      "phits": 18
+    },
+    {
+      "fmt": 2,
+      "n_tok": 3,
+      "tag": 23,
+      "ctx": 1,
+      "phits": 27
+    },
+    {
+      "fmt": 2,
+      "n_tok": 4,
+      "tag": 24,
+      "ctx": 0,
+      "phits": 36
+    },
+    {
+      "fmt": 5,
+      "n_tok": 1,
+      "tag": 51,
+      "ctx": 1,
+      "phits": 9
+    },
+    {
+      "fmt": 5,
+      "n_tok": 2,
+      "tag": 52,
+      "ctx": 0,
+      "phits": 18
+    },
+    {
+      "fmt": 5,
+      "n_tok": 3,
+      "tag": 53,
+      "ctx": 1,
+      "phits": 27
+    },
+    {
+      "fmt": 5,
+      "n_tok": 4,
+      "tag": 54,
+      "ctx": 0,
+      "phits": 36
+    }
+  ],
+  "phits": 180,
+  "non_bf16_values": true,
+  "oracle": "independent sparse scalar arithmetic; no DUT ACT or PE reference"
+}

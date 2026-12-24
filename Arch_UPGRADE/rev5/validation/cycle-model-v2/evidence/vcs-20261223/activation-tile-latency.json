@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "scope": "observed component latency contracts only",
+  "whole_tile_calibrated": false,
+  "ports": {
+    "act64": {
+      "transactions": 180,
+      "visible": {
+        "min": 63,
+        "max": 63,
+        "histogram": {
+          "63": 180
+        }
+      },
+      "observed_request_interval_min": 1
+    },
+    "act24": {
+      "transactions": 36,
+      "visible": {
+        "min": 23,
+        "max": 23,
+        "histogram": {
+          "23": 36
+        }
+      },
+      "observed_request_interval_min": 1
+    }
+  },
+  "cancelled_at_reset": 0,
+  "events": {
+    "reset": 11,
+    "legacy_down": 4029,
+    "act_req": 216,
+    "act_rsp_visible": 216,
+    "up_observed": 357,
+    "credit": 348,
+    "trace_end": 1
+  },
+  "vector_windows": [],
+  "interval_note": "observed minimum; driver bubbles/interleaved operations may enlarge it",
+  "trace_sha256": "4043949cb1b8a9f3a9870c532d33ae0bca831bdcf6b31b8bd624ae222a70a67d"
+}

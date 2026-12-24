@@ -1,0 +1,12 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12_Full64; Runtime version V-2023.12_Full64;  Dec 23 21:00 2026
+REV5_VECTOR_PASS tile=63 checked_phits=12371 cycles=274137
+$finish called from file "/dfs/usrhome/eezhyzhao/Desktop/Products/vcs-rev5-20261223-205823-40839/source/Arch_UPGRADE/rev5/tb/tb_vec_v5.sv", line 94.
+$finish at simulation time           2741370000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2741370000 ps
+CPU Time:     23.150 seconds;       Data structure size:   5.6Mb
+Wed Dec 23 21:00:33 2026

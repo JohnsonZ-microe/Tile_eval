@@ -209,6 +209,50 @@ class TileCycleModel:
         self.events, self.accepted = r.events, base.accepted
         return r
 
+    def run_gu_export(self):
+        """One serialized unbiased GU, raw UP FP32 export, no ACT/H/D.
+
+        Reuses the frozen PE/RRAM scheduling approximation. This extension
+        does not inherit the old VCS qualification or model calibration.
+        """
+        if self.bias_en:
+            raise ValueError('raw GU requires BIAS_EN=0')
+        if self.env.get('credit_pauses'):
+            raise ValueError('raw GU credit pauses require input replay')
+        r = TileReport()
+        r.config = dict(kind='GU_RAW_FP32', fmt=FORMATS[self.fmt], n_tok=self.n_tok,
+                        mode_word=4, raw_phits=9*self.n_tok, payload_bytes=144*self.n_tok,
+                        wire_bits=9*self.n_tok*152, bias_en=False, act_bypassed=True)
+        r.assumptions = dict(environment=self.env, origin='isolated decoded GU CMD latch',
+                             no_other_commands=True, no_hbank_owners=True)
+        r.limitations = list(STEP_LIMITS) + [
+            'Raw export replaces only the GU epilogue; PE scheduling retains inherited approximations.',
+            'Host transfer, K-block vector ADD and final BF16 output are separate operations.',
+            'New raw path has no inherited VCS or whole-Tile timing qualification.']
+        r.unresolved = [k for k in ('x_gap', 'up_credit_period') if self.env.get(k) is None]
+        if r.unresolved:
+            r.phases = [rev4.PhaseTiming('GU', self.fmt)]
+            return r
+
+        class RawEngine(rev4.TileCycleModel):
+            def _arm_hup(self, cp, st):
+                # act_start is last PE commit + 1. Frozen launch arbitration
+                # consumes an additional edge before the first physical beat.
+                cp.hup_ready = cp.act_start
+                st.h_q.append((cp, cp.hup_ready, 9*self.n_tok))
+
+        base = RawEngine(self.fmt, self.n_tok, False,
+                         self.env['up_credit_period'], self.env['x_gap'], 1, False)
+        phase = rev4._Phase(0, 'GU', self.fmt, self.n_tok, False)
+        r.phases = [phase.timing]
+        base._simulate([phase], r)
+        r.compute_done_cycle = phase.timing.last_commit
+        r.last_output_cycle = r.done_cycle = phase.timing.sync1
+        r.status = 'estimated'
+        r.events = list(base.events)
+        self.events, self.accepted = r.events, base.accepted
+        return r
+
     def run_vector(self, opcode, d, tile_index=0, fused=False,
                    main_dtype='BF16', residual_dtype='BF16', out_dtype='BF16',
                    residual_out_dtype='BF16', beta=False, export_residual=False,
