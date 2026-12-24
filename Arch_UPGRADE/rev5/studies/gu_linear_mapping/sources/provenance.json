@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/2cba9e42aa026125f3ed06c6d98c1db82f7ca027/config.json",
+    "models": [
+      "deepseek-v4.1-flash"
+    ],
+    "kind": "config",
+    "retrieved_utc": "2026-12-23T13:42:35.797087+00:00",
+    "cache_hit": true,
+    "status": "retrieved",
+    "file": "cda20a5ac2a6e7020b82.json",
+    "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "bytes": 3311,
+    "local_file": "official_config.json"
+  },
+  {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/2cba9e42aa026125f3ed06c6d98c1db82f7ca027/inference/model.py",
+    "models": [
+      "deepseek-v4.1-flash"
+    ],
+    "kind": "implementation",
+    "retrieved_utc": "2026-12-23T13:42:37.134560+00:00",
+    "cache_hit": true,
+    "status": "retrieved",
+    "file": "f9493cd2d06a8edf1d48.py",
+    "sha256": "4e9ae23620edc8028ccc5d5fef552ab7fdc7dcd6f79608754fe9f67644056f65",
+    "bytes": 61549,
+    "local_file": "official_model.py.txt"
+  }
+]
