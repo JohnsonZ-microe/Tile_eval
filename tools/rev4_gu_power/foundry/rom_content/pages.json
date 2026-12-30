@@ -1,0 +1,123 @@
+{
+  "source_sha256": "b041becb8f31067459f0f9d9935d10af7cbe036817dc010a6624b41b89c6692c",
+  "logical_pages": 16,
+  "physical_macros": 36,
+  "content_format": "readmemh 32-bit words; use verified compiler conversion",
+  "pages": [
+    {
+      "key": "rom0",
+      "pages": [
+        0,
+        1,
+        2,
+        8,
+        9,
+        10
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "41da6b4db2607934c3ad0e535d427a99a2ada93fb047f763f4f97856dfa2bb8d",
+      "file": "rom0.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM0"
+    },
+    {
+      "key": "rom1",
+      "pages": [
+        3
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "7a7893521641f56e75c60c6b110b348444f95f8ab8a01d4886a5567c06c8a116",
+      "file": "rom1.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM1"
+    },
+    {
+      "key": "rom2",
+      "pages": [
+        4
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "2c20f52157e81b49f469f6516edc4df6816b882f5a6b5ecd57c185f30e2beab4",
+      "file": "rom2.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM2"
+    },
+    {
+      "key": "rom3",
+      "pages": [
+        5,
+        6
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "12ec40dcb02c996edf3493574987f49bab8641bd3e5b17ee5216b68b53624f8b",
+      "file": "rom3.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM3"
+    },
+    {
+      "key": "rom4",
+      "pages": [
+        7
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "c0276e2ad2d73acac6f238777176929ecb25f9d5098507b3a73eeb8e1840dfb0",
+      "file": "rom4.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM4"
+    },
+    {
+      "key": "rom5",
+      "pages": [
+        11
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "37221922d2ece2f649117c500427af79eb2fc08ff46036814e30fec686f87e74",
+      "file": "rom5.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM5"
+    },
+    {
+      "key": "rom6",
+      "pages": [
+        12
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "953f1d135c918a1def8a92de5e939cf749e097f01b93768e5d703c4d8381899d",
+      "file": "rom6.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM6"
+    },
+    {
+      "key": "rom7",
+      "pages": [
+        13,
+        14
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "45a9a90476134800d5779947a148a36051d12de021e84a0a32b447e8c8189e51",
+      "file": "rom7.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM7"
+    },
+    {
+      "key": "rom8",
+      "pages": [
+        15
+      ],
+      "words": 4096,
+      "bits": 32,
+      "content_sha256": "3ba9cea40fd69c338f842f91c485cf437298e6fca492d30d6045327b4d7b4511",
+      "file": "rom8.hex",
+      "instances_per_tile": 4,
+      "suggested_cell": "REV4_SIGMOID_ROM8"
+    }
+  ]
+}

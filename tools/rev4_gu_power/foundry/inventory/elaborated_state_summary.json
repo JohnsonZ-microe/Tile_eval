@@ -1,0 +1,17 @@
+{
+  "declarations": 5686,
+  "declared_bits": 435901,
+  "by_group": {
+    "act_i": 11230,
+    "bus_u": 896,
+    "top": 209,
+    "hbuf_u": 9349,
+    "pe_u": 340990,
+    "sched_u": 34493,
+    "stg_u": 12362,
+    "yacc_u": 26372
+  },
+  "method": "Unique variables targeted by nonblocking assignments in always_ff; whole declarations, including pipeline and control.",
+  "exclusions": "Macro model internals and unchanged RRAM wrapper; not optimized flop count or area.",
+  "actual_mapped_flipflop_bits": null
+}

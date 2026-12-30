@@ -1,0 +1,279 @@
+{
+  "registers": [
+    {
+      "name": "X staging",
+      "symbol": "pe4_staging.xtok",
+      "logical_bits": 4096,
+      "implementation": "register",
+      "reason": "two 512-bit rows per token; LAT=2",
+      "source": "rev4/rtl/pe4_staging.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "XS staging",
+      "symbol": "pe4_staging.xstok",
+      "logical_bits": 4096,
+      "implementation": "register",
+      "reason": "two 512-bit rows per token; LAT=2",
+      "source": "rev4/rtl/pe4_staging.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "PE RF",
+      "symbol": "rf",
+      "logical_bits": 10240,
+      "implementation": "register",
+      "reason": "up to 32 parallel FP32 read/write values; existing PE pipeline",
+      "source": "rev3/rtl/tile_pe_v3.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "GU snapshot",
+      "symbol": "gu_snap",
+      "logical_bits": 9216,
+      "implementation": "register",
+      "reason": "wide PE capture, concurrent Gate/Up reads",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "D commit buffer",
+      "symbol": "dbuf",
+      "logical_bits": 10240,
+      "implementation": "register",
+      "reason": "wide masked capture, lane/row reads",
+      "source": "rev4/rtl/pe4_yacc.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "weight-scale holds",
+      "symbol": "wsh",
+      "logical_bits": 5120,
+      "implementation": "register",
+      "reason": "parallel scale consumption and command-slot promotion",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "H_UP slot",
+      "symbol": "hup_slot",
+      "logical_bits": 2304,
+      "implementation": "register",
+      "reason": "parallel lane writes, packet reads, existing clear contract",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "H scales",
+      "symbol": "hscale",
+      "logical_bits": 4608,
+      "implementation": "register; future SRAM adapter possible",
+      "reason": "existing reset and read contract retained",
+      "source": "rev4/rtl/pe4_hbuf.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "operand holds",
+      "symbol": "hold_x/hold_xs/hold_h/hold_hs",
+      "logical_bits": 4224,
+      "implementation": "register",
+      "reason": "stable operands during repeated PE issues",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "return queue",
+      "symbol": "rq",
+      "logical_bits": 4284,
+      "implementation": "register",
+      "reason": "4 x (1024 data + 47 descriptor bits); independent push/fill/consume",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "capture tags",
+      "symbol": "cap_q",
+      "logical_bits": 128,
+      "implementation": "register",
+      "reason": "64 x 2-bit tags; asynchronous head",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "bias contexts",
+      "symbol": "bias_gb/bias_ub/bias_db",
+      "logical_bits": 2432,
+      "implementation": "register; future SRAM adapter possible",
+      "reason": "36+36+80 BF16 values, wide capture/read",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "D latched bias",
+      "symbol": "db_lat",
+      "logical_bits": 1280,
+      "implementation": "register",
+      "reason": "80 BF16 captured together",
+      "source": "rev4/rtl/pe4_yacc.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "CTX words",
+      "symbol": "ctx_word",
+      "logical_bits": 1024,
+      "implementation": "register; future SRAM adapter possible",
+      "reason": "2 x 16 x 32; existing combinational validation",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "CTX modes",
+      "symbol": "ctx_mode",
+      "logical_bits": 64,
+      "implementation": "register",
+      "reason": "2 x 32",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "H row/lane validity",
+      "symbol": "lane_seen",
+      "logical_bits": 576,
+      "implementation": "register",
+      "reason": "parallel readiness reduction and bank clear",
+      "source": "rev4/rtl/pe4_hbuf.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "Y validity",
+      "symbol": "vbit",
+      "logical_bits": 128,
+      "implementation": "register",
+      "reason": "per-slot set/clear and snapshots",
+      "source": "rev4/rtl/pe4_yacc.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "PE occupancy",
+      "symbol": "occupied",
+      "logical_bits": 320,
+      "implementation": "register",
+      "reason": "parallel claim/release/hazard detection",
+      "source": "rev3/rtl/tile_pe_v3.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "performance counters",
+      "symbol": "cnt",
+      "logical_bits": 416,
+      "implementation": "register",
+      "reason": "13 x 32 counters",
+      "source": "rev4/rtl/pe4_sched.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "FIFO head bypass",
+      "symbol": "bypass_data",
+      "logical_bits": 534,
+      "implementation": "register",
+      "reason": "first word and single-item replacement bypass",
+      "source": "tools/rev4_gu_power/foundry/fifo_store.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "FIFO bypass select",
+      "symbol": "use_bypass",
+      "logical_bits": 1,
+      "implementation": "register",
+      "reason": "select follows synchronous read/bypass edge",
+      "source": "tools/rev4_gu_power/foundry/fifo_store.sv",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    },
+    {
+      "name": "remaining pipelines and control",
+      "symbol": "various",
+      "logical_bits": null,
+      "implementation": "register",
+      "reason": "valid/tag pipelines, CMD slots, arithmetic stages, addresses, counts; not included in partial data sum",
+      "source": "rev4/rtl",
+      "actual_mapped_sequential_cells": null,
+      "actual_mapped_flipflop_bits": null
+    }
+  ],
+  "memories": [
+    {
+      "block": "H data",
+      "cell": "TSDN28HPCPUHDB80X128M4MWA",
+      "instances": 16,
+      "words": 80,
+      "bits": 128,
+      "logical_bits": 147456,
+      "physical_bytes": 20480
+    },
+    {
+      "block": "Y data",
+      "cell": "TSDN28HPCPUHDB128X128M4MWA",
+      "instances": 20,
+      "words": 128,
+      "bits": 128,
+      "logical_bits": 327680,
+      "physical_bytes": 40960
+    },
+    {
+      "block": "FIFO payload",
+      "cell": "TSDN28HPCPUHDB128X128M4MWA",
+      "instances": 4,
+      "words": 128,
+      "bits": 128,
+      "logical_bits": 65536,
+      "physical_bytes": 8192
+    },
+    {
+      "block": "FIFO metadata",
+      "cell": "TSDN28HPCPUHDB128X32M4MWA",
+      "instances": 1,
+      "words": 128,
+      "bits": 32,
+      "logical_bits": 2816,
+      "physical_bytes": 512
+    },
+    {
+      "block": "sigmoid",
+      "cell": "nine distinct ROM contents, four copies each",
+      "instances": 36,
+      "words": 4096,
+      "bits": 32,
+      "logical_bits": 8388608,
+      "physical_bytes": 589824
+    }
+  ],
+  "staging_data_bits": 8192,
+  "dpsram_instances": 41,
+  "rom_instances": 36,
+  "dpsram_physical_bytes": 70144,
+  "rom_physical_bytes": 589824,
+  "register_bit_sum_is_partial": true,
+  "qualification": "logical inventory; no DC area, sequential-cell count or flip-flop count yet",
+  "weight_array": "unchanged and unbound; not included in macro capacity"
+}

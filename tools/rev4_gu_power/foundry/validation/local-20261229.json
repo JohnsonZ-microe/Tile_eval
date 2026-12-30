@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "scope": "Rev4 foundry storage adapter; local qualification only",
+  "git_head_base": "3b60359356d17cea4992efa3bcd21874c2f929c8",
+  "version_note": "Working-copy source hashes identify this delivery; HEAD is not a claim that these changes are committed.",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "pyslang_version": "12.2.0",
+  "tools": {
+    "vcs": null,
+    "dc_shell": null,
+    "pt_shell": null
+  },
+  "results": {
+    "flow_and_adapter_unit_tests": {
+      "status": "passed",
+      "count": 32
+    },
+    "frozen_rev4_reference_tests": {
+      "status": "passed",
+      "count": 122
+    },
+    "static_elaboration": {
+      "qualification": "static elaboration only",
+      "contract_only": true,
+      "tests": {
+        "storage": "passed",
+        "reject": "passed",
+        "cells": "passed",
+        "math": "passed",
+        "compute": "passed",
+        "protocol": "passed",
+        "memory": "passed",
+        "yacc": "passed",
+        "control": "passed",
+        "tile": "passed",
+        "promotion": "passed",
+        "yacc_direct": "passed",
+        "power_probe": "passed",
+        "inventory": "passed"
+      },
+      "inventory": {
+        "macros": {
+          "TSDN28HPCPUHDB80X128M4MWA": 16,
+          "TSDN28HPCPUHDB128X128M4MWA": 24,
+          "TSDN28HPCPUHDB128X32M4MWA": 1,
+          "PE4_TEST_ROM0": 4,
+          "PE4_TEST_ROM1": 4,
+          "PE4_TEST_ROM2": 4,
+          "PE4_TEST_ROM3": 4,
+          "PE4_TEST_ROM4": 4,
+          "PE4_TEST_ROM5": 4,
+          "PE4_TEST_ROM6": 4,
+          "PE4_TEST_ROM7": 4,
+          "PE4_TEST_ROM8": 4
+        },
+        "staging_data_bits": 8192,
+        "staging_rows": {
+          "tile_ffn_v4.stg_u.xtok[0].xm.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xtok[0].xm.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xtok[1].xm.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xtok[1].xm.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xtok[2].xm.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xtok[2].xm.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xtok[3].xm.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xtok[3].xm.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xstok[0].xs.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xstok[0].xs.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xstok[1].xs.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xstok[1].xs.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xstok[2].xs.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xstok[2].xs.staging_registers.row1": 512,
+          "tile_ffn_v4.stg_u.xstok[3].xs.staging_registers.row0": 512,
+          "tile_ffn_v4.stg_u.xstok[3].xs.staging_registers.row1": 512
+        }
+      },
+      "state_inventory": {
+        "declarations": 5686,
+        "declared_bits": 435901,
+        "by_group": {
+          "act_i": 11230,
+          "bus_u": 896,
+          "top": 209,
+          "hbuf_u": 9349,
+          "pe_u": 340990,
+          "sched_u": 34493,
+          "stg_u": 12362,
+          "yacc_u": 26372
+        },
+        "method": "Unique variables targeted by nonblocking assignments in always_ff; whole declarations, including pipeline and control.",
+        "exclusions": "Macro model internals and unchanged RRAM wrapper; not optimized flop count or area.",
+        "actual_mapped_flipflop_bits": null
+      },
+      "negative_static_test": "unsupported geometry rejected; expected missing PE4_UNSUPPORTED_MEMORY_GEOMETRY"
+    },
+    "full_vectors": {
+      "status": "passed",
+      "seed": 817,
+      "suite": "full",
+      "scenarios": 24,
+      "formats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tokens": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit_lines": 2866,
+      "flits": 9818,
+      "beats": 877,
+      "words": 107238,
+      "compute_trace_lines": 877
+    },
+    "frozen_directories": "unchanged",
+    "delivered_rom_pages": "9 file hashes and 4096-word lengths verified"
+  },
+  "qualification": {
+    "contract_model_dynamic": "NOT RUN",
+    "vendor_model_vcs": "NOT RUN",
+    "dc": "NOT RUN",
+    "pt": "NOT RUN",
+    "timing": "NOT VERIFIED",
+    "physical_flipflop_count": null,
+    "full_tile_power_mw": null,
+    "weight_array": "unchanged; unbound synthesis wrapper"
+  },
+  "evidence_sha256": {
+    ".rev5-validation/rev4-foundry-20261229/final-v4/commands.json": "e9305af8dad98ddb311647165ac7067c274a92cdc360fd6aeda46d29e40ce5f9",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/unit.log": "94e388c3e8dc3b29f6d8a6868075a80ce1539dc697577c8af9e638eb96949233",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/generate.log": "7d342069142cede69205be12878f7cfa461a23fb87de919104eb47d355685bbd",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/static.log": "866cbdffc0cc31d7b89ac3841b7ed2bcc5c35190b30b453e507a148a6ab5fd7b",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/hash_check.log": "964bda301ae3c5e312168fe17bfc2c8c198a9324fb2b6c5860c85dd5c372ba37",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/static/result.json": "2bd75ad4e69fa0e9be580fa5b330857bc90eefc9297de980cc6798a110e0b8e0",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/static/state_registers.csv": "9e01a08bddab29a94de684d993592cfe014ef4f5cc1e5ea3994957aed49c7208",
+    ".rev5-validation/rev4-foundry-20261229/final-v4/contract/build.json": "a4c01ba41db9b1596d54848df84808f6d1c90660d0f401e1b5d385e9baa82ffc",
+    ".rev5-validation/rev4-foundry-20261229/final-v2/commands.json": "ca6b0b253aece91a5f5701d8eaf888e283025af8f063259b9515bf53f1667bd1",
+    ".rev5-validation/rev4-foundry-20261229/final-v2/rev4_reference.log": "0d74d981d0c2bfc02c7def4feac6a4d514d53e767716db52f79c8aef2a074ee7",
+    ".rev5-validation/rev4-foundry-20261229/final-v2/full_vectors.log": "33ebc40046d9346d2ca34b157162faabf1faaf1b5126816aa59ee2c1a324c170",
+    ".rev5-validation/rev4-foundry-20261229/final-v2/compute_trace.log": "4a88a05e5dbe85f8736bc0b7fdc91a9657b5a55a7effa120a00f085f921e7ade",
+    ".rev5-validation/rev4-foundry-20261229/final-v2/vector_check.log": "9c4d28e092dba4b90c773ec8efccd41aab33af95a81724eadaf498e4d9dc42ca"
+  },
+  "vector_sha256": {
+    "checks.json": "973b3a2d8c3dca0fe67eef9085f512348450c1686321ccafcdf1fd1e5889ffda",
+    "checks.txt": "5dcee47123951f35350a24711f64af0a80466f5a6d6e34ad6437f41536b34221",
+    "compute_trace.txt": "9ccb43e2056c447cf8132395f8d867cbf27b86e42982bf97c1fd425981ed2278",
+    "encode.txt": "3f94d3d7650f472cf911f16ace10f03fdfebe89d750b3ed2d5d190de046cefd1",
+    "expect.txt": "d3d1cc72718b8405b2a37d307018b60ba6a0a053900ac55972d23d9e3b1e4e9c",
+    "flits.txt": "d966e04fd764ee95b59f20ae00883a07b49d51f0dde46e4e97fec52ec886b01e",
+    "math.txt": "015d2e933229cac60fd9b9cbb9f0132a189943c2ca034f32817eb42eceaa5ca2",
+    "modules.txt": "cf53e0b47641f2404bf0209a82a3b5ee5101a2458ee74ec1deb66891627a9669",
+    "rram.hex": "f657afc49b3fca94d936aca6db82eb3d87432d14dc2b30dcf2d88e061b201af0",
+    "scale.txt": "bf274758902706149c2326115fb447caf1a39a9aa7c50de142870841e41216ab"
+  },
+  "source_sha256": {
+    "rev4/rtl/pe4_sram.sv": "5f3fa94b574cdd06c635ca0c51b41f375ee4dde2f1c4ab5e16bc635729d48b53",
+    "rev4/rtl/pe4_bus.sv": "4bb1f2cf489ecbe3e4289cc242b50197643166f441e0adf140784f9ac6546b8e",
+    "rev4/rtl/pe4_act.sv": "2e203ec73b0a3237f27b23dc8d3c773428db25bd2185e402fc4b18be74ac9d61",
+    "rev4/rtl/pe4_staging.sv": "64b0738bfbb3a10cd884a409887bb4da627821ddc942d14351a115a2d43204cd",
+    "rev3\\rtl\\pe3_pkg.sv": "26c21e0a0d6b5ea1b1213de9eda937d80dc3e92628a6bb59ebbf33341ba245c9",
+    "rev3\\rtl\\pe3_round.sv": "badcbc3ed04f995aaf35fcce8994d40b52aeb2a12f2c7173a0f12d7b459726ad",
+    "rev3\\rtl\\pe3_cpa.sv": "6dba2f29f2366f440b7709cece33c0d3c9ff89365cc08f102cef5986dd5c0cd4",
+    "rev3\\rtl\\pe3_float.sv": "000bc129562c723826ba8f3760795cd0d89b16d87cb4c2b1dedaaef4730ae9ac",
+    "rev3\\rtl\\pe3_dot32.sv": "4730857a1e7b4fdaa28a715c23b8bfdf9a9d8be1e127e86e3d1e390bb30bcc5c",
+    "rev3\\rtl\\tile_pe_v3.sv": "6122752665ef426512914f76e53c47d94d307acc55beead8ea9168e42d90d5d2",
+    "rev4\\rtl\\pe4_blackbox.sv": "5cf795b76ab46f5a444d40769ca62a900745077dc1978729aba811232c362bc6",
+    "rev4\\rtl\\pe4_pkg.sv": "3b140987785364a96a92642d8d9f7369c4836a6375846a82d798ce9c12c720bb",
+    "rev4\\rtl\\pe4_staging.sv": "64b0738bfbb3a10cd884a409887bb4da627821ddc942d14351a115a2d43204cd",
+    "rev4\\rtl\\pe4_fmul.sv": "b4c4758a90373c87a3ade463827cf3d21244e0906bc9264dac753f4b54095ee2",
+    "rev4\\rtl\\pe4_quant.sv": "19739881155a0775b82442a808b3de93cead5118852e72c3d7f8eed2c9bd8be4",
+    "rev4\\rtl\\pe4_hbuf.sv": "e00d0788be10c2092f7bf1a2ee97e59b27c36ca517ffc374e14d1d4b1d9f3b99",
+    "rev4\\rtl\\pe4_yacc.sv": "e8d38acabed2b7d654c0c7ffb66f9e350c8e6e41c882868b530ad861a03ada61",
+    "rev4\\rtl\\pe4_yacc_variants.sv": "0835f01cd7c91738181d723945eb77a94d46b8999d029dc80c1a6df1b338b3b5",
+    "rev4\\rtl\\pe4_sched.sv": "6323b08248e66acb4d679f533eac1e8b6bd768caabcfdd69c0b563b23e026cf6",
+    "rev4\\rtl\\tile_ffn_v4.sv": "1f4951da9a774770980082df1c2ee4857c0b86ab8479229fd80c3bf69de96b16",
+    "rev4\\rtl\\pe4_probes.sv": "7c0006ced83573df62fb137e1457795c4a0145e8697aa8be9e3a483aa97e3d36"
+  },
+  "generator_sha256": {
+    "tools\\rev4_gu_power\\foundry\\build.py": "9612ded6f66e2e7c7e2301117f257022af5ec98f4c79d61c12c4652e5985dfdd",
+    "tools\\rev4_gu_power\\foundry\\check_cells.tcl": "3c2815580f9f07d7d2745f886c36a47afaff4310a20ffa5c7dd64e88313037c5",
+    "tools\\rev4_gu_power\\foundry\\check_sv.py": "c2521b71176b62a6a24fc6274765752be801468e1ff86974b6fae46d559e02ce",
+    "tools\\rev4_gu_power\\foundry\\fifo_overlay.sv.in": "1a76f3b1db7f94885fe8cce8e4aa897ea08fb6c5fe63b909445998b9bb5a08a6",
+    "tools\\rev4_gu_power\\foundry\\fifo_store.sv": "1af6ee2fc84801973a8bd4e6aee24869bd740955a9d37cfba3ce5e15598ff12b",
+    "tools\\rev4_gu_power\\foundry\\inventory.py": "b86bf87e74a9bbfc5a33712501fafc277fa55322f4a26dc91fc50839814dd705",
+    "tools\\rev4_gu_power\\foundry\\pe4_sram.sv.in": "74060b11d1cb72e3bf6f4bc3fdd5e1740e1794db4beac11268536327b0350b51",
+    "tools\\rev4_gu_power\\foundry\\regress.py": "60266020bf2ce72a28c5a87c2d3cb87518c2422e3c6225d2b7e945a79b13c807",
+    "tools\\rev4_gu_power\\foundry\\tb_reject.sv": "54ca3be708fbeacad42abb09e54f6b53ba1ec9fe3d9616d7970b1ab891e6ed3a",
+    "tools\\rev4_gu_power\\foundry\\tb_storage.sv": "f52aafc89252f556d9a16d1b8e2077799bac258d46c568a7de318ce0e43a50ba",
+    "tools\\rev4_gu_power\\foundry\\__init__.py": "3fa0df8bd93b2d840887df28edd07648279443f1eee1d10e2567c83c03f2e4ec"
+  }
+}

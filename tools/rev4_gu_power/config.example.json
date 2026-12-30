@@ -1,0 +1,27 @@
+{
+  "format": "fp4",
+  "tokens": 4,
+  "seed": 817,
+  "clock_period_ns": 1.0,
+  "clock_transition_ns": 0.05,
+  "input_delay_ns": 0.2,
+  "output_delay_ns": 0.2,
+  "output_load_pf": 0.01,
+  "input_gap_cycles": 1,
+  "credit_period_cycles": 1,
+  "library_db": [],
+  "corner_description": null,
+  "operating_condition": null,
+  "name_map_tcl": null,
+  "clock_buffer_lib_cell": null,
+  "clock_wire_load_model": null,
+  "clock_wire_load_library": null,
+  "clock_max_fanouts": [
+    8,
+    16,
+    32
+  ],
+  "memory_energy_json": null,
+  "memory_impl": "behavioral",
+  "macro_manifest": null
+}

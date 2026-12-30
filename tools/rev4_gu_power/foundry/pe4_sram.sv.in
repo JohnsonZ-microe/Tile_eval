@@ -1,0 +1,104 @@
+// Generated overlay: staging is flops; H/Y and memory tests use real macros.
+module pe4_sram #(
+    parameter int WIDTH=1024, DEPTH=72, LAT=2
+)(
+    input logic clk, we,
+    input logic [WIDTH/8-1:0] wbe,
+    input logic [$clog2(DEPTH)-1:0] waddr,
+    input logic [WIDTH-1:0] wdata,
+    input logic re,
+    input logic [$clog2(DEPTH)-1:0] raddr,
+    output logic [WIDTH-1:0] rdata,
+    output logic rvalid
+);
+    localparam int AW=$clog2(DEPTH);
+    if (WIDTH==512 && DEPTH==2 && LAT==2) begin : staging_registers
+        // Two explicitly enabled rows; no array reset and no clock-gating claim.
+        logic [511:0] row0, row1;
+        logic read_row, valid_q;
+        always_ff @(posedge clk) begin
+            if (we) begin
+                for (int i=0; i<64; i++)
+                    if (wbe[i]) begin
+                        if (waddr[0]) row1[8*i+:8] <= wdata[8*i+:8];
+                        else row0[8*i+:8] <= wdata[8*i+:8];
+                    end
+            end
+            if (re) read_row <= raddr[0];
+            valid_q <= re;
+            rdata <= read_row ? row1 : row0;
+            rvalid <= valid_q;
+        end
+    end else if (((WIDTH==1024 && DEPTH==72) ||
+                  (WIDTH==256 && DEPTH==640) ||
+                  (WIDTH==32 && DEPTH==8)) && (LAT==2 || LAT==3)) begin : macro_memory
+        localparam int MW=(WIDTH==32)?32:128;
+        localparam int ROWS=(DEPTH==72)?80:128;
+        localparam int BANKS=(DEPTH+ROWS-1)/ROWS;
+        localparam int BW=(BANKS>1)?$clog2(BANKS):1;
+        logic [AW-1:0] ra_q;
+        logic re_q, valid_q;
+        logic [BW-1:0] selected_bank;
+        wire [WIDTH-1:0] bank_q [0:BANKS-1];
+        wire [WIDTH-1:0] selected_q=bank_q[selected_bank];
+        always_ff @(posedge clk) begin
+            if (re) ra_q <= raddr;
+            re_q <= re;
+            if (re_q) selected_bank <= BW'(int'(ra_q)/ROWS);
+            valid_q <= re_q;
+        end
+        for (genvar b=0;b<BANKS;b++) begin : depth_bank
+            for (genvar s=0;s<WIDTH/MW;s++) begin : width_slice
+                wire [MW/8-1:0] byte_en=wbe[s*(MW/8)+:(MW/8)];
+                wire wr=we && (int'(waddr)/ROWS==b) && (|byte_en);
+                wire rd=re_q && (int'(ra_q)/ROWS==b);
+                wire [6:0] wa=7'(int'(waddr)%ROWS);
+                wire [6:0] ra=7'(int'(ra_q)%ROWS);
+                wire [MW-1:0] mask_n;
+                for (genvar k=0;k<MW/8;k++) begin : mask_bits
+                    assign mask_n[8*k+:8]={8{~byte_en[k]}};
+                end
+                if (MW==32) begin : word32
+                    pe4_foundry_dp128x32 macro_i(
+                        .clk(clk),.wr(wr),.wa(wa),.wd(wdata[s*MW+:MW]),
+                        .mask_n(mask_n),.rd(rd),.ra(ra),.q(bank_q[b][s*MW+:MW]));
+                end else if (ROWS==80) begin : word80
+                    pe4_foundry_dp80x128 macro_i(
+                        .clk(clk),.wr(wr),.wa(wa),.wd(wdata[s*MW+:MW]),
+                        .mask_n(mask_n),.rd(rd),.ra(ra),.q(bank_q[b][s*MW+:MW]));
+                end else begin : word128
+                    pe4_foundry_dp128x128 macro_i(
+                        .clk(clk),.wr(wr),.wa(wa),.wd(wdata[s*MW+:MW]),
+                        .mask_n(mask_n),.rd(rd),.ra(ra),.q(bank_q[b][s*MW+:MW]));
+                end
+                // synopsys translate_off
+                always @(posedge clk) begin
+                    if (wr && rd && wa==ra)
+                        $fatal(1,"FOUNDRY cross-port read/write collision");
+                end
+                // synopsys translate_on
+            end
+        end
+        if (LAT==2) begin : lat2
+            assign rdata=selected_q;
+            assign rvalid=valid_q;
+        end else begin : lat3
+            always_ff @(posedge clk) begin
+                rdata <= selected_q;
+                rvalid <= valid_q;
+            end
+        end
+        // synopsys translate_off
+        always @(posedge clk) begin
+            if (we && int'(waddr)>=DEPTH) $fatal(1,"FOUNDRY write out of range");
+            if (re && int'(raddr)>=DEPTH) $fatal(1,"FOUNDRY read out of range");
+        end
+        // synopsys translate_on
+    end else begin : unsupported_geometry
+        // Deliberately unresolved in synthesis; no silent behavioral fallback.
+        PE4_UNSUPPORTED_MEMORY_GEOMETRY reject_configuration();
+        // synopsys translate_off
+        initial $fatal(1,"FOUNDRY unsupported SRAM geometry");
+        // synopsys translate_on
+    end
+endmodule

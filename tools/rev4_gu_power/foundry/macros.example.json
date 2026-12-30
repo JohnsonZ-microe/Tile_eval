@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "process": "TSMC 28HPC+ (confirm views)",
+  "pvt": null,
+  "existing_rom_root": "/dfs/usrhome/eezhyzhao/Desktop/SRAMs/ts3n28hpcpa4096x32m8fbs_130a",
+  "macros": {
+    "dp80x128": {
+      "cell": "TSDN28HPCPUHDB80X128M4MWA",
+      "root": "/dfs/usrhome/eezhyzhao/Desktop/SRAMs/tsdn28hpcpuhdb80x128m4mwa_170a",
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "WTSEL": null,
+        "PTSEL": null,
+        "AWT": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null
+    },
+    "dp128x128": {
+      "cell": "TSDN28HPCPUHDB128X128M4MWA",
+      "root": "/dfs/usrhome/eezhyzhao/Desktop/SRAMs/tsdn28hpcpuhdb128x128m4mwa_170a",
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "WTSEL": null,
+        "PTSEL": null,
+        "AWT": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null
+    },
+    "dp128x32": {
+      "cell": "TSDN28HPCPUHDB128X32M4MWA",
+      "root": "/dfs/usrhome/eezhyzhao/Desktop/SRAMs/tsdn28hpcpuhdb128x32m4mwa_170a",
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "WTSEL": null,
+        "PTSEL": null,
+        "AWT": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null
+    },
+    "rom0": {
+      "cell": "REV4_SIGMOID_ROM0",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom1": {
+      "cell": "REV4_SIGMOID_ROM1",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom2": {
+      "cell": "REV4_SIGMOID_ROM2",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom3": {
+      "cell": "REV4_SIGMOID_ROM3",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom4": {
+      "cell": "REV4_SIGMOID_ROM4",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom5": {
+      "cell": "REV4_SIGMOID_ROM5",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom6": {
+      "cell": "REV4_SIGMOID_ROM6",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom7": {
+      "cell": "REV4_SIGMOID_ROM7",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    },
+    "rom8": {
+      "cell": "REV4_SIGMOID_ROM8",
+      "root": null,
+      "pvt": null,
+      "verilog": [],
+      "liberty": null,
+      "db": null,
+      "lef": null,
+      "gds": null,
+      "normal_pins": {
+        "RTSEL": null,
+        "PTSEL": null,
+        "TRB": null,
+        "BIST": 0,
+        "SLP": 0,
+        "CEBM": 1,
+        "AM": 0
+      },
+      "pin_source": null,
+      "pin_source_locator": null,
+      "content_words": null,
+      "compile_record": null
+    }
+  },
+  "nom_voltage_v": null,
+  "nom_temperature_c": null
+}

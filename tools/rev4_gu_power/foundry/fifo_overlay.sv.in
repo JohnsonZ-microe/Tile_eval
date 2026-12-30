@@ -1,0 +1,9 @@
+    wire pop_accepted=xfifo_pop && fcount!=0;
+    wire [7:0] next_count=fcount+8'(fifo_we)-8'(pop_accepted);
+    wire [6:0] next_head=ftail+7'(pop_accepted);
+    wire advance_head=pop_accepted || (fcount==0 && fifo_we);
+    wire [533:0] fmem_head_v;
+    pe4_foundry_fifo_store fmem_i(
+        .clk(clk),.rst_n(rst_n),.wr(fifo_we),.wa(fhead),.wd(fifo_wd),
+        .advance(advance_head),.nonempty_next(next_count!=0),
+        .next_head(next_head),.head(fmem_head_v));
