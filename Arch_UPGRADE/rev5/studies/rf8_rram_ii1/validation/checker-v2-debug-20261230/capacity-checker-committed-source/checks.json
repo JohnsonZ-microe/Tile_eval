@@ -1,0 +1,4460 @@
+{
+  "tool": "Verilator",
+  "scope": "extracted candidate capacity checker only; not full Tile or VCS qualification",
+  "passed": true,
+  "cases": 318,
+  "records": [
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 0,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 0
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 2,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 3,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 0,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 1,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 2,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 3,
+        "ISSUE": 1,
+        "CONSUME": 1,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": true,
+      "actual_accept": true,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 5,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 4,
+        "INFLIGHT": 4,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": -1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": -1,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 0,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 1,
+        "RETURN": 0,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    },
+    {
+      "inputs": {
+        "RESERVED": 1,
+        "INFLIGHT": 0,
+        "ISSUE": 0,
+        "CONSUME": 0,
+        "RETURN": 1,
+        "RQ_REUSE": 1,
+        "CR_REUSE": 1
+      },
+      "expected_accept": false,
+      "actual_accept": false,
+      "matched": true
+    }
+  ]
+}

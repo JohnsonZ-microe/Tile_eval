@@ -16,6 +16,7 @@ import sys
 
 HERE=Path(__file__).resolve().parent
 VARIANTS=('baseline','rf8','rram_ii1','rf8_rram_ii1')
+BENCHES=HERE/'benches-v2'
 
 def sha(path):
     h=hashlib.sha256()
@@ -42,6 +43,18 @@ def verify_inputs(inputs):
         if vm['sources_sha256']!=sha(HERE/'sources.json'):raise ValueError('variant source binding mismatch')
         for rel,h in vm['files'].items():
             if sha(HERE/'variants'/variant/rel)!=h:raise ValueError('variant file changed: '+rel)
+    bm=load(BENCHES/'manifest.json')
+    if bm['revision']!='candidate-rq-checker-v2':raise ValueError('candidate checker revision mismatch')
+    if bm['sources_sha256']!=sha(HERE/'sources.json') or bm['profiles_sha256']!=sha(HERE/'profiles.json'):
+        raise ValueError('candidate checker policy/source mismatch')
+    if bm['frozen_bench_sha256']!=sha(HERE/'frozen/Tile_eval/rev4/tb/tb_tile_v4.sv'):
+        raise ValueError('candidate checker frozen source changed')
+    if bm['generator_sha256']!=sha(HERE/'prepare_benches.py'):
+        raise ValueError('candidate checker generator changed')
+    if set(bm['files'])!={v+'/tb_tile_v4.sv' for v in VARIANTS}:
+        raise ValueError('incomplete candidate checkers')
+    for rel,h in bm['files'].items():
+        if sha(BENCHES/rel)!=h:raise ValueError('candidate checker changed: '+rel)
     return im
 
 def run(args):
@@ -72,11 +85,14 @@ def run(args):
                   sources_sha256=sha(HERE/'sources.json'),input_manifest_sha256=sha(inputs/'manifest.json'),
                   input_files=im['files'],inputs_are_original=True,tests=[],sources={},
                   qualification='single Tile and units only; no chip/physical timing qualification')
+    manifest['checker_revision']='candidate-rq-checker-v2'
+    manifest['study_files']={rel:sha(HERE/rel) for rel in ('prepare_benches.py','benches-v2/manifest.json')}
     save(logs/'manifest.json',manifest)
     shutil.copyfile(str(inputs/'manifest.json'),str(logs/'input-manifest.json'))
     exit_code=1
     def command(cmd,name,cwd,marker=None,timeout=1800):
         logfile=logs/(name+'.log')
+        print('START '+name+' LOG '+str(logfile),flush=True)
         with logfile.open('w',encoding='utf-8') as out:
             out.write('COMMAND '+json.dumps([str(x) for x in cmd])+'\n');out.flush()
             result=subprocess.run([str(x) for x in cmd],cwd=str(cwd),stdout=out,stderr=subprocess.STDOUT,timeout=timeout)
@@ -84,7 +100,9 @@ def run(args):
         record=dict(name=name,exit_code=result.returncode,log=logfile.name,sha256=sha(logfile))
         manifest['tests'].append(record);save(logs/'manifest.json',manifest)
         if result.returncode or re.search(r'^\s*(?:Error[-:]|Fatal|FATAL)',text,re.M) or (marker and marker not in text):
-            raise RuntimeError('VCS stage failed: '+name)
+            print('FAILED '+name+' exit_code='+str(result.returncode)+' LOG '+str(logfile),flush=True)
+            print('\n'.join(text.splitlines()[-40:]),flush=True)
+            raise RuntimeError('VCS stage failed: '+name+'; see '+str(logfile))
         record['passed']=True
         print('PASS '+name,flush=True)
     try:
@@ -104,8 +122,13 @@ def run(args):
             bench=src/'tb_rram_continuous.sv'
             checked_copy(HERE/'tb_rram_continuous.sv',bench,sha(HERE/'tb_rram_continuous.sv'))
             manifest.setdefault('study_files',{})['tb_rram_continuous.sv']=sha(bench)
+            tile_bench=src/'candidate-bench-v2/tb_tile_v4.sv'
+            bench_rel='benches-v2/'+variant+'/tb_tile_v4.sv'
+            bench_hash=load(BENCHES/'manifest.json')['files'][variant+'/tb_tile_v4.sv']
+            checked_copy(HERE/bench_rel,tile_bench,bench_hash)
+            manifest['study_files'][bench_rel]=bench_hash
             tests=[('memory','tb_rram_continuous',bench),('array','tb_tile_pe_v3',rev3/'tb/tb_tile_pe_v3.sv'),
-                   ('tile','tb_tile_v4',rev4/'tb/tb_tile_v4.sv')]
+                   ('tile','tb_tile_v4',tile_bench)]
             for kind,top,tb in tests:
                 prefix=variant+'-'+kind;binary=dest/('simv_'+prefix)
                 command([exe,'-full64','-sverilog','-timescale=1ns/1ps','-debug_access+all',

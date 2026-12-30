@@ -13,7 +13,7 @@ def main(out):
     for variant in VARIANTS:
         root=HERE/'variants'/variant/'Tile_eval';rev4=root/'rev4'
         files=[(rev4/line.strip()).resolve() for line in (rev4/'scripts/rtl.f').read_text().splitlines() if line.strip()]
-        files += [rev4/'tb/tb_tile_v4.sv',root/'rev3/tb/tb_tile_pe_v3.sv',HERE/'tb_rram_continuous.sv']
+        files += [HERE/'benches-v2'/variant/'tb_tile_v4.sv',root/'rev3/tb/tb_tile_pe_v3.sv',HERE/'tb_rram_continuous.sv']
         sm=pyslang.SourceManager();options=ast.CompilationOptions()
         options.defaultTimeScale=pyslang.TimeScale.fromString('1ns/1ps')
         c=ast.Compilation(pyslang.Bag([options]))

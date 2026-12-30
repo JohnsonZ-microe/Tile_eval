@@ -1,0 +1,18 @@
+test_generated_files_are_reproducible (test_benches.CandidateBenchTests.test_generated_files_are_reproducible) ... ok
+test_original_numerical_and_identity_checks_remain (test_benches.CandidateBenchTests.test_original_numerical_and_identity_checks_remain) ... ok
+test_preflight_rejects_tampered_or_incomplete_checker (test_benches.CandidateBenchTests.test_preflight_rejects_tampered_or_incomplete_checker) ... ok
+test_backpressure_does_not_increase_claimed_speed (test_candidate.CandidateTests.test_backpressure_does_not_increase_claimed_speed) ... ok
+test_baseline_memory_matches_frozen (test_candidate.CandidateTests.test_baseline_memory_matches_frozen) ... ok
+test_calibration_cannot_accept_missing_or_timing_only_evidence (test_candidate.CandidateTests.test_calibration_cannot_accept_missing_or_timing_only_evidence) ... ok
+test_continuous_memory_512_and_backpressure (test_candidate.CandidateTests.test_continuous_memory_512_and_backpressure) ... ok
+test_full_predictor_reset_policy (test_candidate.CandidateTests.test_full_predictor_reset_policy) ... ok
+test_numerical_ordered_accumulation_unchanged_by_rf_interval (test_candidate.CandidateTests.test_numerical_ordered_accumulation_unchanged_by_rf_interval) ... ok
+test_partial_columns_and_masks (test_candidate.CandidateTests.test_partial_columns_and_masks) ... ok
+test_rf8_dependencies_commit_does_not_unlock_successor (test_candidate.CandidateTests.test_rf8_dependencies_commit_does_not_unlock_successor) ... ok
+test_trace_equivalence_and_boundaries (test_candidate.CandidateTests.test_trace_equivalence_and_boundaries) ... ok
+test_transform_is_limited (test_candidate.CandidateTests.test_transform_is_limited) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.345s
+
+OK

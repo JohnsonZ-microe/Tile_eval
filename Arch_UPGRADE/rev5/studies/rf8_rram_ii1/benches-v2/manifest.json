@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": "candidate-rq-checker-v2",
+  "frozen_bench_sha256": "3eec1428ddbfe2a2ed682f3b49402cd37ec735b2e779b740fc764b5181c1c1ce",
+  "sources_sha256": "a35b66666e9d348d09d61bf5918500a37dc49096fecf14d6eb17c5cf2c3002db",
+  "profiles_sha256": "6c6c515f4e98e09a5599b4bc1861bb74b2fdc0267ee67edcf0b298d9e8bce457",
+  "generator_sha256": "3d87e93dd05b279d2c4fd7396ff0708fdc03e928f6591f147a22a32aac522975",
+  "files": {
+    "baseline/tb_tile_v4.sv": "ff7bd43e06bbf609b68ca61e2dbcc35ba4c75c580292c89da5d0c8255b41f7d6",
+    "rf8/tb_tile_v4.sv": "ff7bd43e06bbf609b68ca61e2dbcc35ba4c75c580292c89da5d0c8255b41f7d6",
+    "rram_ii1/tb_tile_v4.sv": "1ca3d2b7a3cf10b6deb400aba17c6e71e62a0d63691deace65b5a34a99fd878f",
+    "rf8_rram_ii1/tb_tile_v4.sv": "1ca3d2b7a3cf10b6deb400aba17c6e71e62a0d63691deace65b5a34a99fd878f"
+  }
+}

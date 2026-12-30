@@ -1,6 +1,6 @@
 # RF8-RRAM-II1-001：Rev4 兼容研究候选
 
-状态：本地模型、静态语义和网页预览已验证；**实际 VCS、完整 Tile 时序／数值校准未运行**。历史动画继续默认。此目录不包含 Rev5 向量、扩展激活或新增硬件功能。
+状态：本地模型、静态语义和网页预览已验证；用户已执行首轮 VCS，原约束和仅 RF8 通过，连续读取完整 Tile 阶段失败。**新版候选检查器待 VCS 复验，完整 Tile 时序／数值校准未完成**。历史动画继续默认。此目录不包含 Rev5 向量、扩展激活或新增硬件功能。
 
 ## 固定契约
 
@@ -58,9 +58,9 @@ python -B check_rtl.py --out validation/static-NEW
 
 `validation-inputs-v1` 是重新生成的共同原始输入：24 个 Tile 场景，六种格式 × 1–4 token，原始 RRAM 107,238 words。PE 向量包含部分重叠列、非连续 mask、首块覆盖、连续依赖和各流水位置复位。RF8 与原间隔使用相同刺激/算术 oracle；由于复位到达的物理时刻不同，取消的在途事务数量可以不同，不能强求被复位丢弃的 commit 数相等。
 
-## ECE EDA7 实际 VCS（尚待执行）
+## ECE EDA7 实际 VCS（修正后待复验）
 
-用户确认的接入是 Omnissa → **ECE EDA7**；使用 Computer Use / Skydive 进入 Linux 终端。不是猜测的 SSH 地址。本会话未提供 `node_repl` / Skydive 操作接口，因此尚未打开远程桌面、传送候选包或启动任何远端仿真。
+用户确认的接入是 Omnissa → **ECE EDA7**；使用 Computer Use / Skydive 进入 Linux 终端。不是猜测的 SSH 地址。本会话未提供 `node_repl` / Skydive 操作接口，远端由用户手动执行；助手没有打开远程桌面或启动远端仿真。
 
 候选目录及 `validation-inputs-v1` 同步到远端工程后，在远端终端执行：
 
@@ -91,3 +91,41 @@ python -B calibrate.py ../../../../logs/vcs-rf8-ii1-20261230-r1 --out validation
 ## 发布门槛
 
 当前网页提供四组**待校准预览**，默认仍为历史。VCS 运行、单 Tile 独立数值／周期校准及其与动画 pass profile 的时序绑定都通过后，才可生成新的不可变快照并更换默认。既有快照永不就地修改。综合、宏绑定和物理时序是独立资格；即使 VCS 通过也不能标为已实现 1 GHz。
+
+## 2026-12-30：候选容量检查器修复
+
+用户报告 `vcs-rf8-ii1-20261230-165034` 在 `rram_ii1-tile-gap1-credit7` 退出。
+旧完整 Tile bench 的拍前容量断言要求 `issued-returned < 3` 且
+`issued-consumed < 4`，没有计入候选允许的同拍返回 credit 和真实 consume。
+本地已复现 `RQ probe pre-edge capacity violation`；远端原始日志尚待回传核验。
+
+修复由 `prepare_benches.py` 从冻结 bench 派生到独立的 `benches-v2/`：
+
+- 原约束和仅 RF8 保留严格拍前准入规则。
+- 连续读两组仅在本拍实际 return/consume 时允许复用对应资源。
+- 增加拍后在途数 <=3、RQ 占用 <=4 检查及同拍复用实际覆盖计数。
+- 保留原注册返回边界、固定返回延迟、数据与 metadata 身份、PE/H/Y 数值和完成检查。
+- 不改变 RTL、输入、cycle 模型、profiles 或历史快照；原 `variants/` 和 `frozen/` 字节保持。
+
+新版 runner 默认核对并使用 v2 bench，记录其来源哈希；每阶段打印 START/日志位置，失败时打印日志末尾。
+Git 拉取后无需在远端重新生成输入或 bench。旧 `vcs-rf8-ii1-package-v1.tgz` 仍是历史包，
+**不包含此修复**；本次复验使用最新 Git checkout 和新的运行 tag，保留原失败目录。
+
+验证入口：
+
+```text
+python -B prepare_benches.py --check
+python -B -m unittest test_benches test_candidate -v
+python -B run_vcs.py --verify-only
+python3 check_bench_capacity.py --out /服务器本地新目录/checker-capacity
+```
+
+最后一项使用 Verilator，仅验证抽出的真实容量检查代码（318 个合法／非法边界用例），
+不能替代完整 Tile 或 VCS。13 项 Python 回归、四组 pyslang 静态展开、Python 3.6 预检及
+原字节审计均通过。证据见 `validation/checker-v2-*20261230*`。
+
+本地 Verilator 5.032 完整 Tile 复验还在原约束与连续读两组上都出现
+`PE accepted an orphaned slot descriptor`；用户回报原约束的 VCS 已通过。
+该仿真器／环境差异尚未解决，日志和 trace 完整保留在
+`validation/checker-v2-debug-20261230/`，不据此修改 RTL 或宣布候选动态资格通过。
+仍须远端四组 VCS 完整通过并独立校准，网页默认继续保留历史回放。

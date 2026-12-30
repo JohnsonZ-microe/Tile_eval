@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "scope": "candidate capacity-checker repair; no RTL or timing-model change",
+  "reported_vcs_run": "vcs-rf8-ii1-20261230-165034",
+  "reported_vcs_status": "baseline and rf8 passed; rram_ii1 full Tile failed; combined not reached",
+  "reported_vcs_source": "user console transcript; original remote logs not yet received",
+  "original_local_failure": "RQ probe pre-edge capacity violation at frozen tb_tile_v4.sv:283; console observed before /tmp evidence was cleared",
+  "capacity_checker": {
+    "passed": true,
+    "cases": 318
+  },
+  "verilator_version": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1)",
+  "local_full_tile": {
+    "passed": false,
+    "variants": [
+      "baseline",
+      "rram_ii1"
+    ],
+    "gap": 1,
+    "credit_period": 7,
+    "reason": "PE accepted an orphaned slot descriptor",
+    "interpretation": "also fails on baseline that user reported passing in VCS; simulator/environment difference unresolved; not a candidate-specific conclusion"
+  },
+  "revised_vcs": "not_run",
+  "full_tile_calibrated": false,
+  "files": {
+    "capacity-checker-committed-source/checks.json": {
+      "bytes": 88054,
+      "sha256": "f4a5ff6a5503bdcc1975021741b01f37d6277709b901dac734b58188e58e44c3"
+    },
+    "capacity-checker-committed-source/compile.log": {
+      "bytes": 3733,
+      "sha256": "c5c86e2478c1a16103c8e1232b423f1c6b16ccc840e1fe5285961c5412397140"
+    },
+    "capacity-checker-committed-source/tb_capacity.sv": {
+      "bytes": 2813,
+      "sha256": "21eed186154027298ec824d78025c745024b3b562f661b30a5f444a3ddf89c12"
+    },
+    "rram_ii1-checker-v2/compile.log": {
+      "bytes": 124952,
+      "sha256": "653a439802b8e95098bb29d35ef90038a80f95c49b37842a9c4ced3d9fae3b4d"
+    },
+    "rram_ii1-checker-v2/gap1-credit7.log": {
+      "bytes": 4056,
+      "sha256": "ee7b4c7fb0d1e739ccc0569b9d2191cacb45beb885fcab48f3348607eae7e778"
+    },
+    "rram_ii1-checker-v2/retrace.log": {
+      "bytes": 4056,
+      "sha256": "ee7b4c7fb0d1e739ccc0569b9d2191cacb45beb885fcab48f3348607eae7e778"
+    },
+    "rram_ii1-checker-v2/calibration.csv": {
+      "bytes": 2316440,
+      "sha256": "917f16406100088f1e8dd49e997e074e57a5c3407a82ac75ecf94bf6f165f7f7"
+    },
+    "rram_ii1-checker-v2/events.csv": {
+      "bytes": 295119,
+      "sha256": "3d15d15284fea8f6416a1dadf8fa8864845f937a7bd2b24b77dee51fab9d0458"
+    },
+    "baseline-checker-v2/compile.log": {
+      "bytes": 120282,
+      "sha256": "82af464e40a8a5a09ea5c3efa8bffcadee6563cd0b62ad8f1438ce93962e4eb5"
+    },
+    "baseline-checker-v2/gap1-credit7.log": {
+      "bytes": 4056,
+      "sha256": "a2286a4e7f64e2c7ffe933b0fb3f53effd1a2479542a017d7cb63fbfb3308d6d"
+    }
+  }
+}
