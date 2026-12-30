@@ -85,6 +85,10 @@ python3 -B tools/rev4_gu_power/foundry/regress.py --build /dfs/usrhome/eezhyzhao
 
 回归先做存储逐周期对照、四路 ROM 全地址及越界/碰撞拒绝测试，再复用原向量生成器和原 runner 的 PASS/覆盖检查。完整回归是 seed=817、suite=full，包含六格式×1–4 token 和 yacc_direct。仅测存储使用 --test storage。VCS 不可用时明确报告 NOT RUN。
 
+负向测试以 VCS 的预期 Fatal: 诊断为依据：同一行或紧邻下一行必须是对应的越界/碰撞信息。VCS V-2023.12 在 $fatal 后返回 0 的情况允许通过此负向检查；缺失诊断、意外 fatal、FAIL/error、信号终止或超时仍失败。正向测试仍要求退出码为 0 且没有 fatal。每项负向结果保存退出码、诊断匹配、失败原因及日志路径/哈希；存储检查失败也会写顶层 manifest。
+
+更新 runner 后，旧 build 的生成器哈希将不再匹配。请保留旧结果，用新的 --out 目录重新运行 contract-build（或生产 generate），再启动回归；不要修改旧 build.json 的哈希绕过检查。2026-12-30 退出码修复记录见 [validation/negative-rejection-20261230.md](validation/negative-rejection-20261230.md)。
+
 功耗配置沿用原 config.example.json，填写标准单元库、corner、clock buffer 和线负载：
 
 ~~~console

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "base_commit": "5f5b3f85364093103e10be2b3b6f928580e16a7e",
+  "scope": "Negative-test runner acceptance and diagnostics only; no RTL or testbench change",
+  "user_report": {
+    "source": "User-pasted reject_0.log and storage/result.json, not independently collected",
+    "vcs_version": "V-2023.12_Full64",
+    "expected_fatal": "FOUNDRY write out of range",
+    "simulation_time_ps": 55000,
+    "returncode_inferred": 0,
+    "inference": "Old predicate failed while expected marker was present and FAIL rejection absent; old result did not record exit code"
+  },
+  "local_tests": {
+    "status": "passed",
+    "total": 50,
+    "new_rejection_tests": 18,
+    "previous_tool_tests": 32,
+    "log": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\.rev5-validation\\rev4-foundry-20261230\\negative-exit-fix\\unit.log",
+    "log_sha256": "7d53794fa1db54cc232395a5378302300c9b71a6eac1bbd130a1bdda38a334e7",
+    "command_file": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\.rev5-validation\\rev4-foundry-20261230\\negative-exit-fix\\unit.command.json",
+    "command_sha256": "ab0a6793cffb78d26ec8c921191023486a6b33ea88b03f944948e4155ea008d5"
+  },
+  "contract_build": {
+    "generation": "passed",
+    "hash_check": "passed",
+    "manifest": "C:\\Users\\Administrator\\Dropbox\\LNS_DSE\\Tile_eval\\.rev5-validation\\rev4-foundry-20261230\\negative-exit-fix\\contract-build\\build.json",
+    "manifest_sha256": "576ea6e691028160aa998f77d5f03c501c6e4f5e7f215c89cff1ce3821d8f31c"
+  },
+  "sources_sha256": {
+    "tools/rev4_gu_power/foundry/regress.py": "33019a81f81e81b3d64208f4ae233ffd3b758e8243424adf280c6db675adbee6",
+    "tools/rev4_gu_power/tests/test_foundry_regress.py": "a085687168e0593b33459f795e7f04dee09d94e0198d9e76ed59a07297d18b40"
+  },
+  "frozen_source_check": "passed",
+  "qualification": {
+    "local": "Python runner/parser and build checks only",
+    "corrected_runner_remote_vcs": "NOT RUN",
+    "vendor_model_vcs": "NOT RUN",
+    "dc": "NOT RUN",
+    "pt": "NOT RUN"
+  }
+}

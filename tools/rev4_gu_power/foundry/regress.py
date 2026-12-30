@@ -35,6 +35,48 @@ def command(argv,cwd,log,timeout=3600):
   raise RuntimeError('Command failed; see '+str(log))
  return text
 
+def rejection_result(text,marker,returncode):
+ """Accept the expected $fatal diagnostic, not a simulator-specific exit code.
+
+ VCS V-2023.12 can report $fatal and exit zero. Normal positive tests still
+ require exit zero and no fatal diagnostics; this exception is negative-only.
+ """
+ lines=text.splitlines();fatal_count=matched=0;unexpected=[]
+ message=re.compile(re.escape(marker)+r'(?: \(contract model\))?')
+ for i,line in enumerate(lines):
+  header=re.match(r'^[ \t]*(?:Fatal:|FATAL:)\s*(.*)$',line)
+  if not header:continue
+  fatal_count+=1
+  same=re.search(r'(?:^|\s)'+message.pattern+r'[ \t]*$',header.group(1))
+  following=i+1<len(lines) and message.fullmatch(lines[i+1].strip())
+  if same or following:matched+=1
+  else:unexpected.append(line)
+ reasons=[]
+ if returncode is None:reasons.append('simulation timed out')
+ elif returncode<0:reasons.append('simulation terminated by signal')
+ if not matched:reasons.append('expected fatal diagnostic missing')
+ if unexpected:reasons.append('unexpected fatal diagnostic')
+ if re.search(r'^\s*(?:FAIL\b|Error[-:]|Segmentation fault\b|Bus error\b)',text,re.M):
+  reasons.append('failure or error diagnostic present')
+ return dict(status='failed' if reasons else 'rejected as expected',
+             returncode=returncode,expected_diagnostic=marker,
+             expected_fatal_observed=bool(matched),fatal_diagnostics=fatal_count,
+             unexpected_fatal_diagnostics=unexpected,reasons=reasons)
+
+def run_rejection(argv,cwd,log,marker,timeout=120):
+ log=Path(log)
+ build.dump(Path(str(log)+'.command.json'),dict(argv=[str(x) for x in argv],cwd=str(cwd)))
+ returncode=None
+ with log.open('w',encoding='utf-8') as f:
+  try:
+   proc=subprocess.run([str(x) for x in argv],cwd=str(cwd),stdout=f,
+                       stderr=subprocess.STDOUT,timeout=timeout)
+   returncode=proc.returncode
+  except subprocess.TimeoutExpired:pass
+ result=rejection_result(log.read_text(encoding='utf-8',errors='replace'),marker,returncode)
+ result.update(log=str(log.resolve()),log_sha256=build.sha(log))
+ return result
+
 def run_storage(overlay,out):
  overlay=Path(overlay).resolve();out=Path(out).resolve()
  b=build.verify_build(overlay);repo=Path(b['source_repo'])
@@ -63,13 +105,12 @@ def run_storage(overlay,out):
   for case,marker in [(0,'FOUNDRY write out of range'),(1,'FOUNDRY cross-port read/write collision')]:
    logfile=out/('reject_%d.log'%case)
    argv=[str(reject_binary),'+CASE='+str(case)]
-   build.dump(Path(str(logfile)+'.command.json'),dict(argv=argv,cwd=str(out)))
-   with logfile.open('w',encoding='utf-8') as f:
-    proc=subprocess.run(argv,cwd=str(out),stdout=f,stderr=subprocess.STDOUT,timeout=120)
-   text=logfile.read_text(encoding='utf-8',errors='replace')
-   if proc.returncode==0 or marker not in text or 'FAIL rejection' in text:
-    raise RuntimeError('Expected memory rejection was not observed: '+marker)
-   record['negative_tests'][marker]=dict(status='rejected as expected',returncode=proc.returncode,log_sha256=build.sha(logfile))
+   result=run_rejection(argv,out,logfile,marker)
+   record['negative_tests'][marker]=result
+   build.dump(out/'result.json',record)
+   if result['status']!='rejected as expected':
+    raise RuntimeError('Memory rejection test failed: %s; returncode=%s; %s; see %s'%
+                       (marker,result['returncode'],'; '.join(result['reasons']),logfile))
   build.verify_build(overlay)
   record.update(status='passed',qualification='contract RTL only' if b['contract_only'] else 'vendor-model storage RTL',
                 run_sha256=build.sha(out/'run.log'))
@@ -90,7 +131,7 @@ def run_regression(overlay,out,selection='all'):
  spec=importlib.util.spec_from_file_location('frozen_rev4_runner',repo/'rev4/scripts/run.py')
  runner=importlib.util.module_from_spec(spec);spec.loader.exec_module(runner)
  manifest=dict(status='running',commands=[],contract_only=b['contract_only'],suite='full',seed=817,
-               overlay_manifest_sha256=build.sha(overlay/'build.json'),storage=run_storage(overlay,out/'storage'))
+               overlay_manifest_sha256=build.sha(overlay/'build.json'))
  files=set(b['simulation_sources'])
  for folder in ('rev4/tb','rev4/model','model','rev3/rtl'):
   files.update(str(p) for p in (repo/folder).glob('*') if p.is_file())
@@ -98,7 +139,10 @@ def run_regression(overlay,out,selection='all'):
  mfile=out/'manifest.json';env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1')
  def run(argv,label,test=None):
   return runner.execute_logged([str(x) for x in argv],out/(label+'.log'),repo/'rev4',env,86400,manifest,mfile,test)
+ build.dump(mfile,manifest)
  try:
+  manifest['storage']=run_storage(overlay,out/'storage')
+  build.dump(mfile,manifest)
   run([sys.executable,'-B','-m','unittest','discover','-s','model'],'python_reference')
   run([sys.executable,'-B',repo/'rev4/model/vectors.py','--outdir',out/'vectors','--seed','817','--suite','full'],'vectors')
   run([sys.executable,'-B',repo/'rev4/model/compute_trace.py','--out',out/'vectors/compute_trace.txt','--seed','817'],'compute_trace')
@@ -118,6 +162,9 @@ def run_regression(overlay,out,selection='all'):
    if build.sha(name)!=h:raise ValueError('Regression source changed during execution: '+name)
   manifest.update(status='passed',qualification='contract RTL only' if b['contract_only'] else 'vendor-model single-Tile RTL')
  except Exception as exc:
+  storage_result=out/'storage/result.json'
+  if storage_result.is_file():
+   manifest['storage']=json.loads(storage_result.read_text(encoding='utf-8'))
   manifest.update(status='failed',error=str(exc));raise
  finally:build.dump(mfile,manifest)
  return manifest
