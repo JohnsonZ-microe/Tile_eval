@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "gpu": {
+    "name": "H100 NVL (per-card specification; variable deployment count)",
+    "memory_bytes": 94000000000,
+    "bf16_dense_flops_s": 835500000000000,
+    "fp32_flops_s": 60000000000000,
+    "bandwidth_bytes_s": 3900000000000,
+    "source": "https://www.nvidia.com/en-us/data-center/h100/",
+    "checked_at": "2026-11-10",
+    "note": "NVL per GPU: sparse BF16 1671 TFLOPS divided by two for dense; 94 GB, not the 188 GB pair."
+  },
+  "tiers": {
+    "optimistic": {"compute_efficiency": 0.8, "bandwidth_efficiency": 0.85, "launch_us": 2},
+    "base": {"compute_efficiency": 0.5, "bandwidth_efficiency": 0.65, "launch_us": 5},
+    "conservative": {"compute_efficiency": 0.25, "bandwidth_efficiency": 0.4, "launch_us": 10}
+  },
+  "host_copy_bytes_s": 32000000000,
+  "host_copy_setup_us": 5,
+  "host_copy_note": "Explicit pinned-host staging scenario: 32 GB/s and 5 us per direction per visit; NOT measured, no GPUDirect assumed.",
+  "link_bytes_s_per_direction": 3150000000,
+  "workspace_bytes": 4000000000,
+  "decode_steps": 128,
+  "models": {
+    "qwen3-30b-a3b": {"hidden":2048,"layers":48,"heads":32,"kv_heads":4,"head_dim":128,"vocab":151936,"window":null,"sliding_layers":0,"qk_norm":true,"attention_bias":false,"source":"https://huggingface.co/Qwen/Qwen3-30B-A3B/raw/main/config.json"},
+    "qwen3-32b": {"hidden":5120,"layers":64,"heads":64,"kv_heads":8,"head_dim":128,"vocab":151936,"window":null,"sliding_layers":0,"qk_norm":true,"attention_bias":false,"source":"https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json"},
+    "gpt-oss-20b": {"hidden":2880,"layers":24,"heads":64,"kv_heads":8,"head_dim":64,"vocab":201088,"window":128,"sliding_layers":12,"qk_norm":false,"attention_bias":true,"source":"https://huggingface.co/openai/gpt-oss-20b/raw/main/config.json"}
+  },
+  "assumptions": [
+    "Estimates, not wall measurements or statistical confidence intervals; fixed tier efficiencies are sensitivity parameters.",
+    "BF16 GPU weights and KV; NPU mixed precision: joint architecture/precision benefit, no iso-quality claim.",
+    "GQA kernels reuse each KV head once from HBM; fused attention does not materialize scores in HBM; no persistent weight-cache reuse between decode steps.",
+    "Grouped expert GEMMs read each touched expert's BF16 matrices once per batch; synthetic seed-1 routes are held across layers and decode positions for both paths.",
+    "Nonlinear operations use explicit scalar-equivalent counts under FP32 roofline; SFU throughput and actual kernel occupancy remain uncalibrated.",
+    "Single request batch, serialized layer visits; no speculative cross-layer overlap. Per-visit NPU chip/DMA overlap uses the existing bounded dependency graph.",
+    "4 GB runtime/workspace reservation plus explicit activation buffers; no model offload or implicit multi-GPU fallback.",
+    "Full GPU capacity uses declared preset total parameter count (may be rounded); AF removes only explicitly mapped FFN parameters. Unknown attention families remain unsupported.",
+    "No MTP/speculative decode; average 128 decode positions C+1 through C+128, capacity checked at final position."
+  ]
+}

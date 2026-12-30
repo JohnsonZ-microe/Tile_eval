@@ -1,0 +1,27 @@
+{
+  "_comment": "Attention-side device presets. Dense (non-sparse) tensor TFLOPS. Add a new entry to model a new GPU/NPU; override any field with --gpu-set key=value.",
+  "rtx5090": {
+    "mem_gb": 32, "bw_gbs": 1792,
+    "fp4_tflops": 1676, "fp8_tflops": 419, "bf16_tflops": 209.5,
+    "pcie": "Gen5 x16", "gpudirect_rdma": false,
+    "source": "NVIDIA RTX Blackwell GPU Architecture whitepaper v1.1, Appendix A (FP8/BF16 with FP32 accumulate)"
+  },
+  "h100_sxm": {
+    "mem_gb": 80, "bw_gbs": 3350,
+    "fp4_tflops": 1979, "fp8_tflops": 1979, "bf16_tflops": 989,
+    "pcie": "Gen5 x16", "gpudirect_rdma": true,
+    "source": "UNVERIFIED - from public datasheet recollection; no FP4 tensor path (FP4 runs at FP8 rate)"
+  },
+  "h200_sxm": {
+    "mem_gb": 141, "bw_gbs": 4800,
+    "fp4_tflops": 1979, "fp8_tflops": 1979, "bf16_tflops": 989,
+    "pcie": "Gen5 x16", "gpudirect_rdma": true,
+    "source": "UNVERIFIED - from public datasheet recollection"
+  },
+  "b200": {
+    "mem_gb": 180, "bw_gbs": 8000,
+    "fp4_tflops": 9000, "fp8_tflops": 4500, "bf16_tflops": 2250,
+    "pcie": "Gen6 x16", "gpudirect_rdma": true,
+    "source": "UNVERIFIED - from public datasheet recollection (HGX B200 per-GPU)"
+  }
+}

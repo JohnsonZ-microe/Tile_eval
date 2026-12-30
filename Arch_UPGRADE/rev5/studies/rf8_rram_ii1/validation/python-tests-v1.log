@@ -1,0 +1,30 @@
+test_backpressure_does_not_increase_claimed_speed (test_candidate.CandidateTests.test_backpressure_does_not_increase_claimed_speed) ... ERROR
+test_baseline_memory_matches_frozen (test_candidate.CandidateTests.test_baseline_memory_matches_frozen) ... ok
+test_calibration_cannot_accept_missing_or_timing_only_evidence (test_candidate.CandidateTests.test_calibration_cannot_accept_missing_or_timing_only_evidence) ... ok
+test_continuous_memory_512_and_backpressure (test_candidate.CandidateTests.test_continuous_memory_512_and_backpressure) ... ok
+test_full_predictor_reset_policy (test_candidate.CandidateTests.test_full_predictor_reset_policy) ... ok
+test_numerical_ordered_accumulation_unchanged_by_rf_interval (test_candidate.CandidateTests.test_numerical_ordered_accumulation_unchanged_by_rf_interval) ... ok
+test_partial_columns_and_masks (test_candidate.CandidateTests.test_partial_columns_and_masks) ... ok
+test_rf8_dependencies_commit_does_not_unlock_successor (test_candidate.CandidateTests.test_rf8_dependencies_commit_does_not_unlock_successor) ... ok
+test_trace_equivalence_and_boundaries (test_candidate.CandidateTests.test_trace_equivalence_and_boundaries) ... ok
+test_transform_is_limited (test_candidate.CandidateTests.test_transform_is_limited) ... ok
+
+======================================================================
+ERROR: test_backpressure_does_not_increase_claimed_speed (test_candidate.CandidateTests.test_backpressure_does_not_increase_claimed_speed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Dropbox\LNS_DSE\Tile_eval\Arch_UPGRADE\rev5\studies\rf8_rram_ii1\test_candidate.py", line 95, in test_backpressure_does_not_increase_claimed_speed
+    registry=json.loads((ROOT/'static/animation-variants.json').read_text())
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\ProgramData\anaconda3\Lib\pathlib\_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\pathlib\_abc.py", line 633, in read_text
+    return f.read()
+           ~~~~~~^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x85 in position 896: illegal multibyte sequence
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.688s
+
+FAILED (errors=1)

@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "python": {
+    "passed": 10,
+    "failed": 0
+  },
+  "node": {
+    "passed": 404,
+    "failed": 0,
+    "skipped": 1
+  },
+  "browser": {
+    "passed": true,
+    "offline": true,
+    "viewports": [
+      1440,
+      1024,
+      390
+    ],
+    "stages": 36,
+    "batches": [
+      1,
+      4,
+      20
+    ],
+    "transport": true,
+    "candidateVariants": 4,
+    "candidateClocks": [
+      800,
+      1000
+    ],
+    "candidateSeekDeterminism": true,
+    "playPause": true,
+    "seekDeterminism": true,
+    "hashFailureRetry": true,
+    "errors": []
+  },
+  "static_rtl": {
+    "passed": true,
+    "variants": 4,
+    "errors": 0,
+    "tool": "pyslang 12.2.0",
+    "other_diagnostics": {
+      "baseline": 263,
+      "rf8": 263,
+      "rram_ii1": 263,
+      "rf8_rram_ii1": 263
+    }
+  },
+  "original_sources_unchanged": true,
+  "existing_rev4_audit_pass": true,
+  "golden_vectors": {
+    "prepared": true,
+    "seed": 817,
+    "suite": "full",
+    "tile": {
+      "unit_lines": 2866,
+      "scenarios": 24,
+      "flits": 9818,
+      "beats": 877,
+      "words": 107238
+    },
+    "array_coverage": [
+      "format_0_tokens_1",
+      "format_0_tokens_2",
+      "format_0_tokens_3",
+      "format_0_tokens_4",
+      "format_1_tokens_1",
+      "format_1_tokens_2",
+      "format_1_tokens_3",
+      "format_1_tokens_4",
+      "format_2_tokens_1",
+      "format_2_tokens_2",
+      "format_2_tokens_3",
+      "format_2_tokens_4",
+      "format_3_tokens_1",
+      "format_3_tokens_2",
+      "format_3_tokens_3",
+      "format_3_tokens_4",
+      "format_4_tokens_1",
+      "format_4_tokens_2",
+      "format_4_tokens_3",
+      "format_4_tokens_4",
+      "format_5_tokens_1",
+      "format_5_tokens_2",
+      "format_5_tokens_3",
+      "format_5_tokens_4",
+      "format_0_K_5120",
+      "format_1_K_5120",
+      "format_2_K_5120",
+      "format_3_K_5120",
+      "format_4_K_5120",
+      "format_5_K_5120",
+      "format_0_K_2304",
+      "format_1_K_2304",
+      "format_2_K_2304",
+      "format_3_K_2304",
+      "format_4_K_2304",
+      "format_5_K_2304",
+      "noncontiguous_token_masks",
+      "column_interleave",
+      "same_address_hazard",
+      "invalid_descriptor",
+      "numeric_substitution",
+      "bf16_extremes",
+      "exact_cancellation",
+      "padding",
+      "128k_scale_reuse",
+      "reset_each_pipeline_position",
+      "40_independent_consecutive_accepts",
+      "partial_overlap_stall",
+      "reset_all_inflight_positions"
+    ]
+  },
+  "transfer_package": {
+    "name": "vcs-rf8-ii1-package-v1.tgz",
+    "bytes": 19334843,
+    "sha256": "32295ae8588ce82c20d4cc9ce8a0c01211edf2aa489795e685726813d58cca58",
+    "verified": true,
+    "transferred": false
+  },
+  "vcs": {
+    "status": "not_run",
+    "reason": "Current session has no Skydive / node_repl desktop runtime"
+  },
+  "full_tile_calibrated": false,
+  "physical_timing": "unverified",
+  "animation_default": "historical",
+  "corrected_validation_issues": [
+    "Initial Python test used the Windows default text encoding; explicit UTF-8 fixed the test.",
+    "Initial browser download assertion used a relative URL; absolute resolution fixed the test."
+  ],
+  "reference_hashes": {
+    "Tile_eval/Arch_UPGRADE/rev5/studies/rf8_rram_ii1/validation/python-tests-v2.log": "3077cbb4fc7422b9af26f538c1347ff68372d6a4818a89db4807e58ca880d9e2",
+    "reports/npu-animation/20261230-rf8-rram-ii1/npm-test.log": "31b33db3f5fda068be5c3871ee7a3ce64a4f7d975f360b3562dd4b5e895df14d",
+    "reports/npu-animation/20261230-rf8-rram-ii1/browser-checks.json": "9ab1d8a1046ccff05bb77c98dade29bed6bde56919eabdf5e1650f1c18d0e3bf",
+    "Tile_eval/Arch_UPGRADE/rev5/studies/rf8_rram_ii1/validation/static-v1/checks.json": "e10b5516b7cc921fa110d2345bef137ec05040084364ee07cf91c523dc289b59",
+    "Tile_eval/Arch_UPGRADE/rev5/studies/rf8_rram_ii1/validation/frozen-audit-v1.json": "cbb98e28ff384542528eff7c5b6619937571e8e4b43bb2ae98fbece6997de4ad",
+    "Tile_eval/Arch_UPGRADE/rev5/studies/rf8_rram_ii1/validation-inputs-v1/manifest.json": "b9d8b39367994bd79fe6d880128cd9811e4098ca3267e61e2d51e7772f02bc57",
+    "Tile_eval/Arch_UPGRADE/rev5/studies/rf8_rram_ii1/validation/vcs-rf8-ii1-package-v1.tgz.json": "ca1289f22697a7adf6dda8988fe5f74bfe2e8a57b37f94157a7c44bd00ce162c"
+  }
+}

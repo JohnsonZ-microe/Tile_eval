@@ -14,3 +14,12 @@
 - 本仓库独立于上层 LNS_DSE Git 仓库。提交和推送限于当前任务，保留用户未提交修改；不使用强制推送。
 
 权威工作目录规格：[DEV-RTL-WORKSPACE-001 revision 2](docs/specs/rtl-workspace.md)。
+
+## ECE EDA7 / VCS 远程终端（用户确认：2026-12-30）
+
+- VCS 的可用入口是 Omnissa 中的 **ECE EDA7** 桌面。使用 Computer Use / Skydive 打开现有 Omnissa 窗口并选择该桌面；不要猜测 SSH 主机名或把 SSH 不可达当作 VCS 不可用。
+- 在远端 `/dfs/usrhome/eezhyzhao/Desktop/Tile_eval` 打开 Linux 终端。先执行 `source /usr/eelocal/synopsys/vcs-vv2023.12/.cshrc`，再运行 VCS。该初始化路径由用户确认，不是本机 Windows 命令。
+- 每次运行使用服务器本地 Products 的独立目录，记录输入、源码哈希、VCS 版本、日志和退出码；按顺序执行，不停止已有作业。候选源码与原生 Rev4、正式 Rev5 的启动器及资格必须区分。
+- 回传优先使用远端工程根目录的 `vdi_push_logs.sh`；仓库维护源为 `tools/logs_sync/vdi_push_logs.sh`。`bash ./vdi_push_logs.sh --tag <本次日志标签>` 只推送本次已结束的 Products/logs 记录；`--once` 扫描已完成记录，`--status` 检查服务。沿用既有推送配置，不打印密钥，不把启动推送当作已收到报告。
+- 收到本地 `logs/<标签>` 后核对来源哈希、退出码、完整 PASS / 失败日志及校准记录，再更新验证状态。旧报告不能替代当前候选证据。
+- 若当前会话未提供 Skydive / node_repl 运行接口，明确记录“远程桌面操作未执行”，继续可做的本地工作；不得用模拟日志或静态检查冒充 VCS PASS。

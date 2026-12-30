@@ -1,0 +1,43 @@
+{
+  "_comment": "Assumptions for model/system.py server arrangement (--server-preset) and generic-model GPU costs (--generic). Nothing here is verified from a vendor document or a measured system; every entry is an ASSUMPTION. Override server fields with --server-set key=value.",
+  "server": {
+    "rtx5090_4u": {
+      "gpus_per_server": 8,
+      "rram_per_server": 10,
+      "host_dram_peak_gbs": 921.6,
+      "host_dram_eff": 0.5,
+      "uplinks": 4,
+      "uplink_gen": 5,
+      "uplink_lanes": 16,
+      "uplink_eff": 0.8,
+      "nic_gbs": 50,
+      "xhop_us": 10,
+      "source": "UNVERIFIED - ASSUMPTION: 4U dual-socket server, 8 double-width GPU slots + 10 RRAM Gen3 x4 cards behind 4 PCIe Gen5 x16 switch uplinks (aggregate per direction, shared by all devices); host DRAM 2 sockets x 12 ch DDR5-4800 = 921.6 GB/s peak, 50% assumed usable for device DMA (shared by all devices); 2 x 200 GbE RDMA NIC = 50 GB/s per direction; one cross-server hop adds 10 us (NIC RDMA + polling) on top of the host-bounce hop"
+    }
+  },
+  "generic": {
+    "_comment": "Per attention class, per layer. attn_h2 = attention weight params / hidden^2 (FP8 on GPU, read once per micro-batch); kv_b = KV bytes per position per full-attention layer; full_frac = fraction of layers with full/global attention (rest: linear/sliding, cost = state_b read+write per request); topk = sparse positions read (DSA), idx_b = indexer bytes per position scanned over ctx. All UNVERIFIED - ASSUMPTION, order-of-magnitude only.",
+    "classes": {
+      "gqa":        {"attn_h2": 4.0, "kv_b": 4096, "full_frac": 1.0,  "topk": null, "idx_b": 0,   "state_b": 0,       "desc": "GQA, 8 KV heads x 128, BF16 K+V"},
+      "mla":        {"attn_h2": 4.0, "kv_b": 1152, "full_frac": 1.0,  "topk": null, "idx_b": 0,   "state_b": 0,       "desc": "MLA latent 512 + rope 64, BF16"},
+      "mla-dsa":    {"attn_h2": 4.0, "kv_b": 656,  "full_frac": 1.0,  "topk": 2048, "idx_b": 132, "state_b": 0,       "desc": "MLA FP8 cache + DSA top-2048 + FP8 indexer scan"},
+      "hybrid-gqa": {"attn_h2": 4.0, "kv_b": 2048, "full_frac": 0.25, "topk": null, "idx_b": 0,   "state_b": 1048576, "desc": "1/4 GQA (2 KV heads x 256) + 3/4 linear attention, 1 MiB state"},
+      "hybrid-mla": {"attn_h2": 4.0, "kv_b": 1152, "full_frac": 0.25, "topk": null, "idx_b": 0,   "state_b": 1048576, "desc": "1/4 MLA + 3/4 KDA linear attention, 1 MiB state"},
+      "swa-alt":    {"attn_h2": 4.0, "kv_b": 2048, "full_frac": 0.5,  "topk": null, "idx_b": 0,   "state_b": 0,       "desc": "GQA 8 x 64, alternating full / 128-window"}
+    },
+    "model_class": {
+      "deepseek-v3.2": "mla-dsa", "kimi-k2": "mla", "kimi-k3": "hybrid-mla",
+      "minimax-m2": "gqa", "minimax-m3": "gqa",
+      "gpt-oss-120b": "swa-alt", "gpt-oss-20b": "swa-alt",
+      "glm-4.5": "gqa", "glm-4.5-air": "gqa", "glm-4.7-flash": "mla", "glm-5": "mla-dsa", "glm-5.3-flash": "hybrid-mla",
+      "qwen3-30b-a3b": "gqa", "qwen3-235b-a22b": "gqa", "qwen3-coder-480b": "gqa", "qwen3-32b": "gqa",
+      "qwen3-next-80b": "hybrid-gqa", "qwen3.5-35b": "hybrid-gqa", "qwen3.5-122b": "hybrid-gqa", "qwen3.5-397b": "hybrid-gqa",
+      "qwen3.8-flash-next": "hybrid-gqa", "qwen3.8-2.4t": "hybrid-gqa"
+    },
+    "fp4_bytes_per_weight": 0.53125,
+    "chip_capacity_gb": 10,
+    "ep_partial_bytes": 4,
+    "k3_proj_bytes": 2,
+    "source": "UNVERIFIED - ASSUMPTION: attention classes picked per model family from public architecture descriptions, not read from the pinned configs; EP chip count approximated from FP4 layer size (model/model_fit.py is authoritative)"
+  }
+}

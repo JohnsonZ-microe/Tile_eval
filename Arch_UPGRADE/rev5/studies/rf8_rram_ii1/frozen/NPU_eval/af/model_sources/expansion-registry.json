@@ -1,0 +1,274 @@
+{
+  "deepseek-v4.1-flash": {
+    "model": "deepseek-v4.1-flash",
+    "status": "config_available",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/2cba9e42aa026125f3ed06c6d98c1db82f7ca027/config.json",
+    "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "model_type": "deepseek_v41_text",
+    "architectures": [
+      "DeepseekV41ForCausalLM"
+    ],
+    "hidden": 5120,
+    "layers": 40
+  },
+  "deepseek-v3.2": {
+    "model": "deepseek-v3.2",
+    "status": "config_available",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/config.json",
+    "sha256": "c7fa8b191e9936d8e6a57d864baab82b792fae16a116416cdd3a75ba76bc5af1",
+    "model_type": "deepseek_v32",
+    "architectures": [
+      "DeepseekV32ForCausalLM"
+    ],
+    "hidden": 7168,
+    "layers": 61
+  },
+  "kimi-k2": {
+    "model": "kimi-k2",
+    "status": "config_available",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct/resolve/fd1984e2b7a3350dbf7305fe73a4ede25c14de50/config.json",
+    "sha256": "8c13ae1049df55f29b3bdcae69a562433f243ff70dac251d819ecad8dbdf7439",
+    "model_type": "kimi_k2",
+    "architectures": [
+      "DeepseekV3ForCausalLM"
+    ],
+    "hidden": 7168,
+    "layers": 61
+  },
+  "kimi-k3": {
+    "model": "kimi-k3",
+    "status": "config_available",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/config.json",
+    "sha256": "9710e121a58d03ac92c8d6da287a19541994319afbbe6d6202af001ffd379213",
+    "model_type": "kimi_linear",
+    "architectures": [
+      "KimiK3ForConditionalGeneration"
+    ],
+    "hidden": 7168,
+    "layers": 93
+  },
+  "minimax-m2": {
+    "model": "minimax-m2",
+    "status": "config_available",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2/resolve/757303d492a50514c312788b5247a4f696a4c6a3/config.json",
+    "sha256": "03d0b726553f72ee799f30f52f77b9292b873714abda76ee7e2683953373db87",
+    "model_type": "minimax_m2",
+    "architectures": [
+      "MiniMaxM2ForCausalLM"
+    ],
+    "hidden": 3072,
+    "layers": 62
+  },
+  "minimax-m3": {
+    "model": "minimax-m3",
+    "status": "config_available",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3/resolve/f0e1c1e04d40177e4673a22097036854f536e9c0/config.json",
+    "sha256": "c9c97ce1e4eece60012d5a10ea87717458bfb1f19c2c7a615a3dbff83d090c6b",
+    "model_type": null,
+    "architectures": [
+      "MiniMaxM3SparseForConditionalGeneration"
+    ],
+    "hidden": 6144,
+    "layers": 60
+  },
+  "gpt-oss-120b": {
+    "model": "gpt-oss-120b",
+    "status": "config_available",
+    "url": "https://huggingface.co/openai/gpt-oss-120b/resolve/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/config.json",
+    "sha256": "933aeb666a3fd851133ddd7686414f369bc564c4185fb5704416550879f10566",
+    "model_type": "gpt_oss",
+    "architectures": [
+      "GptOssForCausalLM"
+    ],
+    "hidden": 2880,
+    "layers": 36
+  },
+  "gpt-oss-20b": {
+    "model": "gpt-oss-20b",
+    "status": "config_available",
+    "url": "https://huggingface.co/openai/gpt-oss-20b/resolve/6cee5e81ee83917806bbde320786a8fb61efebee/config.json",
+    "sha256": "3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce",
+    "model_type": "gpt_oss",
+    "architectures": [
+      "GptOssForCausalLM"
+    ],
+    "hidden": 2880,
+    "layers": 24
+  },
+  "glm-4.5": {
+    "model": "glm-4.5",
+    "status": "config_available",
+    "url": "https://huggingface.co/zai-org/GLM-4.5/resolve/cbb2c7cfb52fa128a9660cb1a7a78e017899e115/config.json",
+    "sha256": "a5dbd07371a8a51b0013a63a7a70543a7094af1a9598812b537133e6da78dda7",
+    "model_type": "glm4_moe",
+    "architectures": [
+      "Glm4MoeForCausalLM"
+    ],
+    "hidden": 5120,
+    "layers": 92
+  },
+  "glm-4.5-air": {
+    "model": "glm-4.5-air",
+    "status": "config_available",
+    "url": "https://huggingface.co/zai-org/GLM-4.5-Air/resolve/a24ceef6ce4f3536971efe9b778bdaa1bab18daa/config.json",
+    "sha256": "e59f21d7be4b4b917d80bb3a2d1211356d29cf3aeff93372523daf7d0ffb839d",
+    "model_type": "glm4_moe",
+    "architectures": [
+      "Glm4MoeForCausalLM"
+    ],
+    "hidden": 4096,
+    "layers": 46
+  },
+  "glm-4.7-flash": {
+    "model": "glm-4.7-flash",
+    "status": "config_available",
+    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash/resolve/7dd20894a642a0aa287e9827cb1a1f7f91386b67/config.json",
+    "sha256": "dc9b97c7c9bed726a2e6939da4234d5c43abb3edec8812068c9a1af1dbc13acb",
+    "model_type": "glm4_moe_lite",
+    "architectures": [
+      "Glm4MoeLiteForCausalLM"
+    ],
+    "hidden": 2048,
+    "layers": 47
+  },
+  "glm-5": {
+    "model": "glm-5",
+    "status": "config_available",
+    "url": "https://huggingface.co/zai-org/GLM-5/resolve/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/config.json",
+    "sha256": "308d3ceebe7bd9c2246d20550d5b793098dd03838d1e504f8236063ae152bcae",
+    "model_type": "glm_moe_dsa",
+    "architectures": [
+      "GlmMoeDsaForCausalLM"
+    ],
+    "hidden": 6144,
+    "layers": 78
+  },
+  "glm-5.3-flash": {
+    "model": "glm-5.3-flash",
+    "status": "config_available",
+    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/resolve/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/config.json",
+    "sha256": "bb8f01c42cb92a52ca72e65afb4d5bd8d11aef083cd210e8de25dfb904f23e9f",
+    "model_type": "glm5_next_text",
+    "architectures": [
+      "Glm5NextForConditionalGeneration"
+    ],
+    "hidden": 4096,
+    "layers": 45
+  },
+  "qwen3-30b-a3b": {
+    "model": "qwen3-30b-a3b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B/resolve/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/config.json",
+    "sha256": "2850ddb3bf7aecad20b611e2d44f3077fc8193f4827c93beddd4c02ad63c2297",
+    "model_type": "qwen3_moe",
+    "architectures": [
+      "Qwen3MoeForCausalLM"
+    ],
+    "hidden": 2048,
+    "layers": 48
+  },
+  "qwen3-235b-a22b": {
+    "model": "qwen3-235b-a22b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B/resolve/8efa61729e24bd65b1d152b5ab5409052aa80e65/config.json",
+    "sha256": "0ecd5d6fe6f2db6739e4e36ab06b88ebe7bd013ef31b9583f43796059a2b23a4",
+    "model_type": "qwen3_moe",
+    "architectures": [
+      "Qwen3MoeForCausalLM"
+    ],
+    "hidden": 4096,
+    "layers": 94
+  },
+  "qwen3-coder-480b": {
+    "model": "qwen3-coder-480b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/resolve/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069/config.json",
+    "sha256": "653230e2dd1c41bd1125d046f00259ed98d6294c75c63969f8890c6e139af7de",
+    "model_type": "qwen3_moe",
+    "architectures": [
+      "Qwen3MoeForCausalLM"
+    ],
+    "hidden": 6144,
+    "layers": 62
+  },
+  "qwen3-next-80b": {
+    "model": "qwen3-next-80b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/resolve/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/config.json",
+    "sha256": "2d483c7cabad7c8704478ed4038fa7e7b2eff840bc00a118eccbe38e2b488303",
+    "model_type": "qwen3_next",
+    "architectures": [
+      "Qwen3NextForCausalLM"
+    ],
+    "hidden": 2048,
+    "layers": 48
+  },
+  "qwen3.5-35b": {
+    "model": "qwen3.5-35b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B/resolve/59d61f3ce65a6d9863b86d2e96597125219dc754/config.json",
+    "sha256": "5e4d7f74fec2f360eb9cfbfcd6ec0c4c76e684d3a11caaed259d9fd9bfbc7944",
+    "model_type": "qwen3_5_moe_text",
+    "architectures": [
+      "Qwen3_5MoeForConditionalGeneration"
+    ],
+    "hidden": 2048,
+    "layers": 40
+  },
+  "qwen3.5-122b": {
+    "model": "qwen3.5-122b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B/resolve/dc4d348443bc740c68e2d77492492c11606384d5/config.json",
+    "sha256": "af07d0423658865afb52bd0d6fd3c2cc45d988425b76193467fd19129655cecd",
+    "model_type": "qwen3_5_moe_text",
+    "hidden": 3072
+  },
+  "qwen3.5-397b": {
+    "model": "qwen3.5-397b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B/resolve/8472618112abcbd45acbcdc58436aff4233c23f7/config.json",
+    "sha256": "3ae7fa89c2f7d1354096418ddaf1331e9e0898a8ca11e804fb6dbaa087efb7da",
+    "model_type": "qwen3_5_moe_text",
+    "architectures": [
+      "Qwen3_5MoeForConditionalGeneration"
+    ],
+    "hidden": 4096,
+    "layers": 60
+  },
+  "qwen3.8-flash-next": {
+    "model": "qwen3.8-flash-next",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/resolve/de4b8e4d43b917e7706784d8bb445c9af86a3540/config.json",
+    "sha256": "889658f2508e8c61d409b02e70e0d78d8d4452ec65aaafbe129805d213d2e74b",
+    "model_type": "qwen4_exp_text",
+    "architectures": [
+      "Qwen4ExpForConditionalGeneration"
+    ],
+    "hidden": 2560,
+    "layers": 48
+  },
+  "qwen3.8-2.4t": {
+    "model": "qwen3.8-2.4t",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/resolve/207bd685a7e3696cfaff12ded7c6a7ea0f88c996/config.json",
+    "sha256": "4e3819548967e319ab435d044a3a331dbe3b078590ce822e9d74b79430533987",
+    "model_type": "qwen3_5_moe_text",
+    "architectures": [
+      "Qwen3_5MoeForCausalLM"
+    ],
+    "hidden": 8192,
+    "layers": 92
+  },
+  "qwen3-32b": {
+    "model": "qwen3-32b",
+    "status": "config_available",
+    "url": "https://huggingface.co/Qwen/Qwen3-32B/resolve/9216db5781bf21249d130ec9da846c4624c16137/config.json",
+    "sha256": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb",
+    "model_type": "qwen3",
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "hidden": 5120,
+    "layers": 64
+  }
+}

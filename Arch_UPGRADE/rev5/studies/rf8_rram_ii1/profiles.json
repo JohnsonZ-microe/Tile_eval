@@ -1,0 +1,54 @@
+{
+  "baseline": {
+    "schema": 1,
+    "variant": "baseline",
+    "rf_reaccept_cycles": 36,
+    "pe_commit_delay": 35,
+    "rram_latency": 3,
+    "rram_ii": null,
+    "rram_credits": 3,
+    "rq_depth": 4,
+    "same_edge_credit": false,
+    "same_edge_pop_push": false,
+    "traversal": "k_outer_group_inner"
+  },
+  "rf8": {
+    "schema": 1,
+    "variant": "rf8",
+    "rf_reaccept_cycles": 8,
+    "pe_commit_delay": 35,
+    "rram_latency": 3,
+    "rram_ii": null,
+    "rram_credits": 3,
+    "rq_depth": 4,
+    "same_edge_credit": false,
+    "same_edge_pop_push": false,
+    "traversal": "k_outer_group_inner"
+  },
+  "rram_ii1": {
+    "schema": 1,
+    "variant": "rram_ii1",
+    "rf_reaccept_cycles": 36,
+    "pe_commit_delay": 35,
+    "rram_latency": 3,
+    "rram_ii": 1,
+    "rram_credits": 3,
+    "rq_depth": 4,
+    "same_edge_credit": true,
+    "same_edge_pop_push": true,
+    "traversal": "k_outer_group_inner"
+  },
+  "rf8_rram_ii1": {
+    "schema": 1,
+    "variant": "rf8_rram_ii1",
+    "rf_reaccept_cycles": 8,
+    "pe_commit_delay": 35,
+    "rram_latency": 3,
+    "rram_ii": 1,
+    "rram_credits": 3,
+    "rq_depth": 4,
+    "same_edge_credit": true,
+    "same_edge_pop_push": true,
+    "traversal": "k_outer_group_inner"
+  }
+}
